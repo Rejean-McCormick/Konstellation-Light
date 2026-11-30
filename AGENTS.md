@@ -1,4 +1,11 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 # Consignes agents — Konstellation-Light
+
+> **Architecture cible — décision du 28 novembre 2026.** Light consomme la projection publique ML6 de diK, avec pivot anglais en italique ; les workflows historiques restent valides tant que le contrat cible n’est pas adopté. Voir [la nouvelle référence](docs/ARCHITECTURE_CIBLE_DIK_ML6.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+
 
 Ce fichier est une **proposition de navigation** issue du snapshot du 20 novembre 2026; si le propriétaire dispose de consignes plus récentes, elles priment.
 

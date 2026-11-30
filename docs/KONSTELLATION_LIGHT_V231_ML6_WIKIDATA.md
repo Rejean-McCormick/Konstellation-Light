@@ -1,5 +1,8 @@
 # Konstellation Light — bêta ML6, source publique Wikidata
 
+> **Architecture cible — décision du 28 novembre 2026.** Light consomme la projection publique ML6 de diK, avec pivot anglais en italique ; les workflows historiques restent valides tant que le contrat cible n’est pas adopté. Voir [la nouvelle référence](ARCHITECTURE_CIBLE_DIK_ML6.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+
+
 Six langues : fr, en, es, it, fi, de. Le workflow distinct `konstellation-light-127-ml6-wikidata.yml` accepte une confirmation `PUBLIER_127_ML6_WIKIDATA` et une empreinte `sha256:...` du fichier `public-ml6-source/scope.json`.
 
 Le périmètre est produit localement par rapprochement des enregistrements diK V5.21.6.1 validés avec les identités projetées et les correspondances exactes déjà acceptées dans la surface publique. Le fichier de périmètre contient seulement des identifiants et empreintes de fichiers publics, aucun texte lexical privé, aucune DB ni décision inventée. Le workflow refuse un index différent. Il récupère par lots uniquement les six langues des identifiants Wikidata publics sélectionnés, sans fallback ni redirection, sans claims. Les libellés, alias et descriptions sont des données source CC0, non révisées éditorialement. La provenance comprend l'identifiant Wikidata, la révision de source, l'empreinte de la réponse, les empreintes du graphe et du crosswalk. La description source n'est pas une définition canonique. Aucun enrichissement d'identité ou assertion n'est créé.

@@ -1,6 +1,13 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 > **Standalone Windows edition note:** paths in the original text refer to the full Konstellation repository. In this distribution, `scripts/`, `server/`, and `light/` are integrated at the root of `Konstellation-Light`; the `.pyw` GUI tools and `tools/` handle deployment. See `README.md` and `docs/DEPLOIEMENT.md`.
 
 # Konstellation Light — Architecture v0.1, build-time reader
+
+> **Architecture cible — décision du 28 novembre 2026.** Light consomme la projection publique ML6 de diK, avec pivot anglais en italique ; les workflows historiques restent valides tant que le contrat cible n’est pas adopté. Voir [la nouvelle référence](ARCHITECTURE_CIBLE_DIK_ML6.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+
 
 > **Status:** executable technical v10 navigation prototype, NOT a replacement for Konstellation 1.0 RC. Neither a new standard nor an authority validator.
 

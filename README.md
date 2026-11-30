@@ -1,8 +1,15 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 > **Windows / Ekole:** see [Canonical paths and Kristal restoration, v0.4](README_CHEMINS_EKOLE_KONSTELLATION_v0.4.md).
 
 > **New in v0.3: explore Ekole without a terminal.** Extract the update into Konstellation-Light, then double-click `Explorer-Ekole-Autochtones.pyw` to locate the Kristal, prepare its graph, and open it automatically. Guide: [README_LANCEUR_EKOLE_AUTOMATIQUE.md](README_LANCEUR_EKOLE_AUTOMATIQUE.md).
 
 # Konstellation Light
+
+> **Architecture cible — décision du 28 novembre 2026.** Light consomme la projection publique ML6 de diK, avec pivot anglais en italique ; les workflows historiques restent valides tant que le contrat cible n’est pas adopté. Voir [la nouvelle référence](docs/ARCHITECTURE_CIBLE_DIK_ML6.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+
 
 > **Supplied 2026-11-09 snapshot limitations:** `light/src/assets/logo_k.svg` is absent, so a fresh local site build fails before a complete reader test. The existing `light/site` also fails the pinned C4 demo gate (`BLOCK_REAL_COLLECTION`). No missing brand asset or C4 pin is manufactured in this branch; a trusted source asset and deliberate publisher-owner pin review are required. Target hardening and passing subset tests are documented in [Branch 03 alignment](docs/FINAL_SYSTEM_BRANCH03.md).
 
