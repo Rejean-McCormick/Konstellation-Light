@@ -105,3 +105,9 @@ python -m unittest discover -s tests -p "test_windows_tools.py"
 Read **[README_KONSTELLATION_LIGHT_EKOLE_NEXT.md](README_KONSTELLATION_LIGHT_EKOLE_NEXT.md)** for the 3–25 bubble slider, recentering, candidate local graphs, and the optional installation into Ekole Student. Public v10 navigation remains separate from v9 previews.
 
 > **Final-system Branch 03 alignment (2026-11-09):** See [the release/distribution/exploration integration note](docs/FINAL_SYSTEM_BRANCH03.md). The seven-owner pipeline is a target with independently gated qualification, permission, packaging and readers. This source snapshot does not authorize public publication or deployment.
+
+<!-- koa-facet-consumer:begin -->
+## Shared visual identity
+
+[Facet integration profile](docs/facet-integration.md) · [Central Facet Design Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition). Documentation Pages is pending approval and deployment; the existing application is unchanged.
+<!-- koa-facet-consumer:end -->
