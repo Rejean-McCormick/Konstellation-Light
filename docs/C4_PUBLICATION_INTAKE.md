@@ -1,3 +1,8 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** Lecteur statique : aperçu privé ML6 V5/V6/R7, index transversal vérifié, globe + Language.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 # C4 — Pinned public GitHub intake and publication gate
 
 Status: **0.5.0-c4-demo-gate-preview — preparation / preview only; no real collection authorized on Pages.**

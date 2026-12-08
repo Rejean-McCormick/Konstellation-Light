@@ -6,6 +6,7 @@ param(
     [string]$DiKRoot = 'C:\mycode\diK\diK',
     [string]$V5Db,
     [string]$V6Collection,
+    [string]$R7Db,
     [string]$PythonExe = 'py',
     [string]$Slug,
     [ValidateRange(1,500)][int]$ExpectedCount = 127,
@@ -24,6 +25,7 @@ if (-not $V5Db -and -not $V6Collection) {
     $V5Db = $found[0]
 }
 if ($V5Db -and -not (Test-Path -LiteralPath $V5Db -PathType Leaf)) { throw "Base V5 absente : $V5Db" }
+if ($R7Db -and (-not $V6Collection -or -not (Test-Path -LiteralPath $R7Db -PathType Leaf))) { throw 'R7 exige une base R7 existante et une collection V6 explicite.' }
 if ($V6Collection -and -not (Test-Path -LiteralPath $V6Collection -PathType Container)) { throw "Collection V6 absente : $V6Collection" }
 if ($KristalsRoot -and -not (Test-Path -LiteralPath $KristalsRoot -PathType Container)) { throw "Racine Kristals absente : $KristalsRoot (adapter le chemin ou fournir -KristalsRoot '')" }
 if ([bool]$ReviewedHandoff -ne [bool]$HandoffSha256) { throw 'Fournir ReviewedHandoff ET HandoffSha256.' }
@@ -40,6 +42,7 @@ $argList = @((Join-Path $PSScriptRoot 'scripts\rebuild-light-ml6.mjs'),'--collec
 if ($KristalsRoot) { $argList += @('--projects',$KristalsRoot) }
 if ($V5Db) { $argList += @('--v5-db',$V5Db) }
 if ($V6Collection) { $argList += @('--v6-collection',$V6Collection) }
+if ($R7Db) { $argList += @('--r7-db',$R7Db) }
 if ($Slug) { $argList += @('--slug',$Slug) }
 if ($ReviewedHandoff) { $argList += @('--reviewed-handoff',$ReviewedHandoff,'--handoff-sha256',$HandoffSha256) }
 Write-Host "Construction PRIVE locale : $out"

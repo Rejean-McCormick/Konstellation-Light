@@ -378,9 +378,10 @@ export function readerDocumentCategory(node) {
   const path=String(node.label||'').replaceAll('\\','/').toLowerCase();
   const base=path.split('/').at(-1);
   if(/^(?:readme|license|notice|changelog|ai_start_here|agents)(?:\.[a-z0-9]+)?$/.test(base))return 'presentation';
-  if(path.startsWith('docs/') || path.startsWith('doc/'))return 'documentation';
+  if(path.startsWith('docs/') || path.startsWith('doc/') || (path.startsWith('ai/') && /\.md$/.test(base)))return 'documentation';
   if(path.startsWith('tests/') || path.startsWith('test/') || /(?:audit|check|validation)/.test(base))return 'tests';
-  if(path.startsWith('.kristal/') || path.startsWith('state/') ||
+  if(path.startsWith('schemas/') || path.startsWith('projections/') || path.startsWith('.kristal/') || path.startsWith('state/') ||
+     base==='kristal.discovery.json' || path.startsWith('canon/') || path.startsWith('derived/') || (path.startsWith('ai/') && /\.json$/.test(base)) ||
      path.startsWith('sources/') || /(?:manifest|snapshot|catalog|registry|materialization)/.test(base))return 'data';
   return 'other';
 }

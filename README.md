@@ -1,10 +1,15 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** Lecteur statique : aperçu privé ML6 V5/V6/R7, index transversal vérifié, globe + Language.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](docs/ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 <!-- koa-multilingual-v6-20261129:begin -->
 > **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
 <!-- koa-multilingual-v6-20261129:end -->
 
-> **Windows / Ekole:** see [Canonical paths and Kristal restoration, v0.4](README_CHEMINS_EKOLE_KONSTELLATION_v0.4.md).
+> **Windows / Ekole:** see [Canonical paths and Kristal restoration, v0.4](docs/archive/2026/README_CHEMINS_EKOLE_KONSTELLATION_v0.4.md).
 
-> **New in v0.3: explore Ekole without a terminal.** Extract the update into Konstellation-Light, then double-click `Explorer-Ekole-Autochtones.pyw` to locate the Kristal, prepare its graph, and open it automatically. Guide: [README_LANCEUR_EKOLE_AUTOMATIQUE.md](README_LANCEUR_EKOLE_AUTOMATIQUE.md).
+> **New in v0.3: explore Ekole without a terminal.** Extract the update into Konstellation-Light, then double-click `Explorer-Ekole-Autochtones.pyw` to locate the Kristal, prepare its graph, and open it automatically. Guide: [README_LANCEUR_EKOLE_AUTOMATIQUE.md](docs/archive/2026/README_LANCEUR_EKOLE_AUTOMATIQUE.md).
 
 # Konstellation Light
 
@@ -102,7 +107,7 @@ python -m unittest discover -s tests -p "test_windows_tools.py"
 
 ## Ekole evolution: knowledge graph
 
-Read **[README_KONSTELLATION_LIGHT_EKOLE_NEXT.md](README_KONSTELLATION_LIGHT_EKOLE_NEXT.md)** for the 3–25 bubble slider, recentering, candidate local graphs, and the optional installation into Ekole Student. Public v10 navigation remains separate from v9 previews.
+Read **[README_KONSTELLATION_LIGHT_EKOLE_NEXT.md](docs/archive/2026/README_KONSTELLATION_LIGHT_EKOLE_NEXT.md)** for the 3–25 bubble slider, recentering, candidate local graphs, and the optional installation into Ekole Student. Public v10 navigation remains separate from v9 previews.
 
 > **Final-system Branch 03 alignment (2026-11-09):** See [the release/distribution/exploration integration note](docs/FINAL_SYSTEM_BRANCH03.md). The seven-owner pipeline is a target with independently gated qualification, permission, packaging and readers. This source snapshot does not authorize public publication or deployment.
 

@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import {audit} from './prepare-reviewed-localizations.mjs';
 import {inspectSite} from './c4-publication-gate.mjs';
+import {buildIndex} from './c1-light-references.mjs';
 import {validateLocalization} from '../shared/multilingual-read.mjs';
 export const LANGS=['fr','en','es','it','fi','de'];
 export const PRIVATE_MODE='dik-private-local-candidates-v1';
@@ -81,10 +82,11 @@ export function patchReader(source){let s=source;const rep=(a,b)=>{s=replaceOnce
 }
 function run(cmd,args,opts={}){const r=spawnSync(cmd,args,{cwd:root,stdio:'inherit',...opts});check(!r.error&&r.status===0,`Command failed (${r.error?.message||r.status}): ${cmd} ${args[0]}`);}
 function projectFor(collection,projects,slug){const candidates=[path.join(collection,'kristals',slug)];if(projects){const target=new Set([slug.toLowerCase(),('Kristal-'+slug).toLowerCase()]);for(const e of fs.readdirSync(projects,{withFileTypes:true}))if(e.isDirectory()&&target.has(e.name.toLowerCase()))candidates.push(path.join(projects,e.name));}return candidates.filter(p=>fs.existsSync(path.join(p,'.kristal/v11/authoring.json')));}
-function main(){const opts={};const args=process.argv.slice(2);for(let i=0;i<args.length;i+=2){const k=args[i],v=args[i+1];check(['--collection','--projects','--dik','--v5-db','--v6-collection','--out','--expected-count','--python','--slug','--reviewed-handoff','--handoff-sha256'].includes(k)&&v&&!v.startsWith('--')&&!Object.hasOwn(opts,k),'Invalid option: '+k);opts[k]=v;}
+function main(){const opts={};const args=process.argv.slice(2);for(let i=0;i<args.length;i+=2){const k=args[i],v=args[i+1];check(['--collection','--projects','--dik','--v5-db','--v6-collection','--r7-db','--out','--expected-count','--python','--slug','--reviewed-handoff','--handoff-sha256'].includes(k)&&v&&!v.startsWith('--')&&!Object.hasOwn(opts,k),'Invalid option: '+k);opts[k]=v;}
  for(const k of ['--collection','--dik','--out','--expected-count'])check(opts[k],k+' is required');check(opts['--v5-db']||opts['--v6-collection'],'Supply at least one explicit diK generation');
  const collection=fs.realpathSync(opts['--collection']),dik=fs.realpathSync(opts['--dik']),projects=opts['--projects']?fs.realpathSync(opts['--projects']):null,out=path.resolve(opts['--out']);const v5=opts['--v5-db']?fs.realpathSync(opts['--v5-db']):null,v6=opts['--v6-collection']?fs.realpathSync(opts['--v6-collection']):null,handoff=opts['--reviewed-handoff']?fs.realpathSync(opts['--reviewed-handoff']):null;check(Boolean(handoff)===Boolean(opts['--handoff-sha256']),'Reviewed handoff and digest must be supplied together');
- newOutput(out,[root,collection,dik,projects,v5,v6,handoff]);check(fs.existsSync(path.join(dik,'src/dik/cli.py')),'diK source not found');check(fs.existsSync(path.join(root,'light/src/assets/logo_k.svg')),'Official logo missing; restore light/src/assets/logo_k.svg');
+ const r7=opts['--r7-db']?fs.realpathSync(opts['--r7-db']):null;check(!r7||v6,'R7 requires matching V6 collection');
+ newOutput(out,[root,collection,dik,projects,v5,v6,handoff,r7]);check(fs.existsSync(path.join(dik,'src/dik/cli.py')),'diK source not found');check(fs.existsSync(path.join(root,'light/src/assets/logo_k.svg')),'Official logo missing; restore light/src/assets/logo_k.svg');
  const scopes=audit(collection);check(scopes.total===Number(opts['--expected-count']),'Collection count mismatch');check(!scopes.rows.some(r=>r.status==='BLOCKED'),'Collection integrity audit refused');
  const selected=scopes.rows.filter(r=>!opts['--slug']||r.slug===opts['--slug']);check(selected.length,'Unknown slug');
  fs.mkdirSync(out,{recursive:true});const rawDir=path.join(out,'private-reports');fs.mkdirSync(rawDir);write(path.join(rawDir,'collection-audit.json'),json(scopes));
@@ -92,7 +94,7 @@ function main(){const opts={};const args=process.argv.slice(2);for(let i=0;i<arg
  if(handoff){const target=path.join(out,'reviewed');run(process.execPath,['scripts/prepare-ml6-handoff.mjs',collection,handoff,target,opts['--handoff-sha256']]);build.push('--localizations',path.join(target,'localizations'));}
  run(process.execPath,build);check(inspectSite(base).github_pages_gate==='BLOCK_REAL_COLLECTION','Unexpected base C4 gate');
  const catalog=JSON.parse(fs.readFileSync(path.join(base,'data/catalog.json')));check(catalog.lexical_source===undefined,'Unexpected base lexical source');
- const patched=patchReader(fs.readFileSync(path.join(base,'app.js'),'utf8'));const prepared=[],summary=[];let exported=0;
+ const patched=patchReader(fs.readFileSync(path.join(base,'app.js'),'utf8'));const prepared=[],summary=[];let exported=0,r7Added=0,r7Journal=null;
  const python=opts['--python']||'py',prefix=/^py(?:\.exe)?$/i.test(path.basename(python))?['-3']:[];
  const env={...process.env,PYTHONPATH:path.join(dik,'src'),PYTHONUTF8:'1',PYTHONDONTWRITEBYTECODE:'1'};
  run(python,[...prefix,'-m','dik','--version'],{env});
@@ -101,11 +103,12 @@ function main(){const opts={};const args=process.argv.slice(2);for(let i=0;i<arg
    const candidates=projectFor(collection,projects,slug);let project=null;
    for(const p of candidates){try{const profile=JSON.parse(fs.readFileSync(path.join(p,'.kristal/v11/authoring.json')));const g=fs.realpathSync(path.resolve(p,profile.graph));if(inside(fs.realpathSync(p),g)&&sameDigest(hash(fs.readFileSync(g)),scope.graph_sha256)){project=p;break;}}catch{}}
    if(!project){summary.push({slug,status:'NO_EXACT_AUTHORING_PROJECT',candidates:candidates.length});continue;}
-   const output=path.join(rawDir,slug+'.json');const command=[...prefix,'-m','dik','dictionaries','resolve-batch','--kristal',project,'--locale',...LANGS,'--output',output];if(v5)command.push('--v5-db',v5);if(v6)command.push('--v6-collection',v6);
-   const r=spawnSync(python,command,{cwd:dik,env,stdio:['ignore','ignore','inherit']});if(r.error||r.status!==0){summary.push({slug,status:'DIK_FAILED',exitCode:r.status});continue;}
-   try{const bytes=fs.readFileSync(output),report=JSON.parse(bytes),result=compileReport(report,scope,bundle,hash(bytes));prepared.push({row,bundle,...result});exported+=result.total;summary.push({slug,status:result.total?'CANDIDATE_LABELS':'NO_LABELS',...{identities:result.identities,coverage:result.counts},generation:report.operational_v5_generation,report_sha256:hash(bytes)});}catch(e){summary.push({slug,status:'REPORT_REFUSED',reason:e.message});}
+   const output=path.join(rawDir,slug+'.json');const command=r7?[...prefix,path.join(root,'scripts/resolve-light-r7.py'),'--kristal',project,'--r7-db',r7,'--output',output]:[...prefix,'-m','dik','dictionaries','resolve-batch','--kristal',project,'--locale',...LANGS,'--output',output];if(v5)command.push('--v5-db',v5);if(v6)command.push('--v6-collection',v6);
+   const r=spawnSync(python,command,{cwd:dik,env,stdio:['ignore','ignore','inherit']});if(r.error||r.status!==0){check(!r7,'R7 resolution failed for '+slug+'; no private site produced');summary.push({slug,status:'DIK_FAILED',exitCode:r.status});continue;}
+   try{const bytes=fs.readFileSync(output),report=JSON.parse(bytes),result=compileReport(report,scope,bundle,hash(bytes));if(r7){const ext=report.r7_extension;check(ext?.mapping_policy==='accepted_exact_only'&&ext.publication_authorized===false&&Number.isInteger(ext.counts?.r7_added??0)&&Number.isInteger(ext.decision_events)&&Number.isInteger(ext.latest_event_id),'Invalid R7 receipt');const j=JSON.stringify([ext.generation,ext.decision_events,ext.latest_event_id]);check(r7Journal===null||r7Journal===j,'R7 journal changed during build');r7Journal=j;r7Added+=ext.counts.r7_added??0;}prepared.push({row,bundle,...result});exported+=result.total;summary.push({slug,status:result.total?'CANDIDATE_LABELS':'NO_LABELS',...{identities:result.identities,coverage:result.counts},generation:report.operational_v5_generation,...(r7?{r7:report.r7_extension}:{}),report_sha256:hash(bytes)});}catch(e){check(!r7,'R7 report refused for '+slug+': '+e.message);summary.push({slug,status:'REPORT_REFUSED',reason:e.message});}
  }
- const reportPath=path.join(out,'ML6-REPORT.json');const report={format:'light.private-dik-preview-report/1',publication_authorized:false,base_site:base,private_site:site,selected:selected.length,exact_candidate_labels:exported,rows:summary};write(reportPath,json(report));
+ const reportPath=path.join(out,'ML6-REPORT.json');const report={format:'light.private-dik-preview-report/1',publication_authorized:false,base_site:base,private_site:site,selected:selected.length,exact_candidate_labels:exported,r7_requested:!!r7,r7_added_before_projection:r7Added,r7_journal:r7Journal?JSON.parse(r7Journal):null,rows:summary};write(reportPath,json(report));
+ check(!r7||r7Journal!==null,'No R7 project receipt; no private site produced');
  check(exported>0,'No exact labels could be compiled. See '+reportPath+'; no private site produced.');
  fs.cpSync(base,site,{recursive:true,errorOnExist:true,force:false});
  // Preserve admitted labels in the reviewed base; combine only in the private copy.
@@ -117,6 +120,13 @@ function main(){const opts={};const args=process.argv.slice(2);for(let i=0;i<arg
  // The existing C4 gate must refuse this artefact even if it contains only reviewed rows.
  let refused=false;try{inspectSite(site);}catch(e){refused=e.code==='SOURCE_BETA_ONLY'||String(e.message).includes('Source-only beta');}check(refused,'Private site not refused by C4; do not serve.');
  write(path.join(site,'PRIVATE-DO-NOT-PUBLISH.txt'),'Private local candidate preview. No publication authorization.\n');
- console.log('ML6 report: '+reportPath);console.log('Exact candidate labels: '+exported+'; Kristals with labels: '+summary.filter(r=>r.status==='CANDIDATE_LABELS').length+'/'+selected.length);for(const r of summary.filter(r=>!['CANDIDATE_LABELS','DOCUMENTARY_OR_NATIVE'].includes(r.status)))console.warn(r.slug+': '+r.status);console.log('Private local site: '+site);
+ // A scoped lexical preview retains the complete base collection, but does not
+ // claim a complete transversal index. Full private builds always index.
+ if(selected.length===scopes.rows.length){
+   const refs=buildIndex(collection,out);
+   report.shared_references={status:'INDEXED_PRIVATE',...refs};
+ }else{report.shared_references={status:'SKIPPED_PARTIAL_LEXICAL_SCOPE',publication_authorized:false};}
+ fs.writeFileSync(reportPath,json(report));
+ console.log('ML6 report: '+reportPath);if(r7)console.log('R7 exact additions before projection: '+r7Added);console.log('Exact candidate labels: '+exported+'; Kristals with labels: '+summary.filter(r=>r.status==='CANDIDATE_LABELS').length+'/'+selected.length);for(const r of summary.filter(r=>!['CANDIDATE_LABELS','DOCUMENTARY_OR_NATIVE'].includes(r.status)))console.warn(r.slug+': '+r.status);console.log('Private local site: '+site);
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main();

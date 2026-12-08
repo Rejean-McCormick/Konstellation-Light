@@ -1,3 +1,11 @@
+<!-- koa-c1-docs-20261207:begin -->
+## 2026-12-07 — Consolidation locale et documentation (sans changement de version)
+
+- Lecteur statique : aperçu privé ML6 V5/V6/R7, index transversal vérifié, globe + Language.
+- [Mode d’emploi IA, preuves et limites](docs/ai/USAGE_C1.md).
+- Les qualifications indépendantes et autorisations de publication ne sont pas acquises.
+<!-- koa-c1-docs-20261207:end -->
+
 ## 0.5.2-semantic-presentation-preview — 2026-10-26
 
 - Controlled alignment of the **display layer** with full Konstellation (October 17): known Wikidata properties, cautious documentary terminology and local word-based search in candidate semantic previews.

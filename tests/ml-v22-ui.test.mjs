@@ -45,9 +45,10 @@ test('Discover renders real topic links and documents in all 6 languages',()=>{
  for(const lang of PRIORITY_LANGUAGES){
   const target=node('root'), truncation={};
   const context={state:{bundle:{slug:'accounting',title:'Source',nodes:[],reading:{intro:'Original',overview_path:'README.md',topics:[{title:'Topic original',detail:'Detail original',section:'Section',line:2}],documents:[{title:'Document original',excerpt:'Excerpt original',sections:[{title:'Section original',line:3}],path:'README.md',heading_line:1}]}},query:''},element:node,t:k=>uiText(lang,k),displayKristalTitle:()=> 'Title',sourceAnchor:(text,path,line)=>({...node('a','source',text),path,line}),drawGuidedReading:()=>{},isKnowledge:()=>false,actionButton:label=>node('button','',label),$:()=>truncation,target};
-  vm.runInNewContext(code+'\ndrawDiscover(target);',context);
+  const titleHelpers=app.slice(app.indexOf('const activeReading ='),app.indexOf('const displayDescription ='));
+  vm.runInNewContext(titleHelpers+'\n'+code+'\ndrawDiscover(target);',context);
   const nodes=walk(target);assert.ok(nodes.some(n=>n.cls==='v20-intro'));assert.ok(nodes.some(n=>n.cls==='v20-topic'));assert.ok(nodes.some(n=>n.cls==='v20-document'));
   assert.ok(nodes.some(n=>n.tag==='a'&&n.line===2&&n.text===uiText(lang,'sourceLink')));
-  assert.ok(nodes.some(n=>n.text==='Topic original'));assert.match(truncation.textContent,/1\/1/);
+  assert.ok(nodes.some(n=>n.text==='Topic original'));assert.ok(nodes.some(n=>n.tag==='h4'&&n.text==='Document original')); assert.match(truncation.textContent,/1\/1/);
  }
 });
