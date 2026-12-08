@@ -1,4 +1,4 @@
-import {PRIORITY_LANGUAGES,priorityLocale,searchProfile,eligibleDescriptors,initialUi,uiText,uiFormat,translateShell,localizedTitle} from './ui-languages.mjs';
+import {PRIORITY_LANGUAGES,priorityLocale,searchProfile,eligibleDescriptors,uiText,uiFormat,translateShell,localizedTitle} from './ui-languages.mjs';
 import {clampSatellites, graphNeighborhood, navigationPath, buildNeighborIndex, previewNeighbors, readableKnowledgeEdges, connectedEntry, secondaryRing} from './graph-core.mjs';
 import {portraitFor, orbitPreview} from './profile.mjs';
 import {directNeighborPages, connectedEntryPoints, graphCaptionLines, readableMapPositions, mapGeometrySafe} from './exploration-v19.mjs';
@@ -99,7 +99,19 @@ const state = { catalog: null, bundle: null, selection: null, query: '', lens: '
 const ML_PREF_KEY='konstellation-light-search-locales-v1';
 const UI_PREF_KEY='konstellation-light-ui-language-v1';
 let savedUi=null;try{savedUi=localStorage.getItem(UI_PREF_KEY);}catch{}
-const activeUi=initialUi(new URLSearchParams(location.search).get('ui'),savedUi);
+// Browser language is a presentation preference, not a knowledge locale admission.
+function supportedUiLocale(value, allowed) {
+  if (typeof value !== 'string') return null;
+  const tag=value.trim().toLowerCase();
+  if (!/^[a-z]{2,3}(?:-[a-z0-9]{1,8})*$/.test(tag)) return null;
+  return allowed.includes(tag) ? tag : allowed.includes(tag.split('-')[0]) ? tag.split('-')[0] : null;
+}
+function resolveBrowserUi(requested, saved, browserLanguages, browserLanguage, allowed) {
+  const preferences=[requested,saved,...(Array.isArray(browserLanguages)?browserLanguages:[]),browserLanguage];
+  for(const value of preferences) { const locale=supportedUiLocale(value,allowed); if(locale) return locale; }
+  return 'en';
+}
+const activeUi=resolveBrowserUi(new URLSearchParams(location.search).get('ui'),savedUi,navigator.languages,navigator.language,PRIORITY_LANGUAGES);
 document.documentElement.lang=activeUi;
 const uiLocale=()=>activeUi;
 const t=key=>uiText(activeUi,key);
