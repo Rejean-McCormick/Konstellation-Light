@@ -5,12 +5,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {readerRoute,isKnowledgeRoute} from '../server/integrations/ku5_private_route.mjs';
+import {serveKU6UI,isKU6UI} from '../server/integrations/ku6e_private_ui.mjs';
 const root = fs.realpathSync(process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../light/site'));
 const types={'.svg':'image/svg+xml','.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8'};
 const ku5fRoute=readerRoute('light'); // KU5-F explicit opt-in
 const server=http.createServer(async (req,res)=>{
  try {
    const u=new URL(req.url,'http://127.0.0.1');
+   if(isKU6UI(u.pathname)) return serveKU6UI(req,res,u.pathname,'light',{root});
    if(isKnowledgeRoute(u.pathname)) {
      const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Cross-Origin-Resource-Policy':'same-origin'};
      try {const result=await ku5fRoute.handle(req,u.pathname,{root});res.writeHead(200,headers).end(JSON.stringify(result));}
