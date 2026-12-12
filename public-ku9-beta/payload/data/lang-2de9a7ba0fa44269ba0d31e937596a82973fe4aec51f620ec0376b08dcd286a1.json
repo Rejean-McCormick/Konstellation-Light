@@ -1,0 +1,2343 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "chemistry",
+  "state_ref": "urn:kristal:state:chemistry",
+  "surface_digest": "sha256:6defa7adc7cc60ad77cee08ce45e5d039d48358a4c137794b42b14ec5f1830a8",
+  "locale": "de",
+  "entries": [
+    {
+      "node_id": "KQ102417200773084385602284048115679717868",
+      "label": "Proleptischer Gregorianischer Kalender",
+      "definition": "Erweiterung des Gregorianischen Kalenders auf die Zeit vor seiner Einführung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ104955437186653881853325536907137637382",
+      "label": "aromatische Kohlenwasserstoffe",
+      "definition": "organische Verbindungen mit einem Molekülring",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q230731@2542725027",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ107008729733228277674611983182188758704",
+      "label": "Niob",
+      "aliases": [
+        "Niobium",
+        "Columbium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Nb und der Ordnungszahl 41",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1046@2581060549",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ107460106081945550467038666850022900040",
+      "label": "Reaktionsgeschwindigkeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3394849@2502010358",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ117757359127945209989263212893866048270",
+      "label": "Gramm pro Kilogramm",
+      "definition": "Masse in Gramm relativ zu der Masse eines Kilogramms.",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21061369@2531376228",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ120131166258073280838824127114080826296",
+      "label": "Carbonylgruppe",
+      "aliases": [
+        "Karbonylgruppe",
+        "Carbonygruppe",
+        "Carbonylverbindung",
+        "Oxogruppe",
+        "Carbonylverbindungen",
+        "CO-Gruppe",
+        "Carbonyl",
+        "Carbonyle"
+      ],
+      "definition": "funktionelle Gruppe organischer Verbindungen mit Sauerstoff in Doppelbindung C=O",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q201479@2572436131",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ122270718385615797667758979656308840417",
+      "label": "Alkene",
+      "aliases": [
+        "Olephin",
+        "Olefin",
+        "Alken"
+      ],
+      "definition": "chemische Stoffgruppe",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q81406@2550534191",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ126298006237967838645708982958299991595",
+      "label": "physikalische Atmosphäre",
+      "aliases": [
+        "Normdruck",
+        "Atmosphäre"
+      ],
+      "definition": "gewählter Wert des Drucks, 101325 Pa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q177974@2581348770",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ126913402906043527895983971521598938444",
+      "label": "Jahr",
+      "definition": "periodischer wiederkehrender Zeitraum",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q577@2580227394",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ127587743919596354426765842306544119155",
+      "label": "Millinewton pro Meter",
+      "definition": "Maßeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q26156132@2557499466",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ127798747811627586467467104957172823205",
+      "label": "Gramm pro Kubikzentimeter",
+      "aliases": [
+        "Gramm pro Kubikcentimeter"
+      ],
+      "definition": "Dichtemaß im CGS-Einheitensystem",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13147228@2560043025",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ134604206312213985269783997049877181506",
+      "label": "Natriumkation",
+      "aliases": [
+        "Natriumion"
+      ],
+      "definition": "Kation",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3154110@2576042547",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ135885057226546027853478519425592710241",
+      "label": "Hydroxygruppe",
+      "aliases": [
+        "Phenolische Hydroxygruppe",
+        "OH-Gruppe",
+        "Hydroxyverbindungen",
+        "Alkoholgruppe",
+        "Hydroxyl-Gruppe",
+        "Hydroxyle",
+        "Hydroxylgruppe",
+        "Hydroxy-Gruppe",
+        "Hydroxy",
+        "alkoholische Hydroxygruppe"
+      ],
+      "definition": "funktionelle Gruppe organischer Verbindungen -OH",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q104116@2580224707",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ137129049414238511013492115554075417080",
+      "label": "Francium",
+      "aliases": [
+        "Virginium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Fr und der Ordnungszahl 87",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q671@2579411078",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ137989318244574636467769878017190071076",
+      "label": "Übergangsmetalle",
+      "aliases": [
+        "Übergangsmetall"
+      ],
+      "definition": "Gruppe von chemischen Elementen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19588@2581371658",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ143745970404661975994047670699630233805",
+      "label": "Joule pro Kilogrammkelvin",
+      "aliases": [
+        "Joule pro Kilogramm-Kelvin"
+      ],
+      "definition": "SI-Einheit der spezifischen Entropie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3085309@2488286917",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ148922876573313887380084547867293452383",
+      "label": "Spezies",
+      "aliases": [
+        "Chemische Spezies"
+      ],
+      "definition": "bestimmte Sorte von Teilchen (Atomen, Molekülen oder dergleichen)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q899336@2482490199",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ152244661755265768010770597626493936811",
+      "label": "Salpetersäure",
+      "aliases": [
+        "Dioxidohydroxidostickstoff",
+        "Hydrogennitrat",
+        "Scheidewasser",
+        "Nitrose Gase"
+      ],
+      "definition": "anorganische Säure",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q83320@2576753899",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ154451769688395333836102806153996889928",
+      "label": "Kubikzentimeter pro Mol",
+      "definition": "Einheit des molaren Volumens",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q24008537@2374823977",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ155805320888299911609752678222446816992",
+      "label": "Carbonsäuren",
+      "aliases": [
+        "Karbonsäure",
+        "Alkoholsäure",
+        "Carbonsäure",
+        "Alkoholische Säure",
+        "Carboxylsäuren",
+        "Karbonsäuren",
+        "Carboxylsäure"
+      ],
+      "definition": "Säuren mit Kohlenstoff",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q134856@2581176354",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ161706212144649078543348900940238906264",
+      "label": "Infrarotspektroskopie",
+      "aliases": [
+        "Infrarotspektrum",
+        "IR-Spektroskopie",
+        "Infrarot-Spektroskopie",
+        "Infrarotspektrometer",
+        "IR-Methode",
+        "IR-Spektrometer",
+        "Interpretation von IR-Spektren",
+        "Ultrarotspektrokopie"
+      ],
+      "definition": "physikalisches Analyseverfahren",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q70906@2567832627",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ163530394970748318481573227083967531866",
+      "label": "Elektronenvolt",
+      "aliases": [
+        "eV",
+        "Elektronen-Volt",
+        "Elektronvolt"
+      ],
+      "definition": "Maßeinheit für Energie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q83327@2577380300",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ16427134660292678853371873636941497269",
+      "label": "Chlorid Anion",
+      "aliases": [
+        "Cl-",
+        "Chlorid"
+      ],
+      "definition": "Anion",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q108200@2517383250",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ164276096825251222506245375325538085393",
+      "label": "Schwefelsäure",
+      "definition": "starke Säure des Schwefels",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4118@2573863478",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ168238005854564897797619677730932600323",
+      "label": "Mikrometer pro Meterkelvin",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q56025776@2314653115",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ169151434755885285155413770749626088565",
+      "label": "Siemens pro Meter",
+      "definition": "SI-Einheit der elektrischen Leitfähigkeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q80842107@2580175162",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ16961904397675892934551402907868034632",
+      "label": "Mendelevium",
+      "aliases": [
+        "Mendelejewium"
+      ],
+      "definition": "künstlich erzeugtes chemisches Element mit dem Symbol Md und der Ordnungszahl 101",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1898@2581361259",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ170283470191181966969999688422379704277",
+      "label": "Roentgenium",
+      "aliases": [
+        "Unununium",
+        "Element 111",
+        "Eka-Gold",
+        "Röntgenium"
+      ],
+      "definition": "künstlich erzeugtes chemisches Element mit dem Symbol Rg und der Ordnungszahl 111",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1272@2579389160",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ172568949471860040356848008288521353296",
+      "label": "Kilopascal",
+      "aliases": [
+        "kPa"
+      ],
+      "definition": "Druckeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21064807@2581375559",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ178589985052099793004553516487987260465",
+      "label": "UV/VIS-Spektroskopie",
+      "aliases": [
+        "UVVIS",
+        "UV/VIS",
+        "Elektromagnetische Spektroskopie",
+        "Elektronenabsorptionsspektroskopie",
+        "UV-Spektroskopie"
+      ],
+      "definition": "Verfahren zur Ermittlung molekularer Eigenschaften durch Messung von Strahlungsabsorption im sichtbaren und UV-Licht",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q898426@2553048403",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ186816930614389858702006243896083565200",
+      "label": "Nitrate",
+      "aliases": [
+        "Nitrat"
+      ],
+      "definition": "Anion bestehend aus Stickstoff und Sauerstoff",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182168@2479664184",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ187798234532269083597668757623855556868",
+      "label": "Livermorium",
+      "aliases": [
+        "Ununhexium",
+        "Eka-Polonium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Lv und der Ordnungszahl 116",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1304@2579386107",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ19115950250848770290952336759120613636",
+      "label": "chemische Reaktion",
+      "aliases": [
+        "Stoffumwandlung",
+        "Stoffumsetzung",
+        "Nebenreaktion",
+        "Reaktion",
+        "chemische Reaktionsart",
+        "Stoffumwandlungsprozess"
+      ],
+      "definition": "Vorgang, bei dem eine oder mehrere chemische Verbindungen in andere umgewandelt werden",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q36534@2580027410",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ192332899156288284428559831813727401991",
+      "label": "Brommethan",
+      "aliases": [
+        "Brommethyl",
+        "Methylbromid"
+      ],
+      "definition": "chemische Verbindung, Schädlingsbekämpfungsgas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q421758@2581262863",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ196946930433101691663201649146878625949",
+      "label": "Lutetium",
+      "aliases": [
+        "Cassiopeium",
+        "Kassiopeium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Lu und der Ordnungszahl 71",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1857@2581352120",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ196982810341763598486280945580968784660",
+      "label": "chemische Verschiebung",
+      "definition": "relative Verschiebung der charakteristischen Resonanzlinie eines Moleküls bei NMR Messung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q899127@2547633352",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ197314354636029932450752742481806615192",
+      "label": "Stunde",
+      "aliases": [
+        "SI-Stunde",
+        "Volle Stunde",
+        "Std"
+      ],
+      "definition": "vierundzwanzigster Teil eines Tages",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25235@2580120685",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ198995779081266972634433343381567711006",
+      "label": "Kohlenstoffgruppe",
+      "aliases": [
+        "Gruppe-14-Element",
+        "Tetrel",
+        "Kohlenstoff-Gruppe",
+        "Kohlenstoff-Silicium-Gruppe",
+        "14. Gruppe",
+        "Kohlenstoff-Silizium-Gruppe",
+        "Tetrele",
+        "14. Hauptgruppe",
+        "14. Hauptgruppe des Periodensystems"
+      ],
+      "definition": "Chemische Elemente der 14. Gruppe des Periodensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q106693@2575121351",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ202054597381925630762066267736715410294",
+      "label": "Lanthan",
+      "definition": "chemisches Element mit dem Symbol La und der Ordnungszahl 57",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1801@2581334557",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ211936013429969109068340988811980954678",
+      "label": "Essigsäure",
+      "aliases": [
+        "Haushaltsessig",
+        "Methancarbonsäure",
+        "Acetoxylsäure",
+        "Ethansäure",
+        "Säureessig",
+        "Acetylsäure",
+        "Eisessig",
+        "Ethoxylsäure",
+        "Äthansäure",
+        "Methylcarbonsäure",
+        "Holzsäure",
+        "Essigessenz"
+      ],
+      "definition": "Ethansäure, einprotonige Carbonsäure",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q47512@2578525449",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ213007478884844481977987568265991360447",
+      "label": "Oxidation",
+      "definition": "chemische Reaktion, bei der Elektronen abgegeben werden",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1786087@2565116732",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ215064838239610839970904706198348645545",
+      "label": "s-Block",
+      "definition": "Block des Periodensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q208106@2566520640",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ218456012624888119552997176844225701432",
+      "label": "Kohlenstoffdioxid",
+      "aliases": [
+        "Kohlendioxid"
+      ],
+      "definition": "chemische Verbindung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1997@2581374911",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ222980684103351945895563724033846479282",
+      "label": "Kilogramm pro Kubikmeter",
+      "aliases": [
+        "kg/m³"
+      ],
+      "definition": "SI-Einheit der Massendichte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q844211@2561097897",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ223508383744009753467096238318351871373",
+      "label": "Megapascal",
+      "aliases": [
+        "MPa",
+        "Mega Pascal",
+        "N/mm²"
+      ],
+      "definition": "Druckeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21062777@2374825961",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ228516740591860686184851007113293560933",
+      "label": "Bohrium",
+      "definition": "chemisches Element mit dem Symbol Bh und der Ordnungszahl 107",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1249@2579562639",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ23007000921377674622624240484275383724",
+      "label": "molekulare Entität",
+      "aliases": [
+        "molekulare Einheit"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2393187@2575702819",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ235792331041112904799571534133228104800",
+      "label": "Debye",
+      "definition": "elektromagnetische Einheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q40603@2565491986",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236161806556795192097633036016101864294",
+      "label": "Borgruppe",
+      "aliases": [
+        "Bor-Gruppe",
+        "Erdmetalle",
+        "13. Gruppe",
+        "Gruppe-13-Element",
+        "Bor-Aluminium-Gruppe",
+        "13. Hauptgruppe",
+        "13. Hauptgruppe des Periodensystems"
+      ],
+      "definition": "Chemische Elemente der 13. Gruppe des Periodensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q189294@2575121327",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ238224412870661265917480681257562355573",
+      "label": "d-Block",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q214503@2566521034",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ242525703142131657663034475827863900698",
+      "label": "Dubnium",
+      "aliases": [
+        "Hahnium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Db und der Ordnungszahl 105",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1232@2579562792",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ242609954844175055617312404850241311980",
+      "label": "Joule pro Molkelvin",
+      "aliases": [
+        "Joule pro Mol-Kelvin"
+      ],
+      "definition": "Einheit der molaren Entropie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q20966455@2457858526",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ242821392211805553886118466805686420075",
+      "label": "Millipascalsekunde",
+      "aliases": [
+        "mPa·s"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q26158194@2455721310",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ245597339182766724945468235583384938319",
+      "label": "Alkane",
+      "aliases": [
+        "Paraffine",
+        "Grenzkohlenwasserstoffe"
+      ],
+      "definition": "Gruppe aliphatischer organischer Verbindungen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41581@2581496442",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ251527445670679531220198561117358778381",
+      "label": "Verdampfen",
+      "definition": "Art von Phasenübergang",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6452502@2567839936",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ252646715535303147767297167155194545072",
+      "label": "Grad Fahrenheit",
+      "definition": "Maßeinheit für Temperatur",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q42289@2581573119",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253962590656901245124713435933706367434",
+      "label": "nichtnegative ganze Zahl",
+      "aliases": [
+        "Natürliche Zahlen mit 0"
+      ],
+      "definition": "natürliche Zahl oder 0",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28920052@2552388945",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ256658446164746650045862786896388628201",
+      "label": "Watt pro Meterkelvin",
+      "aliases": [
+        "Watt pro Meter-Kelvinunterschied",
+        "Watt pro Meter-Kelvin"
+      ],
+      "definition": "SI-Einheit der Wärmeleitfähigkeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1463969@2580175555",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ261514709112750589151258194560361317016",
+      "label": "Actinoide",
+      "aliases": [
+        "Aktinide"
+      ],
+      "definition": "Gruppe von chemischen Elementen mit Ordnungszahlen 90 bis 103",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19577@2581371631",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ261518764817940016651498004253468312589",
+      "label": "Aktivierungsenergie",
+      "definition": "Energie, die bei einer chemischen Reaktion vorhanden sein muss, damit die Reaktion abläuft",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q190474@2574823273",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ262052263453715028211051034678647722263",
+      "label": "Torr",
+      "aliases": [
+        "Millimeter-Quecksilbersäule",
+        "mm Hg"
+      ],
+      "definition": "Druckeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q185648@2563878241",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ263200875659217435705383228577218442755",
+      "label": "Wasserstoffbrückenbindung",
+      "aliases": [
+        "H-Brückenbindungen",
+        "Wasserstoffbrücken-Bindung",
+        "Wasserstoffbrücken",
+        "H-Brücken",
+        "Wasserstoffbrücke"
+      ],
+      "definition": "Form der Nebenvalenzbindung aufgrund zwischenmolekularer Kraft",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q169324@2581308613",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ265460724619008927105428206479545030614",
+      "label": "Carboxygruppe",
+      "aliases": [
+        "Carboxylgruppe",
+        "Carboxyl-Gruppe",
+        "Carboxyl",
+        "Carboxy"
+      ],
+      "definition": "funktionelle Gruppe der Carbonsäuren -COOH",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q909913@2576036184",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ26631424122665911547147406774765792603",
+      "label": "Gramm pro 100 Gramm des Lösungsmittels",
+      "definition": "Einheit der Konzentration",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21127659@2534369051",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ266430124550817224696873149634493192169",
+      "label": "atomare Masseneinheit",
+      "aliases": [
+        "Atommasseneinheit",
+        "Dalton",
+        "atomare Masseeinheit",
+        "vereinheitlichte atomare Masseneinheit"
+      ],
+      "definition": "Maßeinheit für Masse von Atomen oder Molekülen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q483261@2580653337",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ276295376247475320518805415185402775251",
+      "label": "Kohlenhydrate",
+      "aliases": [
+        "Kohlehydrate",
+        "Makrosaccharide",
+        "Saccharide",
+        "Kohlenstoffhydrate"
+      ],
+      "definition": "organische Verbindungen, Stoffklasse mit Zuckern und Stärken",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11358@2578525563",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ279962424488598080393001268285525841343",
+      "label": "Milligramm pro Kubikmeter",
+      "definition": "Einheit der Konzentration",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21077820@2374827531",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ284038092027207410573715407568194682972",
+      "label": "Gramm pro Liter",
+      "definition": "Maßeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q834105@2575543374",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ2894720210744402216526225771693777614",
+      "label": "Kilojoule pro Mol",
+      "definition": "SI-Einheit der molaren Energie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q752197@2401454608",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ292831432271123604956586983599159440759",
+      "label": "Milligramm pro Liter",
+      "definition": "Einheit der Dichte und Konzentration",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q55726194@2575544808",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ295354325933195743734317327766393427102",
+      "label": "Chlorwasserstoff",
+      "aliases": [
+        "Chloran",
+        "Hydrogenchlorid",
+        "HCl",
+        "Salzsäure wasserfrei",
+        "Wasserstoffchlorid",
+        "Salzsäuregas"
+      ],
+      "definition": "chemische Verbindung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q211086@2563308441",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ29610746164716188459148053240818260302",
+      "label": "Bromide",
+      "aliases": [
+        "Bromid",
+        "Bromsalz",
+        "Bromsalze"
+      ],
+      "definition": "Salze der Bromwasserstoffsäure (HBr)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q422423@2581511338",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ296680693846047512073991744738361323990",
+      "label": "Moscovium",
+      "aliases": [
+        "Eka-Bismut"
+      ],
+      "definition": "künstliches chemisches Element mit dem Symbol Mc und der Ordnungszahl 115",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1303@2579387106",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ297249033979881929058192709785481195428",
+      "label": "Kelvin",
+      "aliases": [
+        "Grad Kelvin",
+        "K"
+      ],
+      "definition": "SI-Einheit der thermodynamischen Temperatur",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11579@2580348514",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ299616501261355558741499340254746158334",
+      "label": "Wasserstoffperoxid",
+      "aliases": [
+        "H2O2",
+        "Test peroxide",
+        "Wasserstoffsuperoxid",
+        "Wasserstoffperoxyd",
+        "Dioxidodiwasserstoff",
+        "Wasserstoffsuperoxyd",
+        "Μ-1κO,2κO′-Dioxidodiwasserstoff",
+        "Aktivsauerstoff",
+        "Perhydrol",
+        "Hydrogenperoxid"
+      ],
+      "definition": "chemische Verbindung aus Wasserstoff und Sauerstoff",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q171877@2581317796",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ300370159283200386520301077908892992828",
+      "label": "Kernspinresonanzspektroskopie",
+      "aliases": [
+        "Kernresonanzspektroskopie"
+      ],
+      "definition": "Spektroskopische Analysemethode auf Basis von Übergängen zwischen Kernspinzuständen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q10359898@2581056189",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ301117488822086889048905177743290614144",
+      "label": "Minute",
+      "aliases": [
+        "min"
+      ],
+      "definition": "Zeiteinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7727@2576960359",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ301254844844048949390124426590546375508",
+      "label": "molekularer Stickstoff",
+      "aliases": [
+        "Distickstoff",
+        "N2"
+      ],
+      "definition": "chemische Verbindung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2370426@2549576533",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ301267302248688029491824539434753159683",
+      "label": "Nanometer",
+      "aliases": [
+        "nm"
+      ],
+      "definition": "Längenmaß",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q178674@2573575239",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ305981039604716089493398540307900508874",
+      "label": "Oganesson",
+      "aliases": [
+        "Eka-Radon",
+        "Ununoctium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Og und der Ordnungszahl 118",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1307@2579385295",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ310555298322675225127427580626747352516",
+      "label": "Pascal",
+      "aliases": [
+        "Pa"
+      ],
+      "definition": "SI-Einheit des Drucks und der mechanischen Spannung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q44395@2580346538",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ310899057465000356821467966580221874158",
+      "label": "Ångström",
+      "aliases": [
+        "Å"
+      ],
+      "definition": "Längeneinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q81454@2581347750",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ310961806993790704199580893845155028385",
+      "label": "Fermium",
+      "definition": "künstliches radioaktives chemisches Element mit dem Symbol Fm und der Ordnungszahl 100",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1896@2581357834",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ311151130332544142528622860110685528199",
+      "label": "Europium",
+      "definition": "chemisches Element mit dem Symbol Eu und der Ordnungszahl 63, Seltenerdmetall",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1396@2581186173",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ311210454460206053818998196539222025131",
+      "label": "Brom",
+      "aliases": [
+        "Br"
+      ],
+      "definition": "chemisches Element mit dem Symbol Br und der Ordnungszahl 35",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q879@2580645225",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ314361616386169231199536423064269400364",
+      "label": "Millimeter Quecksilbersäule",
+      "definition": "veraltete Druckeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6859652@2576768740",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ314609956244590453931539656807223596270",
+      "label": "Alkalimetalle",
+      "definition": "Chemische Elemente der 1. Gruppe des Periodensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19557@2581371422",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ316509056345292834347199430799822589841",
+      "label": "physikalischer Prozess",
+      "definition": "Prozess, der durch Physik beschrieben werden kann",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q17320256@2575685618",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ317765517656544496430529806647989453073",
+      "label": "Stickstoff",
+      "definition": "chemisches Element mit dem Symbol N und der Ordnungszahl 7",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q627@2572954364",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ32093576721386170515432463678284805077",
+      "label": "Ammoniak",
+      "definition": "gasförmige chemische Verbindung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4087@2581484301",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322793366864147535035978072356429057881",
+      "label": "Ester",
+      "aliases": [
+        "Estergruppe",
+        "Phorbolester"
+      ],
+      "definition": "Typ von organischen Verbindungen aus einer Säure und einem Alkohol",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q101487@2517883370",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ324282669892826980845471845406487061936",
+      "label": "Halogene",
+      "aliases": [
+        "17. Hauptgruppe des Periodensystems"
+      ],
+      "definition": "chemische Elemente der 17. Gruppe des Periodensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19605@2581371929",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ327029482457392146437145111662710327315",
+      "label": "Elektronegativität",
+      "definition": "Maß für die Fähigkeit eines Atoms, in einer chemischen Bindung mit ihm die Elektronendichte zu sich zu ziehen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q78974@2572949372",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ32791038986493290104306836789353257810",
+      "label": "Redoxreaktion",
+      "aliases": [
+        "Reduktions-Oxidations-Reaktion"
+      ],
+      "definition": "chemische Reaktion, bei der Elektronen übertragen werden",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q82682@2573720899",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ330685129016811666580972270378844859435",
+      "label": "kovalente Bindung",
+      "aliases": [
+        "Elektronenpaarbindung",
+        "homöopolare Bindung",
+        "Atombindung"
+      ],
+      "definition": "chemische Bindung aufgrund von gemeinsamen Elektronenpaaren",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q127920@2552109284",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ336254575001423728882126142864513448019",
+      "label": "Gramm pro Kubikmeter",
+      "aliases": [
+        "g/m3",
+        "g/m³",
+        "g/m^3"
+      ],
+      "definition": "Einheit der Dichte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21604951@2374825707",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ33834340754179017037557345090674426103",
+      "label": "Meter pro Sekunde",
+      "aliases": [
+        "m/s"
+      ],
+      "definition": "SI-Einheit der Geschwindigkeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182429@2581380226",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ36919058742185307757836726542235284753",
+      "label": "Geschwindigkeitskonstante",
+      "definition": "Proportionalitätskonstante zwischen der Reaktionsgeschwindigkeit einer chemischen Elementarreaktion und Potenzfunktionen der Konzentrationen der Edukte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q658700@2555716881",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ39704473639006140090721145749319650367",
+      "label": "Seaborgium",
+      "aliases": [
+        "Unnilhexium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Sg und der Ordnungszahl 106",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1234@2579393562",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ42279988995935056504726295706990073997",
+      "label": "Autoprotolyse",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1638091@2549080533",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ4394113326434633884391335128056223706",
+      "label": "Mineralsäuren",
+      "aliases": [
+        "Mineralsäure"
+      ],
+      "definition": "Säuremoleküle ohne Kohlenstoff",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q408683@2549998977",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ46880002671700833801976994505742904597",
+      "label": "Acetat-Ion",
+      "aliases": [
+        "Azetat",
+        "Acetat",
+        "Acetat-Anion"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q9154808@2556038496",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ48258723482914920641514889057239703384",
+      "label": "positive ganze Zahl",
+      "definition": "ganze Zahl größer als null",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q16317911@2568268245",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ51059375572981885459782672850078168896",
+      "label": "Ammonium",
+      "aliases": [
+        "Ammoniumion",
+        "Ammonium-Ion",
+        "Ammoniumsalz",
+        "Amonium"
+      ],
+      "definition": "Kation",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q190901@2580427450",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ51231066841536553434353822207263261050",
+      "label": "Fluor",
+      "definition": "chemisches Element mit dem Symbol F und der Ordnungszahl 9",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q650@2581168908",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ54523505657988050119761456543212391882",
+      "label": "Milligramm pro Kilogramm",
+      "aliases": [
+        "mg/kg"
+      ],
+      "definition": "Einheit für die letale Dosis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21091747@2374825856",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ56566130102412174637371761786884308875",
+      "label": "Alkine",
+      "aliases": [
+        "Alkin"
+      ],
+      "definition": "organische aliphatische Verbindungen mit mindestens einer Dreifachbindung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q159226@2581283745",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ56793006128380593302443606101204055304",
+      "label": "Erstarren",
+      "aliases": [
+        "gefrieren",
+        "Erstarrung",
+        "einfrieren",
+        "frieren",
+        "Gefrorenes",
+        "gefroren",
+        "Verfestigung",
+        "Kristallierung"
+      ],
+      "definition": "Übergang eines Stoffes vom flüssigen in den festen Aggregatzustand",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q108000@2581094005",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ5926663304506880713588836749415362595",
+      "label": "Grad Celsius",
+      "aliases": [
+        "Celsius",
+        "Centigrade"
+      ],
+      "definition": "SI-Einheit der Celsius-Temperatur",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25267@2581573125",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ62399476165804322319337479108477334127",
+      "label": "chemisches Gleichgewicht",
+      "aliases": [
+        "Gleichgewichtsreaktion",
+        "Phasengleichgewicht"
+      ],
+      "definition": "Zustand einer Gesamtreaktion in der Chemie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q189520@2574824559",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ63749658549890897531913945972778538694",
+      "label": "Parts per million",
+      "aliases": [
+        "Teile pro Million",
+        "Millionstel"
+      ],
+      "definition": "Faktor 10exp−6; wird in Wissenschaft und  Technik für den millionsten Teil verwendet",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21006887@2578874730",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ64549480162701293762724728660980246609",
+      "label": "Ethin",
+      "aliases": [
+        "Acetylen",
+        "Azetylen",
+        "Dissousgas",
+        "Äthin"
+      ],
+      "definition": "chemische Verbindung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q133145@2574068796",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ64978604468423568258478077127514670906",
+      "label": "Essigsäureethylester",
+      "aliases": [
+        "Ethansäureethylester",
+        "Äthylacetat",
+        "Essigäther",
+        "Essigether",
+        "Essigester",
+        "Ethylethanoat",
+        "Ethylacetat"
+      ],
+      "definition": "organische Verbindung, Lösungsmittel, Duftstoff",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q407153@2580060026",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65419857428802840015662701932056562108",
+      "label": "Copernicium",
+      "aliases": [
+        "Ununbium",
+        "Eka-Quecksilber",
+        "Kopernizium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Cn und der Ordnungszahl 112",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1278@2579388904",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65887705216258038942485028703379376981",
+      "label": "Praseodym",
+      "definition": "chemisches Element mit dem Symbol Pr und der Ordnungszahl 59",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1386@2581183451",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65933757541180260124745615323987714454",
+      "label": "Volumenprozent",
+      "aliases": [
+        "Volumprozent",
+        "Volumsprozent"
+      ],
+      "definition": "Anteilseinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2080811@2508525786",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ73659785794177101041089722357794368913",
+      "label": "Nihonium",
+      "aliases": [
+        "Ununtrium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Nh und der Ordnungszahl 113",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1301@2579904567",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ76931402425241196705472549547777317538",
+      "label": "chemische Substanz",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q43460564@2555056761",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ82848826993711670466636942233428364031",
+      "label": "Ohmmeter",
+      "definition": "SI-Einheit der elektrischen Resistivität",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1441459@2580174548",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ82959915505806784139989566539296914951",
+      "label": "p-Block",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q214483@2566520776",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ87560383217192897706536025672447369926",
+      "label": "Hassium",
+      "definition": "chemisches Element mit dem Symbol Hs und der Ordnungszahl 108",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1252@2579391828",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ89479105852868240601630982841114068581",
+      "label": "Hertz",
+      "aliases": [
+        "Hz"
+      ],
+      "definition": "SI-Einheit der Frequenz",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q39369@2580346384",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ90022722677755014635433797698832143519",
+      "label": "Quadratzentimeter pro Sekunde",
+      "definition": "Einheit der kinematischen Viskosität",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q26162545@2455394702",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ90755070382776419971257750968933610377",
+      "label": "chemische Formel",
+      "definition": "Zusammensetzung chemischer Verbindungen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q83147@2547267665",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91508230817427478359575168899063434779",
+      "label": "Flerovium",
+      "aliases": [
+        "Fljorowium",
+        "Ununquadium"
+      ],
+      "definition": "chemisches Element mit dem Symbol Fl und der Ordnungszahl 114",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1302@2579387783",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ95855789626936422657217414646169828282",
+      "label": "Ketone",
+      "aliases": [
+        "Keton",
+        "Alkanon",
+        "Alkanone"
+      ],
+      "definition": "Klasse organischer Verbindungen mit nicht endständiger Carbonylgruppe C=O",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q170744@2581312029",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ9611289653608254637244050179114783490",
+      "label": "molekularer Wasserstoff",
+      "aliases": [
+        "Diwasserstoff",
+        "H2"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3027893@2549579883",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ9750392088850195426364709243276239365",
+      "label": "Rutherfordium",
+      "definition": "chemisches Element mit dem Symbol Rf und der Ordnungszahl 104",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1226@2579562880",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ97605847644682865163492612365502549428",
+      "label": "Sulfat-Ion",
+      "aliases": [
+        "SO42-",
+        "SO4",
+        "Sulfat"
+      ],
+      "definition": "Anion",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q172290@2557260883",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    }
+  ]
+}

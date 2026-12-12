@@ -1,0 +1,248 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "sports",
+  "state_ref": "urn:kristal:state:sports",
+  "surface_digest": "sha256:e7c659f54009703be90987ab85b230788b4e3627973d16a3912292ecf40e5a1f",
+  "locale": "it",
+  "entries": [
+    {
+      "node_id": "KQ130253990491173126685093153425214141348",
+      "label": "durata",
+      "definition": "lunghezza del tempo di un evento o processo; qualità di un evento o processo con un inizio e una fine",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2199864@2580579028",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ164916154197415473061671076542008775186",
+      "label": "arbitro",
+      "aliases": [
+        "giudice",
+        "arbitro sportivo",
+        "giudice sportivo",
+        "giudice di gara",
+        "arbitri"
+      ],
+      "definition": "ufficiale di gara in ambito sportivo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q202648@2563156661",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ17425255265671374724346297213321531073",
+      "label": "calcio",
+      "aliases": [
+        "association football",
+        "soccer",
+        "football",
+        "calcio a 11"
+      ],
+      "definition": "sport di squadra giocato con un pallone su un campo di gioco rettangolare, con due porte, da due squadre composte da 11 giocatori",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2736@2581434230",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ183548067733518651947565362086479361378",
+      "label": "play-off",
+      "aliases": [
+        "playoff",
+        "play off"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q868291@2579457779",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ207826622257526129484528383026125230686",
+      "label": "Batter",
+      "definition": "pagina di disambiguazione di un progetto Wikimedia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1247545@2539174978",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ21784385524241722801136157574333902564",
+      "label": "ciclismo su strada",
+      "definition": "utilizzo della bicicletta su strada per fini di svago, competitivi o di trasporto",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7339484@2535063896",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ243229751029124378057867918555000485148",
+      "label": "non ha portato a termine",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1210380@2507055306",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253318756975606577018525972679933624373",
+      "label": "fase a gironi",
+      "aliases": [
+        "gironi",
+        "girone",
+        "girone d'andata",
+        "girone di ritorno",
+        "girone di andata"
+      ],
+      "definition": "fase iniziale di un torneo sportivo multifase",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2089242@2527100405",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ262819599465046993063846146393528593874",
+      "label": "nuoto",
+      "definition": "sport d'acqua",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q31920@2580666477",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ288965792143609003065243772035185765506",
+      "label": "campionato",
+      "definition": "competizione sportiva",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1079023@2576459277",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ51897761895716492621853114290125434949",
+      "label": "corsa a tappe",
+      "aliases": [
+        "corse a tappe"
+      ],
+      "definition": "tipo di corsa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1318941@2518905395",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ69489325620525227035666715709725244359",
+      "label": "sport multidisciplinare",
+      "definition": "sport che raccoglie più discipline sportive",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q31645@2575383612",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ93097430801343990866399223691888484200",
+      "label": "calendario gregoriano prolettico",
+      "definition": "estensione del calendario gregoriano per le date prima della sua introduzione",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ97948369759639386255919848333553853142",
+      "label": "hockey su ghiaccio",
+      "aliases": [
+        "hockey sul ghiaccio"
+      ],
+      "definition": "sport di squadra disputato sul ghiaccio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41466@2578783116",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    }
+  ]
+}

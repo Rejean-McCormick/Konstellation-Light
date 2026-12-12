@@ -1,0 +1,197 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "sports",
+  "state_ref": "urn:kristal:state:sports",
+  "surface_digest": "sha256:e7c659f54009703be90987ab85b230788b4e3627973d16a3912292ecf40e5a1f",
+  "locale": "fi",
+  "entries": [
+    {
+      "node_id": "KQ130253990491173126685093153425214141348",
+      "label": "kesto",
+      "aliases": [
+        "aika"
+      ],
+      "definition": "tapahtuman tai prosessin ajallinen pituus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2199864@2580579028",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ164916154197415473061671076542008775186",
+      "label": "erotuomari",
+      "aliases": [
+        "tuomari",
+        "urheilutuomari"
+      ],
+      "definition": "urheilulajien sääntöjä kentällä valvova ja tapahtuman kulkua ohjaava toimitsija",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q202648@2563156661",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ17425255265671374724346297213321531073",
+      "label": "jalkapallo",
+      "aliases": [
+        "futis"
+      ],
+      "definition": "joukkuepallopeli",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2736@2581434230",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ183548067733518651947565362086479361378",
+      "label": "pudotuspelit",
+      "aliases": [
+        "playoffs",
+        "playoff",
+        "playout"
+      ],
+      "definition": "urheilusarjan loppuottelujärjestelmä",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q868291@2579457779",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253318756975606577018525972679933624373",
+      "label": "lohkovaihe",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2089242@2527100405",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ262819599465046993063846146393528593874",
+      "label": "uinti",
+      "definition": "vedessä tapahtuva urheilu",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q31920@2580666477",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ288965792143609003065243772035185765506",
+      "label": "mestaruuskilpailu",
+      "aliases": [
+        "mestaruuskisa",
+        "mestaruussarja"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1079023@2576459277",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290044742314008746406867950456144797523",
+      "label": "ajanottaja",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28811600@2487558563",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ37951407977280207881593423147098091082",
+      "label": "yhteislähtökilpailu",
+      "aliases": [
+        "yhteislähtö",
+        "massastartti"
+      ],
+      "definition": "kilpailu, jossa kilpailijat lähtevät matkaan yhtä aikaa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1347369@2569322469",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ51897761895716492621853114290125434949",
+      "label": "etappikilpailu",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1318941@2518905395",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ97948369759639386255919848333553853142",
+      "label": "jääkiekko",
+      "aliases": [
+        "lätkä"
+      ],
+      "definition": "jääkiekkokaukalossa pelattava joukkuepeli",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41466@2578783116",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    }
+  ]
+}

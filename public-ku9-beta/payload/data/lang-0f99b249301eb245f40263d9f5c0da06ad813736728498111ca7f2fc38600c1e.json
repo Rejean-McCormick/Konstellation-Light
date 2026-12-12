@@ -1,0 +1,262 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "paleontology",
+  "state_ref": "urn:kristal:state:paleontology",
+  "surface_digest": "sha256:b9676c8cbd86f0317b4f789b0d7457dfa39c22b6cbf22142d654cebb532e0388",
+  "locale": "fi",
+  "entries": [
+    {
+      "node_id": "KQ105823953878292367966483830302801730479",
+      "label": "paleontologia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7205@2567480676",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ110533992828019676880164834214766255580",
+      "label": "muodostuma",
+      "definition": "maan kivikerrostumia tutkivassa stratigrafiassa käytetty yksikkö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q736917@2567453321",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ134673832575669305273588934777873339135",
+      "label": "sekunti",
+      "aliases": [
+        "s",
+        "sek"
+      ],
+      "definition": "SI-järjestelmän mukainen ajan yksikkö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11574@2580348252",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139032658755643966760276815981448336561",
+      "label": "Yhteinen polveutuminen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q333018@2506760715",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139184621856916215334365343800714125220",
+      "label": "geologinen ajanlasku",
+      "aliases": [
+        "geologiset kaudet",
+        "geologinen aikataulukko",
+        "geologiset ajanjaksot",
+        "geologinen aika",
+        "geologinen aikataulu",
+        "kansainvälinen geologinen aikataulukko",
+        "geologinen aikakausi",
+        "geologinen ajanjakso"
+      ],
+      "definition": "mittausmenetelmä, joka jakaa maapallon historian ajanjaksoihin",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q43521@2568057860",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ182609071603576216963136653281990443881",
+      "label": "Ichnofossils",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q853800@2506779279",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ237361455526257821459523278094490520752",
+      "label": "eliö",
+      "aliases": [
+        "organismi",
+        "elävä olento"
+      ],
+      "definition": "elävä olio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7239@2575132457",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ240315669441392353712660532647095775895",
+      "label": "vinoutunut otos",
+      "definition": "tilastovirhe",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2725298@2567132742",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ273953846627840719484361190723682679287",
+      "label": "vaihe",
+      "definition": "geologisessa ajanlaskussa, epookkia lyhyempi ajanjakso",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q568683@2566113405",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290719099057494814157575655089929934894",
+      "label": "tafonomia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q596086@2560040760",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ3001735616057952264982002366555881932",
+      "label": "Evoluutiopuu",
+      "aliases": [
+        "Kehityshistoria",
+        "Fylogenia",
+        "Polveutumishistoria",
+        "Fylogeneettinen puu",
+        "Fylogeniapuu",
+        "Polveutuminen"
+      ],
+      "definition": "eliöryhmän kehityslinjojen merkintätapa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q242125@2572651758",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322958121090331389824656187344428657061",
+      "label": "fossiili",
+      "aliases": [
+        "Kivettyminen",
+        "Fossilisoituminen",
+        "Fossiloituminen",
+        "Fossiilit",
+        "Kivettymä"
+      ],
+      "definition": "vähintään 10 000 vuotta sitten eläneen eliön jäännös",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q40614@2581481827",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ410448255913793986338865626786737907",
+      "label": "diageneesi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180621@2539868261",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ54861561009932039431716898068570314963",
+      "label": "fylogenetiikka",
+      "definition": "evoluutiobiologian haara",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q171184@2581312731",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91494439976365040108484604355891218232",
+      "label": "pehmytkudos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1458306@2561451137",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    }
+  ]
+}

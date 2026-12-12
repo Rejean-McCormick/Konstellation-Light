@@ -1,0 +1,392 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "fungi",
+  "state_ref": "urn:kristal:state:fungi",
+  "surface_digest": "sha256:d2c59ae1742a367577c8ce2815663d1d6cdbe0da6cfda6a4af41fe1bf552a546",
+  "locale": "de",
+  "entries": [
+    {
+      "node_id": "KQ113746458220256694006074730826728184125",
+      "label": "Endophyt",
+      "aliases": [
+        "Endophyten"
+      ],
+      "definition": "Lebewesen, meist Pilze oder Bakterien, welche im Inneren des Vegetationskörpers einer Pflanze leben",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q260335@2549768336",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ149811821872484764817843857792660633913",
+      "label": "Chitin",
+      "definition": "organische Verbindung, Mehrfachzucker",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q161219@2581291224",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ160688072521637476804509001961895858425",
+      "label": "Feuchtigkeit",
+      "aliases": [
+        "Feuchte"
+      ],
+      "definition": "Maß des Vorkommens von Wasser",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q217651@2553472874",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ164657060837502211303315095048702107763",
+      "label": "Exoenzym",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q411761@2563200447",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ177216221990532568403751456301153051348",
+      "label": "Stoffkreislauf",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7070482@2494984119",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ180727020154707386023550382707500590583",
+      "label": "Krankheitserreger",
+      "aliases": [
+        "Krankheitskeim",
+        "Krankheitskeime",
+        "Pathogene Mikroorganismen"
+      ],
+      "definition": "Mikroorganismen oder subzelluläre Erreger, die in anderen Organismen gesundheitsschädigende Abläufe verursachen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q170065@2576845775",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ2005593561365739878721224908361154230",
+      "label": "ungeschlechtliche Vermehrung",
+      "aliases": [
+        "asexuelle Vermehrung",
+        "ungeschlechtliche Fortpflanzung",
+        "asexuelle Fortpflanzung",
+        "Monogonie"
+      ],
+      "definition": "Reproduktion von Lebewesen, bei der die Nachkommen ausschließlich die Gene eines Elternteils enthalten",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q173432@2581320464",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ212041616520983819369132682965425469280",
+      "label": "Gramm pro Mol",
+      "aliases": [
+        "g/mol"
+      ],
+      "definition": "Einheit für die molare Masse",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28924752@2374826253",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ220381911362695445221845834739170842940",
+      "label": "Lignin",
+      "aliases": [
+        "Lignine",
+        "Ligninnachweis",
+        "Lignin-Nachweis"
+      ],
+      "definition": "organische Verbindungen, Klasse von phenolischen Biopolymeren",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184817@2581345378",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ221648262235317222992359035785749313796",
+      "label": "Kohlenstoffzyklus",
+      "aliases": [
+        "Kohlenstoff-Kreislauf",
+        "Kohlenstoffkreislauf"
+      ],
+      "definition": "System der chemischen Umwandlungen kohlenstoffhaltiger Verbindungen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q167751@2581306568",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ249112846366592480894573528858990247055",
+      "label": "Hyphe",
+      "aliases": [
+        "Hyphenstruktur"
+      ],
+      "definition": "Pilzfaden",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193129@2581369496",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253171197149570764253093735584330543463",
+      "label": "Zellwand",
+      "definition": "Zellorganell",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q128700@2581151177",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ284854840521273774799789152538474190031",
+      "label": "Karyogamie",
+      "definition": "Verschmelzen zweier Zellkerne verschiedenen Geschlechts",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1454719@2421231391",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ287586965071156950836441790722195776756",
+      "label": "Heterotrophie",
+      "definition": "Aufbau von Körperbestandteilen durch Lebewesen aus vorhandenen organischen Verbindungen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5747897@2523593258",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ297879982850133001957670123929958192239",
+      "label": "geschlechtliche Fortpflanzung",
+      "aliases": [
+        "zweigeschlechtliche Fortpflanzung",
+        "geschlechtliche Vermehrung",
+        "sexuelle Fortpflanzung"
+      ],
+      "definition": "Fortpflanzung von Eukaryoten im Wechsel von Karyogamie und Meiose",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182353@2574547289",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ335268151025878144193464296185115885511",
+      "label": "Proleptischer Gregorianischer Kalender",
+      "definition": "Erweiterung des Gregorianischen Kalenders auf die Zeit vor seiner Einführung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ35068120434771221053036740042205798045",
+      "label": "Hefen",
+      "aliases": [
+        "Hefezelle",
+        "Hefepilz",
+        "Sprosspilz",
+        "Hefe"
+      ],
+      "definition": "einzellige Pilze, die sich durch Sprossung oder Teilung (Spaltung) vermehren",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q45422@2581525810",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ60968910645786619123462798333781091106",
+      "label": "Arbuskuläre Mykorrhizapilze",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q520825@2560864736",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ64267591116816746927783858777556641022",
+      "label": "Plasmogamie",
+      "definition": "Verschmelzen des Zellplasmas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q592140@2532206708",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65579585025333711311719533109969019143",
+      "label": "organische Masse",
+      "aliases": [
+        "organische Substanz",
+        "organischer Stoff",
+        "organisches Material"
+      ],
+      "definition": "aus organischen Komponenten bestehendes Material",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1783121@2574825316",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ67478858759910978709313207979602056202",
+      "label": "Destruent",
+      "aliases": [
+        "Destruenten",
+        "Reduzent",
+        "Reduzenten",
+        "Mineralisierer",
+        "Remineralisierer"
+      ],
+      "definition": "Begriff aus der Ökologie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q842391@2572876359",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ98206743892831141112606004334968511923",
+      "label": "Mykorrhiza",
+      "definition": "symbiontische Pilze im Wurzelwerk",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q99974@2573485507",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    }
+  ]
+}

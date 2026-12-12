@@ -1,0 +1,511 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "paleontology",
+  "state_ref": "urn:kristal:state:paleontology",
+  "surface_digest": "sha256:b9676c8cbd86f0317b4f789b0d7457dfa39c22b6cbf22142d654cebb532e0388",
+  "locale": "en",
+  "entries": [
+    {
+      "node_id": "KQ105823953878292367966483830302801730479",
+      "label": "paleontology",
+      "aliases": [
+        "palaeontology",
+        "palæontology"
+      ],
+      "definition": "scientific study of the past of life on Earth through fossils",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7205@2567480676",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ110533992828019676880164834214766255580",
+      "label": "geological formation",
+      "aliases": [
+        "geologic formation",
+        "formation"
+      ],
+      "definition": "body of rock identified by lithic characteristics and stratigraphic position; it is usually but not necessarily tabular and is mappable at the Earth's surface or traceable in the subsurface. Smaller than a subgroup",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q736917@2567453321",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ134673832575669305273588934777873339135",
+      "label": "second",
+      "aliases": [
+        "s",
+        "seconds",
+        "sec.",
+        "sec"
+      ],
+      "definition": "SI unit of time, defined as 9 192 631 770 periods of the ground-state hyperfine transitions of caesium-133",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11574@2580348252",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ135620849641875080418289396905520271565",
+      "label": "permineralization",
+      "aliases": [
+        "permineralisation"
+      ],
+      "definition": "type of fossilization",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3136650@2553927619",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139032658755643966760276815981448336561",
+      "label": "common descent",
+      "definition": "shared ancestry of organisms from different species",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q333018@2506760715",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139184621856916215334365343800714125220",
+      "label": "geologic time scale",
+      "aliases": [
+        "GTS",
+        "geologic timescale",
+        "geological time scale",
+        "geological timescale"
+      ],
+      "definition": "a system of chronological dating that classifies geological strata (stratigraphy) in time",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q43521@2568057860",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ140157445373079859393692333723913831849",
+      "label": "paleoenvironment",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3361736@2530565118",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165506401287916219349856047293139550506",
+      "label": "proleptic Gregorian calendar",
+      "definition": "extension of the Gregorian calendar before its introduction",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173169632660898807357757979201782654616",
+      "label": "sedimentary structure",
+      "definition": "geologic structures formed during sediment deposition",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1982302@2539202403",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ180545166445594860269080079617268531094",
+      "label": "stratigraphic correlation",
+      "definition": "space-time relationship between geographically separated stratigraphic units",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q12375376@2105893456",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ182609071603576216963136653281990443881",
+      "label": "trace fossil",
+      "aliases": [
+        "ichnofossil",
+        "trace fossils",
+        "ichnofossils"
+      ],
+      "definition": "geological records of biological activity",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q853800@2506779279",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ189875505128891002837078090166256538848",
+      "label": "radiometric dating",
+      "aliases": [
+        "radioactive dating",
+        "radioisotope dating"
+      ],
+      "definition": "a technique used to date materials such as rocks or carbon",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q214753@2546170261",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ202325090182559612909721083592305944411",
+      "label": "homoplasy",
+      "definition": "gain or loss of the same trait independently in separate lineages over the course of evolution",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q14035451@2554365134",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ209362366732679822435707975568019425453",
+      "label": "relative age",
+      "definition": "age of one person compared to that of another",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q42302391@2542339853",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236406346662656407705466373143254295073",
+      "label": "first appearance",
+      "definition": "first work featuring a fictional character or item",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q8563381@2538580354",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ237361455526257821459523278094490520752",
+      "label": "organism",
+      "aliases": [
+        "living thing",
+        "living organism",
+        "biological organism",
+        "life form",
+        "lifeform"
+      ],
+      "definition": "living being or physical living system composed of organic matter",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7239@2575132457",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ240315669441392353712660532647095775895",
+      "label": "sampling bias",
+      "aliases": [
+        "ascertainment bias",
+        "biased sample"
+      ],
+      "definition": "bias in which a sample is collected in such a way that some members of the intended population are less likely to be included than others",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2725298@2567132742",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ247246551653846589482768590067812937599",
+      "label": "cross-cutting relationships",
+      "aliases": [
+        "cross-cutting relations"
+      ],
+      "definition": "principle of geology that states that the geologic feature which cuts another is the younger of the two features",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3232500@2515929290",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ273953846627840719484361190723682679287",
+      "label": "age",
+      "aliases": [
+        "geological age",
+        "geologic age"
+      ],
+      "definition": "Subdivision of geological time; shorter than an epoch and larger than a chron",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q568683@2566113405",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290719099057494814157575655089929934894",
+      "label": "taphonomy",
+      "definition": "the study of decomposition and fossilization of biological material",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q596086@2560040760",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ3001735616057952264982002366555881932",
+      "label": "phylogenetic tree",
+      "aliases": [
+        "evolutionary tree",
+        "evolutionary diagram",
+        "phylogenetic trees",
+        "branching order"
+      ],
+      "definition": "branching diagram of evolutionary relationships between organisms",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q242125@2572651758",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322958121090331389824656187344428657061",
+      "label": "fossil",
+      "aliases": [
+        "zoolite",
+        "fossils",
+        "fossil find"
+      ],
+      "definition": "preserved remains or traces of organisms from a past geological age",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q40614@2581481827",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ410448255913793986338865626786737907",
+      "label": "diagenesis",
+      "definition": "change of sediments or existing sedimentary rocks into a different sedimentary rock",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180621@2539868261",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ49351040189778576617732970077146309834",
+      "label": "ghost lineage",
+      "definition": "phylogenetic lineage that is inferred to exist but has no fossil record",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1352393@2316040309",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ54861561009932039431716898068570314963",
+      "label": "phylogenetics",
+      "aliases": [
+        "phylogeny",
+        "phylogenetic analyses",
+        "phylogenies",
+        "phylogenetic"
+      ],
+      "definition": "study of evolutionary relationships between organisms",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q171184@2581312731",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ79896537546350847904715398709317386664",
+      "label": "lithology",
+      "definition": "description of a rock unit's physical characteristics visible at outcrop, in hand or core samples, or with low magnification microscopy",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6538759@2573362532",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ88085866126362855705906860809681092914",
+      "label": "index fossil",
+      "definition": "fossils used to define and identify geologic periods",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q502892@2546088781",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91494439976365040108484604355891218232",
+      "label": "soft tissue",
+      "definition": "the tissues that connect, support, or surround other structures and organs of the body, not being hard tissue; tendons, ligaments, fascia, skin, fibrous tissues, fat, and synovial membranes (connective tissue), and muscles, nerves and blood vessels",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1458306@2561451137",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ94972419760513220245216870866288572697",
+      "label": "unconformity",
+      "definition": "distorted sediment deposition",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q876798@2555862536",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    }
+  ]
+}

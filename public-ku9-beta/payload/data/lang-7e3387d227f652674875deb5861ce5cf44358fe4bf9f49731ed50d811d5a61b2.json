@@ -1,0 +1,552 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "paleontology",
+  "state_ref": "urn:kristal:state:paleontology",
+  "surface_digest": "sha256:b9676c8cbd86f0317b4f789b0d7457dfa39c22b6cbf22142d654cebb532e0388",
+  "locale": "es",
+  "entries": [
+    {
+      "node_id": "KQ105823953878292367966483830302801730479",
+      "label": "paleontología",
+      "aliases": [
+        "paleontologia"
+      ],
+      "definition": "ciencia que estudia el pasado de la vida sobre la Tierra a través de los fósiles",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7205@2567480676",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ110533992828019676880164834214766255580",
+      "label": "formación geológica",
+      "aliases": [
+        "formación"
+      ],
+      "definition": "unidad estratigráfica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q736917@2567453321",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ134673832575669305273588934777873339135",
+      "label": "segundo",
+      "aliases": [
+        "sd",
+        "s"
+      ],
+      "definition": "unidad básica de medida del tiempo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11574@2580348252",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ135620849641875080418289396905520271565",
+      "label": "Permineralización",
+      "aliases": [
+        "Fósil permineralizado",
+        "Fosil permineralizado",
+        "Permineralizacion",
+        "Permineralizado"
+      ],
+      "definition": "proceso tafonómico de fosilización consistente en la precipitación de minerales en los poros y oquedades de huesos, conchas o tejidos vegetales",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3136650@2553927619",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139032658755643966760276815981448336561",
+      "label": "antepasado común",
+      "aliases": [
+        "derivado",
+        "ancestro común",
+        "descendencia común",
+        "antepasado comun",
+        "ancestro comun",
+        "descendencia comun",
+        "antecesor común",
+        "antecesor comun"
+      ],
+      "definition": "término usado cuando dos o más especies tienen el mismo ancestro",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q333018@2506760715",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139184621856916215334365343800714125220",
+      "label": "escala temporal geológica",
+      "aliases": [
+        "escala cronoestratigráfica global",
+        "escala de tiempo geológico",
+        "tabla de tiempo geológico",
+        "cronología geológica",
+        "cronologia geologica",
+        "escala temporal",
+        "tiempos geológicos",
+        "tiempo geológico"
+      ],
+      "definition": "divisiones de la historia de la Tierra",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q43521@2568057860",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165506401287916219349856047293139550506",
+      "label": "calendario gregoriano proléptico",
+      "definition": "extensión del calendario gregoriano a antes de su introducción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173169632660898807357757979201782654616",
+      "label": "estructura sedimentaria",
+      "aliases": [
+        "Estructuras sedimentarias"
+      ],
+      "definition": "estructuras geológicas formadas durante la deposición de sedimentos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1982302@2539202403",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ180545166445594860269080079617268531094",
+      "label": "correlación estratigráfica",
+      "definition": "relación espacio-temporal entre unidades estratigráficas separadas geográficamente",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q12375376@2105893456",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ182609071603576216963136653281990443881",
+      "label": "Icnofósil",
+      "aliases": [
+        "Icnofosil",
+        "Ichnofossils"
+      ],
+      "definition": "récord geológico de una actividad biológica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q853800@2506779279",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ189875505128891002837078090166256538848",
+      "label": "datación radiométrica",
+      "aliases": [
+        "Datacion radiometrica",
+        "Fechado radiométrico",
+        "Datación radiometrica",
+        "Datacion radiométrica",
+        "Fechado radiometrico"
+      ],
+      "definition": "técnica utilizada para fechar materiales como rocas o carbono",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q214753@2546170261",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ202325090182559612909721083592305944411",
+      "label": "homoplasia",
+      "definition": "cambio evolutivo paralelo que hace que dos organismos presenten un mismo carácter adquirido independientemente",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q14035451@2554365134",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ209362366732679822435707975568019425453",
+      "label": "edad relativa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q42302391@2542339853",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236406346662656407705466373143254295073",
+      "label": "primera aparición",
+      "definition": "evento clave",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q8563381@2538580354",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ237361455526257821459523278094490520752",
+      "label": "ser vivo",
+      "aliases": [
+        "organismo vivo",
+        "seres vivos",
+        "organismos vivos"
+      ],
+      "definition": "ser con capacidad de desempeñar las funciones básicas de la vida",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7239@2575132457",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ240315669441392353712660532647095775895",
+      "label": "Sesgo muestral",
+      "aliases": [
+        "Sesgo de conservacion",
+        "Sesgo de conservación",
+        "Sesgo de muestreo"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2725298@2567132742",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ247246551653846589482768590067812937599",
+      "label": "Relaciones transversales",
+      "definition": "principio de la geología que establece que el elemento geológico que corta a otro es el más joven de los dos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3232500@2515929290",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ273953846627840719484361190723682679287",
+      "label": "edad",
+      "aliases": [
+        "edad geológica",
+        "edad geologica"
+      ],
+      "definition": "unidad geocronológica de la escala temporal geológica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q568683@2566113405",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290719099057494814157575655089929934894",
+      "label": "tafonomía",
+      "aliases": [
+        "tafonomia"
+      ],
+      "definition": "estudio de los procesos de fosilización y la formación de los yacimientos de fósiles",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q596086@2560040760",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ3001735616057952264982002366555881932",
+      "label": "Árbol filogenético",
+      "aliases": [
+        "Árbol filogenetico",
+        "Arbol filogenetico",
+        "Arbol filogenético"
+      ],
+      "definition": "ogenia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q242125@2572651758",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322958121090331389824656187344428657061",
+      "label": "fósil",
+      "aliases": [
+        "fósiles",
+        "fosilizacion",
+        "fosiles",
+        "registro fosil",
+        "fosil",
+        "registro fósil",
+        "fosilizado",
+        "fosilización",
+        "resto paleontológico",
+        "petrificación",
+        "entidad registrada",
+        "resto paleontologico",
+        "petrificacion",
+        "hallazgo fósil"
+      ],
+      "definition": "resto o señal de actividad de organismos del pasado",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q40614@2581481827",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ410448255913793986338865626786737907",
+      "label": "diagénesis",
+      "aliases": [
+        "diagenesis"
+      ],
+      "definition": "proceso geológico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180621@2539868261",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ49351040189778576617732970077146309834",
+      "label": "Linaje fantasma",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1352393@2316040309",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ54861561009932039431716898068570314963",
+      "label": "filogenia",
+      "aliases": [
+        "Filogenética",
+        "Escala filogenetica",
+        "Filogenetico",
+        "Relaciones filogeneticas",
+        "Analisis filogeneticos",
+        "Filogenesis",
+        "Filogenico",
+        "Estudios filogeneticos",
+        "Escala filogenética",
+        "Filogenético",
+        "Filogénica",
+        "Análisis filogenéticos",
+        "Filogénesis",
+        "Filogénico",
+        "Filogenica",
+        "Relaciones filogenéticas",
+        "Filogenetica"
+      ],
+      "definition": "estudio de las relaciones evolutivas entre organismos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q171184@2581312731",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ79896537546350847904715398709317386664",
+      "label": "litología",
+      "definition": "parte de la geología que estudia las características de las rocas que constituyen una determinada formación geológica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6538759@2573362532",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ88085866126362855705906860809681092914",
+      "label": "Fósil guía",
+      "aliases": [
+        "Fósil característico",
+        "Fosil característico",
+        "Fosil caracteristico",
+        "Fosil guía",
+        "Fósil guia",
+        "Fosil director",
+        "Fósil caracteristico",
+        "Fosil guia"
+      ],
+      "definition": "fósil característico de un período de tiempo en el pasado geológico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q502892@2546088781",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91494439976365040108484604355891218232",
+      "label": "tejido blando",
+      "aliases": [
+        "parte blanda",
+        "partes blandas",
+        "tejidos blandos"
+      ],
+      "definition": "los tejidos que conectan, sostienen o rodean otras estructuras y órganos del cuerpo, sin ser tejidos duros; tendones, ligamentos, fascia, piel, tejidos fibrosos, grasa y membranas sinoviales (tejido conjuntivo), y músculos, nervios y vasos sanguíneos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1458306@2561451137",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ94972419760513220245216870866288572697",
+      "label": "Discordancia",
+      "definition": "Diferencia geometrica entre deposiciones geológicas.",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q876798@2555862536",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    }
+  ]
+}

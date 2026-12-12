@@ -1,0 +1,445 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "paleontology",
+  "state_ref": "urn:kristal:state:paleontology",
+  "surface_digest": "sha256:b9676c8cbd86f0317b4f789b0d7457dfa39c22b6cbf22142d654cebb532e0388",
+  "locale": "de",
+  "entries": [
+    {
+      "node_id": "KQ105823953878292367966483830302801730479",
+      "label": "Paläontologie",
+      "aliases": [
+        "Oryktologie",
+        "Petrefaktenkunde"
+      ],
+      "definition": "Wissenschaft von den Lebewesen vergangener Erdzeitalter",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7205@2567480676",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ110533992828019676880164834214766255580",
+      "label": "Formation",
+      "aliases": [
+        "Gesteinseinheit",
+        "Gesteinsformation",
+        "geologische Formation",
+        "geologische Einheit"
+      ],
+      "definition": "in der Geologie eine im Gelände gut erkennbare lithostratigrafische Gesteinseinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q736917@2567453321",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ134673832575669305273588934777873339135",
+      "label": "Sekunde",
+      "aliases": [
+        "s",
+        "sec",
+        "sek",
+        "Sek.",
+        "Sek"
+      ],
+      "definition": "SI-Basiseinheit der Zeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11574@2580348252",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139032658755643966760276815981448336561",
+      "label": "Abstammungstheorie",
+      "aliases": [
+        "Abstammungslehre",
+        "Deszendenztheorie",
+        "gemeinsame Abstammung in der Biologie",
+        "gemeinsame Abstammung (Biologie)"
+      ],
+      "definition": "naturwissenschaftliche Theorie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q333018@2506760715",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139184621856916215334365343800714125220",
+      "label": "Geologische Zeitskala",
+      "aliases": [
+        "Zeitskala",
+        "geologische Zeittafel",
+        "geologische Zeit"
+      ],
+      "definition": "hierarchische Unterteilung der Erdgeschichte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q43521@2568057860",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165506401287916219349856047293139550506",
+      "label": "Proleptischer Gregorianischer Kalender",
+      "definition": "Erweiterung des Gregorianischen Kalenders auf die Zeit vor seiner Einführung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173169632660898807357757979201782654616",
+      "label": "Sedimentstruktur",
+      "definition": "Geologische Struktur",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1982302@2539202403",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ182609071603576216963136653281990443881",
+      "label": "Ichnofossil",
+      "aliases": [
+        "Ichnia",
+        "Spurenfossil",
+        "Spurenfossilien",
+        "Ichnofauna",
+        "Ichnofossils"
+      ],
+      "definition": "geologische Aufzeichnungen der biologischen Aktivität",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q853800@2506779279",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ189875505128891002837078090166256538848",
+      "label": "radiometrische Datierung",
+      "definition": "Methode zur Altersbestimmung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q214753@2546170261",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ202325090182559612909721083592305944411",
+      "label": "Homoplasie",
+      "definition": "Merkmal, das bei mehreren Taxa jeweils voneinander unabhängig entstanden ist",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q14035451@2554365134",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ209362366732679822435707975568019425453",
+      "label": "relatives Alter",
+      "definition": "Alter einer Person im Vergleich zu dem einer anderen Person",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q42302391@2542339853",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236406346662656407705466373143254295073",
+      "label": "erstes Erscheinen",
+      "definition": "z.B. in einem fiktionalen Werk",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q8563381@2538580354",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ237361455526257821459523278094490520752",
+      "label": "Lebewesen",
+      "aliases": [
+        "Organismus",
+        "Geburt"
+      ],
+      "definition": "organisierte genetische Einheiten",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7239@2575132457",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ273953846627840719484361190723682679287",
+      "label": "Alter (Geologie)",
+      "definition": "Zeiteinheit der Geochronologie; kürzer als eine Epoche",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q568683@2566113405",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290719099057494814157575655089929934894",
+      "label": "Fossilisationslehre",
+      "aliases": [
+        "Taphonomie"
+      ],
+      "definition": "Lehre von der Entstehung von Fossilien",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q596086@2560040760",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ3001735616057952264982002366555881932",
+      "label": "Phylogenetischer Baum",
+      "aliases": [
+        "Stammbaum des Lebens",
+        "Evolutionärer Stammbaum"
+      ],
+      "definition": "Konzept der Evolution",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q242125@2572651758",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322958121090331389824656187344428657061",
+      "label": "Fossil",
+      "aliases": [
+        "Versteinern",
+        "Petrefakt",
+        "Fossilien",
+        "Körperfossil",
+        "Petrefact",
+        "Makrofossil",
+        "Subfossil",
+        "Fossiterien",
+        "Fossilienfund"
+      ],
+      "definition": "Zeugnis vergangenen Lebens der Erdgeschichte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q40614@2581481827",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ410448255913793986338865626786737907",
+      "label": "Diagenese",
+      "definition": "Verfestigung von Sedimenten zu Gesteinen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180621@2539868261",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ49351040189778576617732970077146309834",
+      "label": "Ghost lineage",
+      "definition": "Phänomen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1352393@2316040309",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ54861561009932039431716898068570314963",
+      "label": "Phylogenetik",
+      "aliases": [
+        "Phylogenetisch"
+      ],
+      "definition": "Forschungsgebiet zur stammesgeschichtlichen Entwicklung der Gesamtheit aller Lebewesen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q171184@2581312731",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ79896537546350847904715398709317386664",
+      "label": "Lithologie",
+      "aliases": [
+        "Gesteinskunde",
+        "Steinkunde"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6538759@2573362532",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ88085866126362855705906860809681092914",
+      "label": "Leitfossil",
+      "aliases": [
+        "Leitfossilien"
+      ],
+      "definition": "Fossilien, anhand derer man die relative Altersbestimmung verschiedener Gesteinsschichten vornehmen kann",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q502892@2546088781",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91494439976365040108484604355891218232",
+      "label": "Weichteilgewebe",
+      "aliases": [
+        "Weichteile",
+        "Weichgewebe",
+        "Weichteil"
+      ],
+      "definition": "medizinischer Begriff für alles Fett-, Muskel- und Bindegewebe außer den Knochen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1458306@2561451137",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ94972419760513220245216870866288572697",
+      "label": "Diskordanz",
+      "aliases": [
+        "Winkeldiskordanz",
+        "Diskordant"
+      ],
+      "definition": "unregelmäßiges Aufeinanderliegen von Gesteinsschichten",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q876798@2555862536",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+          "sha256:60f6b55251a36444b127b6e850c74c9a823bf840fe4cf763dbc80ca64e182bcb"
+        ]
+      }
+    }
+  ]
+}

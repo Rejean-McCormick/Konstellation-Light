@@ -1,0 +1,1211 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "zoology",
+  "state_ref": "urn:kristal:state:kristal-zoology",
+  "surface_digest": "sha256:b276127b83a146de503bedcae9827cc3966a9e932ede900317904b62ba3747e3",
+  "locale": "es",
+  "entries": [
+    {
+      "node_id": "KQ101417234516662942279558649757018298429",
+      "label": "parasitismo",
+      "aliases": [
+        "parasitario",
+        "parasitico",
+        "parasitar",
+        "parasítico"
+      ],
+      "definition": "relación entre dos tipos diferentes de organismos en la que uno recibe beneficios del otro al causarle daño",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q186517@2577380425",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ105852456819994811329098193036579389831",
+      "label": "sistema hidrovascular",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q459987@2574480115",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ109564767368047223853827912211697055975",
+      "label": "cefalización",
+      "aliases": [
+        "Cefalizacion"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1054543@2455968671",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ111638055129265192311961436672684163315",
+      "label": "Nematomorpha",
+      "definition": "filo de gusanos parasitoides",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5186@2568003922",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ118485942205779626490565299947089387281",
+      "label": "celoma",
+      "definition": "región anatómica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q247830@2574483015",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ128600460212727099695689538401505779244",
+      "label": "Respiración cutánea",
+      "aliases": [
+        "Respiracion cutanea"
+      ],
+      "definition": "Respiración",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q670401@2456063892",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ130699144336501923650239743774961113217",
+      "label": "Octopus vulgaris",
+      "aliases": [
+        "Pulpo común",
+        "Pulpo comun"
+      ],
+      "definition": "especie de molusco",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q651361@2569544939",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ137130420156542650980563304849553692483",
+      "label": "Mnemiopsis leidyi",
+      "definition": "especie de ctenóforo tentaculado",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q133630@2581527413",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ138716124841401458947827288561280247761",
+      "label": "zona intermareal",
+      "aliases": [
+        "intermareal"
+      ],
+      "definition": "Área entre mareas (baja y alta)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q421069@2579375113",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ143344805902816423721595427121416922534",
+      "label": "Notocorda",
+      "aliases": [
+        "Notocordio",
+        "Cuerda dorsal"
+      ],
+      "definition": "estructura embrionaria de los animales",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q243469@2581412601",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ152691532385292439133238430409046267147",
+      "label": "Lingula anatina",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13919752@2473070862",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ156050660027053570748741405463681729338",
+      "label": "detección de estímulo químico",
+      "aliases": [
+        "detección del estímulo químico"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q22272188@2507102418",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ157612703216923791495378430988166743087",
+      "label": "Reducción de costos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3454688@2581459286",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ160923596707847365587188275692066901242",
+      "label": "endotermia",
+      "definition": "tipo de termorregulación",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q15401780@2445270005",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ178267456416720236947493591039861762262",
+      "label": "mejillón",
+      "aliases": [
+        "Mytilus edulis"
+      ],
+      "definition": "especie de molusco bivalvo filtrador de la familia Mytilidae",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q27855@2581436468",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ179431110390422993748793707094351589153",
+      "label": "Strongylocentrotus purpuratus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1936405@2581369966",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ179450575928932857395025064777024805140",
+      "label": "Crocodilia",
+      "aliases": [
+        "Cocodrilianos",
+        "Crocodilianos",
+        "Crocodiliano",
+        "Crocodilido",
+        "Cocodriliano",
+        "Cocodrilios",
+        "Crocodilios",
+        "Crocodílido",
+        "Crocodylia"
+      ],
+      "definition": "orden de reptiles",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25363@2577821079",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ18215173493534189248869323428233491984",
+      "label": "Marsupialia",
+      "aliases": [
+        "Marsupial",
+        "Metatheria",
+        "Metaterio",
+        "Marsupiales",
+        "Metaterios"
+      ],
+      "definition": "infraclase de mamíferos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25336@2581424887",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ184306972324286481482133172607559750195",
+      "label": "Brachionus plicatilis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2488359@2473100143",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ203940901735743700352464356563866658917",
+      "label": "Cephalochordata",
+      "aliases": [
+        "Anfioxo",
+        "Cefalocordata",
+        "Amphioxus",
+        "Cefalocordado",
+        "Cefalocordados",
+        "Cefalochordata"
+      ],
+      "definition": "subfilo de cordados",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q123252@2581142544",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ205869265931856672146661201546614134771",
+      "label": "cordados",
+      "aliases": [
+        "Cordados"
+      ],
+      "definition": "filo del reino animal",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q10915@2581100039",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ216897510577753265185337759551414052714",
+      "label": "mes",
+      "aliases": [
+        "mensual",
+        "mes sinódico",
+        "mes lunar",
+        "mes sideral",
+        "mes natural",
+        "mes sinodico",
+        "meses"
+      ],
+      "definition": "unidad de tiempo de entre 28 y 31 días",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5151@2578748748",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ219828143960400198096982207239448628560",
+      "label": "Quelícero",
+      "aliases": [
+        "Queliceros",
+        "Quelíceros",
+        "Quelicero"
+      ],
+      "definition": "piezas bucales de los quelicerados",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q843142@2542996535",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ220017597580105549624225534820614737917",
+      "label": "día",
+      "aliases": [
+        "jornada"
+      ],
+      "definition": "unidad de tiempo que dura 24 horas, derivada del periodo de rotación de la Tierra sobre su eje",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q573@2578744375",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ224545052879735089447882059434511407728",
+      "label": "Monotremata",
+      "definition": "orden de mamíferos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21790@2581402245",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236175856097616005088580028603042462644",
+      "label": "Cangrejo herradura",
+      "aliases": [
+        "Cangrejo bayoneta",
+        "Cangrejo de herradura",
+        "Limulus polyphemus",
+        "Cangrejo cacerola"
+      ],
+      "definition": "especie de quelicerado xifosuro",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1133152@2561789661",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236637694737952666113261231938761462849",
+      "label": "calendario juliano proléptico",
+      "aliases": [
+        "calendario juliano proleptico"
+      ],
+      "definition": "calendario ideado para extender el calendario juliano a fechas anteriores al año 4 d.C.",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985786@2544588044",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ242404805779985191385567848602440890624",
+      "label": "gallo bankiva",
+      "aliases": [
+        "gallo silvestre",
+        "Gallus gallus",
+        "Gallo bankiva"
+      ],
+      "definition": "especie de aves",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184774@2574048584",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ243923411456323958910933366522965828065",
+      "label": "línea lateral",
+      "aliases": [
+        "Linea lateral"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q280969@2581438533",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ250667357625812677056946497631658952740",
+      "label": "Lumbricus terrestris",
+      "aliases": [
+        "lombriz de tierra"
+      ],
+      "definition": "especie de anélido clitelado lumbrícido",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q30092@2569160144",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ251910961049552972076611532920137483081",
+      "label": "Euperipatoides kanangrensis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3601245@2459423293",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ254222270585188519310556146843360799108",
+      "label": "simetría bilateral",
+      "definition": "simetría de reflexión",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13424754@2574530776",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ256704295027399346100603937558007514360",
+      "label": "Hypsibius exemplaris",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q109039195@2471025513",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ267074382959771820356067395103723716619",
+      "label": "Anolis carolinensis",
+      "aliases": [
+        "Anolis principalis",
+        "Anolis bullaris",
+        "Dactyloa carolinensis",
+        "Abaniquillo verde del noroeste",
+        "Abaniquillo verde",
+        "Anolis verde",
+        "camaleón americano",
+        "camaleon americano",
+        "falso camaleón",
+        "falso camaleon",
+        "Anolis de Carolina",
+        "Anolis de garganta roja"
+      ],
+      "definition": "Especie de lagarto descrito por Friedrich Siegmund Voigt en 1832 del género Anolis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q930252@2553979015",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ267904273395113257004645435437620902145",
+      "label": "Asterias rubens",
+      "aliases": [
+        "Asterias vulgaris",
+        "Estrella de mar común",
+        "Estrella de mar comun"
+      ],
+      "definition": "especie de equinodermo asteroideo de la familia Asteriidae",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21120@2569005110",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ276767840937470518376314150982104142859",
+      "label": "Homarus americanus",
+      "aliases": [
+        "Langosta americana",
+        "Langosta del norte",
+        "Langosta de Maine",
+        "Bogavante americano"
+      ],
+      "definition": "especie de crustáceo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q37668@2549995610",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ278724138751783966764588368822276847114",
+      "label": "Carcharodon carcharias",
+      "aliases": [
+        "Gran Blanco",
+        "Gran tiburon blanco",
+        "Tiburón blanco",
+        "Tiburon blanco",
+        "Gran tiburón blanco",
+        "jaquetón"
+      ],
+      "definition": "especie de peces",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q129026@2574585821",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ281859741271297629100538724161973723931",
+      "label": "Araneus diadematus",
+      "aliases": [
+        "araña de jardin europea",
+        "arana de jardín europea",
+        "arana de jardin europea",
+        "araña de jardín europea"
+      ],
+      "definition": "especie de arácnidos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q337509@2577175217",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ284633213521547250351683894119496139468",
+      "label": "Ciona robusta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q55607661@2470433506",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ285262673805772227913989567368841102248",
+      "label": "Branchiostoma lanceolatum",
+      "aliases": [
+        "ANFIOXUS"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2267046@2486994621",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ292054483939251370605418740415376551694",
+      "label": "Sauropsida",
+      "aliases": [
+        "Sauropsido",
+        "Sauropsidos",
+        "Saurópsidos",
+        "Saurópsido"
+      ],
+      "definition": "clado de vertebrados amniotas al que pertenecen la mayor parte de los reptiles y las aves",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q329457@2569151215",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ300807272312829150700320276513327761347",
+      "label": "Tunicata",
+      "aliases": [
+        "Urocordados",
+        "Urocordata",
+        "Tunicado",
+        "Urocordado",
+        "Tunicados"
+      ],
+      "definition": "subfilo de cordados",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q165118@2555821043",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ303461897814885299510238921309418083420",
+      "label": "caparazón",
+      "aliases": [
+        "caparazón de tortuga"
+      ],
+      "definition": "placa que recubre dorsalmente a las tortugas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13486671@2511973165",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ313225216318919716727627562492662281389",
+      "label": "mar profundo",
+      "definition": "capa más profunda de los océanos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1070117@2565490918",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ326118477499769522611626367572571123848",
+      "label": "Crocodylus niloticus",
+      "aliases": [
+        "Cocodrilo del Nilo"
+      ],
+      "definition": "especie de reptiles",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q168745@2571311461",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ327660699234042110011590868212516621102",
+      "label": "fecundación interna",
+      "aliases": [
+        "fertilzación interna",
+        "fecundacion interna",
+        "fertilzacion interna"
+      ],
+      "definition": "manera de formar un zigoto dentro del cuerpo femenino",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3266977@2531796989",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ328727534638942319365047605975436732848",
+      "label": "Saccoglossus kowalevskii",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2808888@2459160080",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ337271336981368871036486558626605621325",
+      "label": "medio ambiente terrestre",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q120273237@2423851433",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ35838687859640529467085877687020777227",
+      "label": "año",
+      "aliases": [
+        "año juliano",
+        "año terrestre",
+        "año sideral",
+        "año sidéreo"
+      ],
+      "definition": "tiempo que tarda la Tierra en completar una órbita alrededor del Sol",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q577@2580227394",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ37028630528990007149080312356163698183",
+      "label": "calendario gregoriano proléptico",
+      "definition": "extensión del calendario gregoriano a antes de su introducción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ41173271648159366194720180282445663852",
+      "label": "autotomía",
+      "aliases": [
+        "Autoamputación"
+      ],
+      "definition": "mutilación espontánea que efectúan sobre sí mismos algunos animales para escapar de potenciales depredadores",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q465891@2572085686",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ44897072694724283332403785303914191014",
+      "label": "Schmidtea mediterranea",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2158498@2534218221",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ46384293503085357575908791515309329775",
+      "label": "milímetro",
+      "aliases": [
+        "㎜",
+        "milimetro"
+      ],
+      "definition": "unidad de longitud",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q174789@2573492548",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ47391717307912132296971365582074485523",
+      "label": "tierras áridas y semiáridas",
+      "aliases": [
+        "Tierras aridas y semiaridas",
+        "zonas áridas"
+      ],
+      "definition": "terrenos con escasez de agua pero no desérticos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5309708@2581552213",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ59582445093111104864214716924793477731",
+      "label": "viviparidad",
+      "definition": "modo de reproducción animal y vegetal",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q120446@2581139811",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ63461633583766557989368539111026823446",
+      "label": "Petromyzon marinus",
+      "definition": "especie de peces",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q385764@2577182228",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65367052384682477843335045432868257180",
+      "label": "Tursiops truncatus",
+      "aliases": [
+        "Delfin mular",
+        "Delfín nariz de botella",
+        "Delfin nariz de botella",
+        "Delfin soplador",
+        "Delfín mular",
+        "Delfín soplador",
+        "Pez Mular",
+        "Tursión"
+      ],
+      "definition": "especie de mamíferos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q174199@2581321030",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ70227295153026828214693296539362147516",
+      "label": "muda",
+      "aliases": [
+        "ecdisis",
+        "muda de las aves"
+      ],
+      "definition": "renovación de los tegumentos (recubrimientos del cuerpo) que se produce en muchos animales",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q381084@2581474228",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ7673615978083939372206589173390833298",
+      "label": "oviparidad",
+      "aliases": [
+        "Oviparismo",
+        "Ovíparo",
+        "Ovípara",
+        "Oviparos",
+        "Ovíparos",
+        "Oviparo",
+        "Ovipara"
+      ],
+      "definition": "modalidad de reproducción que incluye el depósito de huevos en el medio externo donde completan su desarrollo embrionario",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q212306@2581399448",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ76967920150058661795309854482080445499",
+      "label": "ecolocación",
+      "aliases": [
+        "ecolocalización",
+        "ecolocalizacion",
+        "ecolocacion"
+      ],
+      "definition": "capacidad de emision de ecos  para reconocer objetos al los alrededores",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q217270@2579423836",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ77902348987779532335264942752947240578",
+      "label": "Rana africana de garras",
+      "aliases": [
+        "Xenopus laevis"
+      ],
+      "definition": "especie de anfibio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q654718@2581487110",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ81794385248407573085647327782138192048",
+      "label": "gramo",
+      "aliases": [
+        "g"
+      ],
+      "definition": "unidad de masa del Sistema Internacional de Unidades",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41803@2581573166",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ81987471124455645309435043010886597129",
+      "label": "libra",
+      "aliases": [
+        "℔",
+        "libra avoirdupois",
+        "lbs.",
+        "pound",
+        "lb.",
+        "lb"
+      ],
+      "definition": "unidad de masa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q100995@2574864147",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91478763647178712660162273591442270275",
+      "label": "Hydra vulgaris",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2720227@2459151388",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ99349233141480390427513115660086303719",
+      "label": "aposematismo",
+      "aliases": [
+        "aposemático",
+        "coloración aposemática",
+        "aposematico",
+        "coloracion aposematica",
+        "coloración aposematica",
+        "coloracion aposemática"
+      ],
+      "definition": "mecanismo de defensa de los seres vivos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q619751@2563835172",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ99701387406797548856800207530263510412",
+      "label": "Spongia officinalis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q652237@2558107299",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    }
+  ]
+}

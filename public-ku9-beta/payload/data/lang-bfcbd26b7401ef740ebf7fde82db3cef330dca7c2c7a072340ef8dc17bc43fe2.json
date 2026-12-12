@@ -1,0 +1,522 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "visualarts",
+  "state_ref": "urn:kristal:state:kristal-visualarts",
+  "surface_digest": "sha256:96d7886fb793fe42c5cd0180a390d28dcd5a33e4415d6a94bf268a413a91c914",
+  "locale": "es",
+  "entries": [
+    {
+      "node_id": "KQ110338455182272269902828664824879009931",
+      "label": "aguafuerte",
+      "aliases": [
+        "grabado al aguafuerte"
+      ],
+      "definition": "proceso de grabado",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q186986@2578823922",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ122771546390121052534151619476671072646",
+      "label": "cocción de cerámica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q106071147@1745093366",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ150955740061170212380668032220387797387",
+      "label": "estampa fotográfica",
+      "aliases": [
+        "estampa fotografica"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q777856@2529935364",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ153462099741543828299512200534232961839",
+      "label": "serigrafía",
+      "aliases": [
+        "serigrafías",
+        "estampado con pantalla"
+      ],
+      "definition": "técnica de impresión",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q187791@2567661389",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ174851430893351909325825114906505027246",
+      "label": "mercado del arte",
+      "aliases": [
+        "mercado de arte",
+        "mercado artístico"
+      ],
+      "definition": "concepto económico y artístico que designa al conjunto de agentes individuales e instituciones que se dedican a la explotación comercial del arte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1239532@2523888726",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ175751593796830132124176530682527755561",
+      "label": "iconografía",
+      "aliases": [
+        "Iconografistas",
+        "Iconografico",
+        "Iconográfico",
+        "Iconografia",
+        "Iconográfica",
+        "Iconografica"
+      ],
+      "definition": "rama de la historia del arte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q208145@2575557750",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ185545891067147418412080437064660201271",
+      "label": "datación",
+      "aliases": [
+        "datacion"
+      ],
+      "definition": "proceso de atribución de un tiempo o una fecha pasados a un suceso o a un objeto",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q12764401@2559632036",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ208259066203279466367575231919131891736",
+      "label": "centímetro",
+      "aliases": [
+        "centímetros",
+        "cm"
+      ],
+      "definition": "unidad de longitud igual a 1/100 de metro",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q174728@2572533228",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ213339138286265903639003658364647287623",
+      "label": "sujeto representado",
+      "definition": "personas u objetos representados en una obra de arte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q53001749@2569240776",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ231714473875744449907720921852341177370",
+      "label": "comisión",
+      "aliases": [
+        "comisión de arte"
+      ],
+      "definition": "contratación y pago para la creación de una obra de arte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q760089@2553142931",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ232727034147963442840981348987188522886",
+      "label": "soldadura",
+      "aliases": [
+        "soldador",
+        "soldar"
+      ],
+      "definition": "proceso de fabricación en donde se realiza la unión de dos o más piezas de un material",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q131172@2581153347",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ234125336894111217848880386978969597253",
+      "label": "dorado",
+      "definition": "cubertura de una superficie con lámina de oro u otro metal",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1334300@2553364008",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ235765532625174594787934013181231716560",
+      "label": "vidrio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5567091@2550643506",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236710629507539947029700228720032178823",
+      "label": "vidriado",
+      "aliases": [
+        "vedrío",
+        "vedrio"
+      ],
+      "definition": "recubrimiento de la superficie cerámica con una capa vítrea",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11874774@2567813273",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ237956469019646950608850554195875335988",
+      "label": "grabado",
+      "aliases": [
+        "impresión artística",
+        "impresion artistica"
+      ],
+      "definition": "proceso de creación de obras de arte por medio de la impresión",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q271588@2581573071",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ258620464290768656658304364376450334339",
+      "label": "vida cotidiana",
+      "aliases": [
+        "vida rutinaria"
+      ],
+      "definition": "vida de cada día",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1129653@2576863254",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ264632508076314255589185312068976671064",
+      "label": "tejeduría",
+      "aliases": [
+        "Tejeduria"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q192296@2566067883",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ27123569184373285605122453512954285830",
+      "label": "arte digital",
+      "aliases": [
+        "Ciberarte",
+        "arte online"
+      ],
+      "definition": "término colectivo para el arte generado electrónicamente con una computadora",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q860372@2574359697",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ277192736702825275340745052433446380570",
+      "label": "artes visuales",
+      "aliases": [
+        "artes visuales clásicas",
+        "artes visuales y diseño",
+        "arte visual",
+        "artes visuales clasicas",
+        "artes gráficas",
+        "artes plásticas"
+      ],
+      "definition": "modalidades del arte cuyos productos son de naturaleza principalmente visual",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q36649@2578526692",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ303700039965625710878046161098912482789",
+      "label": "movimiento artístico",
+      "aliases": [
+        "movimiento artistico"
+      ],
+      "definition": "tendencia o estilo artístico con una filosofía o estilo común",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q968159@2568171938",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ304541340110294642055388740956884661865",
+      "label": "litografía",
+      "aliases": [
+        "Litografiar",
+        "Litográficas",
+        "Litográfica",
+        "Litográficos",
+        "Litográfico",
+        "Litografías",
+        "Litografía",
+        "Litografia"
+      ],
+      "definition": "técnica de impresión",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q133036@2573362324",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ304734889095797024147066288522052423420",
+      "label": "calendario juliano proléptico",
+      "aliases": [
+        "calendario juliano proleptico"
+      ],
+      "definition": "calendario ideado para extender el calendario juliano a fechas anteriores al año 4 d.C.",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985786@2544588044",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ335076996587994650376110241519058640206",
+      "label": "Composición digital",
+      "aliases": [
+        "Composicion digital"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3286562@2456271985",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ36370666963752691347277656605089255037",
+      "label": "Plumeado",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2734755@2562317089",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ55195484292225913381163966795937835038",
+      "label": "calendario gregoriano proléptico",
+      "definition": "extensión del calendario gregoriano a antes de su introducción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ58044558037766839799656296198086921311",
+      "label": "grabado a punta seca",
+      "aliases": [
+        "a punta seca",
+        "a la punta seca",
+        "grabado a la punta seca"
+      ],
+      "definition": "técnica de grabado",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q542340@2557612347",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ58714945725093034635834612612864574851",
+      "label": "libro de artista",
+      "aliases": [
+        "libros de artista"
+      ],
+      "definition": "objeto artístico, o tipo de libro, hecho por un artista, o concebido, para que fuera una obra de arte, en la que predominan los elementos visuales",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1062404@2569384232",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ87417773645874053336929837979079018295",
+      "label": "modelado",
+      "aliases": [
+        "Modelización",
+        "Modelado (diseño gráfico)",
+        "Modelizacion",
+        "Modelado",
+        "Modelado (diseño grafico)",
+        "Modelado (diseno grafico)",
+        "Modelado (diseno gráfico)"
+      ],
+      "definition": "proceso de creación de una representación o imagen (el modelo) de un objeto real",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3317838@2567578832",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+          "sha256:d411391d4cb336693d38098ae935c0b5bdace2a0be01ee3c08df75b595954674"
+        ]
+      }
+    }
+  ]
+}

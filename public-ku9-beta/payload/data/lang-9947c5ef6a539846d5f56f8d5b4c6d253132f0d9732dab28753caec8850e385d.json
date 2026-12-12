@@ -1,0 +1,2004 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "chemistry",
+  "state_ref": "urn:kristal:state:chemistry",
+  "surface_digest": "sha256:6defa7adc7cc60ad77cee08ce45e5d039d48358a4c137794b42b14ec5f1830a8",
+  "locale": "it",
+  "entries": [
+    {
+      "node_id": "KQ102417200773084385602284048115679717868",
+      "label": "calendario gregoriano prolettico",
+      "definition": "estensione del calendario gregoriano per le date prima della sua introduzione",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ104955437186653881853325536907137637382",
+      "label": "idrocarburo aromatico",
+      "aliases": [
+        "idrocarburi aromatici",
+        "areno",
+        "areni"
+      ],
+      "definition": "idrocarburi che contengono almeno un anello aromatico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q230731@2542725027",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ107008729733228277674611983182188758704",
+      "label": "niobio",
+      "definition": "elemento chimico con numero atomico 41",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1046@2581060549",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ107460106081945550467038666850022900040",
+      "label": "velocità di reazione",
+      "definition": "tasso di variazione dei reagenti di una reazione nel tempo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3394849@2502010358",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ120131166258073280838824127114080826296",
+      "label": "carbonile",
+      "aliases": [
+        "carbonili",
+        "gruppo aldeidico",
+        "gruppi carbonili",
+        "gruppo carbonilico",
+        "gruppo carbonile",
+        "gruppi carbonilici",
+        "gruppi carbonile"
+      ],
+      "definition": "gruppo funzionale",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q201479@2572436131",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ122270718385615797667758979656308840417",
+      "label": "alcheni",
+      "aliases": [
+        "Alchene",
+        "Olefine",
+        "Olefina"
+      ],
+      "definition": "gruppo di idrocarburi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q81406@2550534191",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ126298006237967838645708982958299991595",
+      "label": "atmosfera",
+      "aliases": [
+        "atmosfera standard"
+      ],
+      "definition": "unità di misura della pressione",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q177974@2581348770",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ126913402906043527895983971521598938444",
+      "label": "anno",
+      "aliases": [
+        "anni"
+      ],
+      "definition": "periodo di tempo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q577@2580227394",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ127798747811627586467467104957172823205",
+      "label": "grammi per centimetro cubico",
+      "aliases": [
+        "grammi per millilitro",
+        "g/cm3",
+        "g/cm³"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13147228@2560043025",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ135885057226546027853478519425592710241",
+      "label": "gruppo ossidrilico",
+      "aliases": [
+        "idrossile",
+        "ione idrossido",
+        "gruppo idrossilico",
+        "ossidrilione",
+        "ossidrile",
+        "gruppo ossidrile",
+        "gruppi idrossile",
+        "ione ossidrile",
+        "ossidrili"
+      ],
+      "definition": "Gruppo chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q104116@2580224707",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ137129049414238511013492115554075417080",
+      "label": "francio",
+      "definition": "elemento chimico di numero atomico 87",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q671@2579411078",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ137989318244574636467769878017190071076",
+      "label": "elementi di transizione",
+      "aliases": [
+        "elemento di transizione",
+        "metalli di transizione",
+        "metallo di transizione",
+        "metalli del blocco d",
+        "metallo del blocco d",
+        "elementi del blocco d",
+        "elemento del blocco d"
+      ],
+      "definition": "serie chimica della tavola periodica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19588@2581371658",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ148922876573313887380084547867293452383",
+      "label": "specie chimica",
+      "aliases": [
+        "specie chimiche"
+      ],
+      "definition": "quantità precisata o meno di un'entità molecolare",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q899336@2482490199",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ152244661755265768010770597626493936811",
+      "label": "acido nitrico",
+      "aliases": [
+        "idrossido di diossiazoto",
+        "acido triossonitrico(V)",
+        "nitrato di idrogeno"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q83320@2576753899",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ154451769688395333836102806153996889928",
+      "label": "centimetro cubo per mole",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q24008537@2374823977",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ155805320888299911609752678222446816992",
+      "label": "acido carbossilico",
+      "aliases": [
+        "acidi carbossilici"
+      ],
+      "definition": "composti organici contenenti il gruppo funzionale -COOH",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q134856@2581176354",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ161706212144649078543348900940238906264",
+      "label": "spettroscopia infrarossa",
+      "aliases": [
+        "spettroscopia dell'infrarosso",
+        "spettroscopia IR",
+        "spettrofotometria infrarossa"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q70906@2567832627",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ163530394970748318481573227083967531866",
+      "label": "elettronvolt",
+      "aliases": [
+        "voltelettroni"
+      ],
+      "definition": "unità di misura del lavoro di estrazione (eV = 1e × 1V)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q83327@2577380300",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ16427134660292678853371873636941497269",
+      "label": "cloruro",
+      "definition": "anione",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q108200@2517383250",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ164276096825251222506245375325538085393",
+      "label": "acido solforico",
+      "definition": "acido minerale forte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4118@2573863478",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ16961904397675892934551402907868034632",
+      "label": "mendelevio",
+      "definition": "elemento chimico con numero atomico 101",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1898@2581361259",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ170283470191181966969999688422379704277",
+      "label": "roentgenio",
+      "aliases": [
+        "unununio"
+      ],
+      "definition": "elemento chimico con numero atomico 111",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1272@2579389160",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ172568949471860040356848008288521353296",
+      "label": "kilopascal",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21064807@2581375559",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ178589985052099793004553516487987260465",
+      "label": "Spettroscopia ultravioletta/visibile",
+      "aliases": [
+        "Spettroscopia ultravioletta e visibile",
+        "Spettroscopia UV/Vis",
+        "Spettroscopia ottica/ultravioletta",
+        "Spettroscopia UV-vis",
+        "Spettroscopia ultravioletta-visibile",
+        "analisi qualitativa UV/Visibile"
+      ],
+      "definition": "ultravioletto",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q898426@2553048403",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ186816930614389858702006243896083565200",
+      "label": "nitrato",
+      "aliases": [
+        "ione nitrato"
+      ],
+      "definition": "anione poliatomico dell'azoto",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182168@2479664184",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ187798234532269083597668757623855556868",
+      "label": "livermorio",
+      "aliases": [
+        "ununexio"
+      ],
+      "definition": "elemento chimico con numero atomico 116",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1304@2579386107",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ19115950250848770290952336759120613636",
+      "label": "reazione chimica",
+      "aliases": [
+        "reazione",
+        "reazioni chimiche"
+      ],
+      "definition": "processo in cui uno o più reagenti chimici si trasformano in prodotti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q36534@2580027410",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ192332899156288284428559831813727401991",
+      "label": "bromometano",
+      "aliases": [
+        "Bromuro di metile",
+        "Metilbromuro"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q421758@2581262863",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ196946930433101691663201649146878625949",
+      "label": "lutezio",
+      "definition": "elemento chimico con numero atomico 71",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1857@2581352120",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ196982810341763598486280945580968784660",
+      "label": "Spostamento chimico",
+      "aliases": [
+        "Chemical shift"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q899127@2547633352",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ197314354636029932450752742481806615192",
+      "label": "ora",
+      "aliases": [
+        "h"
+      ],
+      "definition": "unità di misura del tempo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25235@2580120685",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ198995779081266972634433343381567711006",
+      "label": "gruppo del carbonio",
+      "aliases": [
+        "Elementi del gruppo 14"
+      ],
+      "definition": "elementi chimici del gruppo 14 della tavola periodica degli elementi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q106693@2575121351",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ202054597381925630762066267736715410294",
+      "label": "lantanio",
+      "definition": "elemento chimico con numero atomico 57",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1801@2581334557",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ211936013429969109068340988811980954678",
+      "label": "acido acetico",
+      "aliases": [
+        "acido etanoico",
+        "acido acetico glaciale"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q47512@2578525449",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ213007478884844481977987568265991360447",
+      "label": "ossidazione",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1786087@2565116732",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ215064838239610839970904706198348645545",
+      "label": "elementi del blocco s",
+      "aliases": [
+        "Blocco s"
+      ],
+      "definition": "blocco della tavola periodica degli elementi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q208106@2566520640",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ218456012624888119552997176844225701432",
+      "label": "anidride carbonica",
+      "aliases": [
+        "biossido di carbonio",
+        "diossido di carbonio"
+      ],
+      "definition": "ossido acido",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1997@2581374911",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ222980684103351945895563724033846479282",
+      "label": "chilogrammo al metro cubo",
+      "definition": "unità SI della densità",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q844211@2561097897",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ223508383744009753467096238318351871373",
+      "label": "megapascal",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21062777@2374825961",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ228516740591860686184851007113293560933",
+      "label": "bohrio",
+      "aliases": [
+        "unnilseptio",
+        "borio"
+      ],
+      "definition": "elemento chimico con numero atomico 107",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1249@2579562639",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ23007000921377674622624240484275383724",
+      "label": "entità molecolare",
+      "definition": "qualsiasi struttura atomica, ionica o molecolare chimicamente distinguibile dalle altre",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2393187@2575702819",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ235792331041112904799571534133228104800",
+      "label": "debye",
+      "definition": "unità di misura del momento di dipolo elettrico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q40603@2565491986",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236161806556795192097633036016101864294",
+      "label": "gruppo del boro",
+      "aliases": [
+        "elementi del gruppo 13",
+        "gruppo 13"
+      ],
+      "definition": "elementi chimici del gruppo 13 della tavola periodica degli elementi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q189294@2575121327",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ238224412870661265917480681257562355573",
+      "label": "elementi del blocco d",
+      "definition": "blocco della tavola periodica degli elementi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q214503@2566521034",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ242525703142131657663034475827863900698",
+      "label": "dubnio",
+      "definition": "elemento chimico con numero atomico 105",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1232@2579562792",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ245597339182766724945468235583384938319",
+      "label": "alcani",
+      "aliases": [
+        "alcano",
+        "paraffine"
+      ],
+      "definition": "idrocarburi saturi di formula C(n) H(2n+2)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41581@2581496442",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ251527445670679531220198561117358778381",
+      "label": "vaporizzazione",
+      "definition": "trasformazione di una sostanza dallo stato liquido allo stato aeriforme",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6452502@2567839936",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ252646715535303147767297167155194545072",
+      "label": "grado Fahrenheit",
+      "aliases": [
+        "gradi Fahrenheit",
+        "scala Fahrenheit"
+      ],
+      "definition": "unità di una scala di misura per la temperatura",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q42289@2581573119",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253962590656901245124713435933706367434",
+      "label": "numero intero non negativo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28920052@2552388945",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ256658446164746650045862786896388628201",
+      "label": "watt per metro-kelvin",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1463969@2580175555",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ261514709112750589151258194560361317016",
+      "label": "attinoidi",
+      "aliases": [
+        "attinidi"
+      ],
+      "definition": "serie chimica della tavola periodica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19577@2581371631",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ261518764817940016651498004253468312589",
+      "label": "Energia di attivazione",
+      "aliases": [
+        "Energia d'attivazione"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q190474@2574823273",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ262052263453715028211051034678647722263",
+      "label": "torr",
+      "aliases": [
+        "millimetri di mercurio",
+        "millimetro di mercurio",
+        "mmHg"
+      ],
+      "definition": "unità non-SI di misura della pressione",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q185648@2563878241",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ263200875659217435705383228577218442755",
+      "label": "legame a idrogeno",
+      "aliases": [
+        "ponte idrogeno",
+        "legame idrogeno",
+        "legami idrogeno",
+        "ponte a idrogeno",
+        "legame a ponte idrogeno",
+        "legame a ponte di idrogeno",
+        "legame ad idrogeno",
+        "legami ad idrogeno",
+        "legami a idrogeno",
+        "legame ponte idrogeno",
+        "ponti idrogeno"
+      ],
+      "definition": "forza intermolecolare",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q169324@2581308613",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ266430124550817224696873149634493192169",
+      "label": "unità di massa atomica",
+      "aliases": [
+        "amu",
+        "uma",
+        "dalton",
+        "u.m.a.",
+        "unità di massa atomica unificata"
+      ],
+      "definition": "unità di misura per la massa atomica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q483261@2580653337",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ276295376247475320518805415185402775251",
+      "label": "glucidi",
+      "aliases": [
+        "CHO",
+        "glicidi",
+        "zuccheri",
+        "carboidrati",
+        "saccaridi"
+      ],
+      "definition": "classe di biomolecole",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11358@2578525563",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ279962424488598080393001268285525841343",
+      "label": "milligrammi al metro cubo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21077820@2374827531",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ284038092027207410573715407568194682972",
+      "label": "grammo per litro",
+      "definition": "unità di misura",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q834105@2575543374",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ292831432271123604956586983599159440759",
+      "label": "milligrammo per litro",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q55726194@2575544808",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ295354325933195743734317327766393427102",
+      "label": "cloruro di idrogeno",
+      "aliases": [
+        "HCl"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q211086@2563308441",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ29610746164716188459148053240818260302",
+      "label": "bromuro",
+      "aliases": [
+        "bromide"
+      ],
+      "definition": "classe di composto chimico contenente Bromo allo stato di ossidazione -1",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q422423@2581511338",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ296680693846047512073991744738361323990",
+      "label": "moscovio",
+      "aliases": [
+        "ununpentio"
+      ],
+      "definition": "elemento chimico con numero atomico 115",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1303@2579387106",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ297249033979881929058192709785481195428",
+      "label": "kelvin",
+      "aliases": [
+        "K"
+      ],
+      "definition": "unità di misura della temperatura",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11579@2580348514",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ299616501261355558741499340254746158334",
+      "label": "perossido di idrogeno",
+      "aliases": [
+        "H2O2",
+        "perossido d'idrogeno",
+        "acqua ossigenata",
+        "idrogeno perossido"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q171877@2581317796",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ300370159283200386520301077908892992828",
+      "label": "spettroscopia di risonanza magnetica nucleare",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q10359898@2581056189",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ301117488822086889048905177743290614144",
+      "label": "minuto",
+      "aliases": [
+        "min"
+      ],
+      "definition": "unità di misura del tempo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7727@2576960359",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ301267302248688029491824539434753159683",
+      "label": "nanometro",
+      "aliases": [
+        "nanometri",
+        "millimicron"
+      ],
+      "definition": "unità di misura della lunghezza",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q178674@2573575239",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ305981039604716089493398540307900508874",
+      "label": "oganesson",
+      "aliases": [
+        "ununoctio",
+        "oganesso",
+        "eka-radon"
+      ],
+      "definition": "elemento con numero atomico 118",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1307@2579385295",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ310555298322675225127427580626747352516",
+      "label": "pascal",
+      "aliases": [
+        "Pa"
+      ],
+      "definition": "unità di misura della pressione nel SI",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q44395@2580346538",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ310899057465000356821467966580221874158",
+      "label": "Ångström",
+      "aliases": [
+        "Angstrom",
+        "Ångstrom"
+      ],
+      "definition": "unità di lunghezza",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q81454@2581347750",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ310961806993790704199580893845155028385",
+      "label": "fermio",
+      "definition": "elemento chimico con numero atomico 100",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1896@2581357834",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ311151130332544142528622860110685528199",
+      "label": "europio",
+      "definition": "elemento chimico con numero atomico 63",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1396@2581186173",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ311210454460206053818998196539222025131",
+      "label": "bromo",
+      "aliases": [
+        "Br"
+      ],
+      "definition": "Br - Elemento chimico con numero atomico 35",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q879@2580645225",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ314361616386169231199536423064269400364",
+      "label": "millimetri di mercurio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6859652@2576768740",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ314609956244590453931539656807223596270",
+      "label": "metalli alcalini",
+      "definition": "primo gruppo della tavola periodica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19557@2581371422",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ316509056345292834347199430799822589841",
+      "label": "processo fisico",
+      "definition": "tipo di processo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q17320256@2575685618",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ317765517656544496430529806647989453073",
+      "label": "azoto",
+      "aliases": [
+        "nitrogen"
+      ],
+      "definition": "N - Elemento chimico con numero atomico 7",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q627@2572954364",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ32093576721386170515432463678284805077",
+      "label": "ammoniaca",
+      "aliases": [
+        "triidruro di azoto",
+        "azano"
+      ],
+      "definition": "composto dell'azoto",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4087@2581484301",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322793366864147535035978072356429057881",
+      "label": "esteri",
+      "aliases": [
+        "estere",
+        "esterici"
+      ],
+      "definition": "composti organici prodotti dalla reazione di un alcol o di un fenolo con un acido carbossilico o un suo derivato",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q101487@2517883370",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ324282669892826980845471845406487061936",
+      "label": "alogeni",
+      "aliases": [
+        "alogeno"
+      ],
+      "definition": "elementi del gruppo 17 della tavola periodica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q19605@2581371929",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ327029482457392146437145111662710327315",
+      "label": "elettronegatività",
+      "aliases": [
+        "elettronegativo"
+      ],
+      "definition": "tendenza di un atomo ad attrarre a sé gli elettroni di legame",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q78974@2572949372",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ32791038986493290104306836789353257810",
+      "label": "ossidoriduzione",
+      "aliases": [
+        "redox"
+      ],
+      "definition": "reazione chimica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q82682@2573720899",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ330685129016811666580972270378844859435",
+      "label": "legame covalente",
+      "aliases": [
+        "covalente",
+        "legami covalenti"
+      ],
+      "definition": "legame chimico in cui due atomi si uniscono",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q127920@2552109284",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ33834340754179017037557345090674426103",
+      "label": "metro al secondo",
+      "aliases": [
+        "Metri al secondo",
+        "m/s"
+      ],
+      "definition": "unità di misura della velocità",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182429@2581380226",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ36919058742185307757836726542235284753",
+      "label": "costante di velocità",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q658700@2555716881",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ39704473639006140090721145749319650367",
+      "label": "seaborgio",
+      "aliases": [
+        "unnilexio",
+        "seaborghio"
+      ],
+      "definition": "elemento chimico con numero chimico 106",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1234@2579393562",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ42279988995935056504726295706990073997",
+      "label": "autoionizzazione dell'acqua",
+      "aliases": [
+        "Autodissociazione dell'acqua"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1638091@2549080533",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ4394113326434633884391335128056223706",
+      "label": "acido minerale",
+      "aliases": [
+        "acido inorganico",
+        "acidi minerali",
+        "acidi inorganici"
+      ],
+      "definition": "composto inorganico acido",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q408683@2549998977",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ48258723482914920641514889057239703384",
+      "label": "numero intero positivo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q16317911@2568268245",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ51059375572981885459782672850078168896",
+      "label": "ammonio",
+      "aliases": [
+        "ione ammonio"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q190901@2580427450",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ51231066841536553434353822207263261050",
+      "label": "fluoro",
+      "definition": "F - Elemento chimico con numero atomico 9",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q650@2581168908",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ56566130102412174637371761786884308875",
+      "label": "alchini",
+      "aliases": [
+        "alchino",
+        "serie acetilenica"
+      ],
+      "definition": "idrocarburi insaturi con un triplo legame C-C e formula bruta C(n) H(2n-2)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q159226@2581283745",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ56793006128380593302443606101204055304",
+      "label": "solidificazione",
+      "aliases": [
+        "congelamento"
+      ],
+      "definition": "transizione di fase dallo stato liquido allo stato solido di un fluido",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q108000@2581094005",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ5926663304506880713588836749415362595",
+      "label": "grado Celsius",
+      "aliases": [
+        "Celsius",
+        "grado centigrado",
+        "gradi Celsius",
+        "centigrado",
+        "gradi centigradi",
+        "scala Celsius"
+      ],
+      "definition": "unità di una scala di misura per la temperatura",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25267@2581573125",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ62399476165804322319337479108477334127",
+      "label": "equilibrio chimico",
+      "aliases": [
+        "quoziente di reazione",
+        "coefficiente di reazione"
+      ],
+      "definition": "condizione chimica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q189520@2574824559",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ63749658549890897531913945972778538694",
+      "label": "parti per milione",
+      "definition": "unità di misura",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21006887@2578874730",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ64549480162701293762724728660980246609",
+      "label": "acetilene",
+      "aliases": [
+        "etino",
+        "acetiluro"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q133145@2574068796",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ64978604468423568258478077127514670906",
+      "label": "acetato di etile",
+      "aliases": [
+        "etilacetato",
+        "etil acetato",
+        "acetil etere",
+        "acetiletere"
+      ],
+      "definition": "composto chimico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q407153@2580060026",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65419857428802840015662701932056562108",
+      "label": "copernicio",
+      "aliases": [
+        "ununbio"
+      ],
+      "definition": "elemento chimico con numero atomico 112",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1278@2579388904",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65887705216258038942485028703379376981",
+      "label": "praseodimio",
+      "definition": "elemento chimico con numero atomico 59",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1386@2581183451",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65933757541180260124745615323987714454",
+      "label": "frazione volumica",
+      "aliases": [
+        "frazione volumetrica"
+      ],
+      "definition": "modi da esprimere la composizione chimica di un miscuglio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2080811@2508525786",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ73659785794177101041089722357794368913",
+      "label": "nihonio",
+      "aliases": [
+        "ununtrio"
+      ],
+      "definition": "elemento chimico con numero atomico 113",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1301@2579904567",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ76337246732531990546731044417820359740",
+      "label": "composto ionico",
+      "aliases": [
+        "composti ionici"
+      ],
+      "definition": "composto chimico con legame ionico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2366155@2550562049",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ76931402425241196705472549547777317538",
+      "label": "entità chimica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q43460564@2555056761",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ82959915505806784139989566539296914951",
+      "label": "elementi del blocco p",
+      "aliases": [
+        "Blocco p"
+      ],
+      "definition": "blocco della tavola periodica degli elementi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q214483@2566520776",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ87560383217192897706536025672447369926",
+      "label": "hassio",
+      "aliases": [
+        "unniloctio",
+        "assio"
+      ],
+      "definition": "elemento chimico con numero atomico 108",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1252@2579391828",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ89479105852868240601630982841114068581",
+      "label": "hertz",
+      "aliases": [
+        "Hz"
+      ],
+      "definition": "unità di misura della frequenza",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q39369@2580346384",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ90755070382776419971257750968933610377",
+      "label": "formula chimica",
+      "definition": "rappresentazione sintetica che descrive quali e quanti atomi vanno a comporre una molecola",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q83147@2547267665",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91508230817427478359575168899063434779",
+      "label": "flerovio",
+      "definition": "elemento chimico con numero atomico 114",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1302@2579387783",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ95855789626936422657217414646169828282",
+      "label": "chetoni",
+      "aliases": [
+        "chetone"
+      ],
+      "definition": "classe di composti organici caratterizzati dalla presenza di un carbonile legato a due sostituenti idrocarburici",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q170744@2581312029",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ9611289653608254637244050179114783490",
+      "label": "diidrogeno",
+      "aliases": [
+        "H₂",
+        "molecola di idrogeno"
+      ],
+      "definition": "molecola",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3027893@2549579883",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ9750392088850195426364709243276239365",
+      "label": "rutherfordio",
+      "aliases": [
+        "curciatovio",
+        "kurciatovio",
+        "unnilquadio"
+      ],
+      "definition": "elemento chimico con numero atomico 104",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1226@2579562880",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ97605847644682865163492612365502549428",
+      "label": "solfato",
+      "aliases": [
+        "Ione solfato"
+      ],
+      "definition": "ossoanione di zolfo(VI)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q172290@2557260883",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+          "sha256:7da2392eca34ef4329e0665268a0d754d56a6c4c07d2574110f310e22da0ae6d"
+        ]
+      }
+    }
+  ]
+}

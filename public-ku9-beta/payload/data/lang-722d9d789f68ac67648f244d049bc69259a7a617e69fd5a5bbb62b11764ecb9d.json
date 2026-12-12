@@ -1,0 +1,323 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "theatre",
+  "state_ref": "urn:kristal:state:theatre",
+  "surface_digest": "sha256:aca204001e3203ecf93284a4e1616dcf4235ecff1d1cd2b62c5467153a5bbc11",
+  "locale": "fi",
+  "entries": [
+    {
+      "node_id": "KQ101006724420783396821775095902695666290",
+      "label": "pohjapiirros",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q18965@2574674537",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ117093409551267648291615240601548776526",
+      "label": "teatteriteos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q110013395@2580771412",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ138383392716091530404121750615488899842",
+      "label": "minuutti",
+      "aliases": [
+        "min",
+        "m"
+      ],
+      "definition": "ajan yksikkö, 60 sekuntia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7727@2576960359",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ150414771538786583849522605321975519323",
+      "label": "Neljäs seinä",
+      "definition": "kuvitteellinen seinä näyttämön ja yleisön välissä",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q741726@2571111035",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165017704988988347291259082946114969311",
+      "label": "protagonisti",
+      "aliases": [
+        "päähenkilö"
+      ],
+      "definition": "tarinan päähenkilö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q215972@2574455124",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ169159476398034456735663133983486881266",
+      "label": "koreografia",
+      "aliases": [
+        "tanssikirjoitus"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180856@2581557050",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ206507611356318598506398749861525667164",
+      "label": "valosuunnittelu",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1823302@2558840222",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ231873831004338156306520349663685082691",
+      "label": "draamateos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q116476516@2580766624",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ239387229605025222920522493978231954352",
+      "label": "koreografi",
+      "definition": "henkilö, joka luo koreografioita",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2490358@2566992033",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ254970450068865387260965778716504700552",
+      "label": "installaatio",
+      "aliases": [
+        "installaatiot"
+      ],
+      "definition": "erillisten esineiden, materiaalien ym. asetelma taideteoksena",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q20437094@2577244629",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ259696844013393278261583107538551262194",
+      "label": "senttimetri",
+      "aliases": [
+        "sentti",
+        "sm"
+      ],
+      "definition": "metrin sadasosa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q174728@2572533228",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ260556238482304669516736502875277043753",
+      "label": "sivuhahmo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2595584@2570937825",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ27483874850741192838177275114440975482",
+      "label": "Vastaanottotutkimus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4819776@2328147581",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ295752693333974253190783952812281133297",
+      "label": "libretto",
+      "definition": "laulumusiikkiteoksen teksti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q131084@2579737146",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ303046265488487051398715495212532962812",
+      "label": "puvustaja",
+      "aliases": [
+        "pukusuunnittelija"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1323191@2567537527",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ31983591899341822087670007397353294288",
+      "label": "äänisuunnittelu",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1937950@2548411898",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ328072199931479187291460823416711297726",
+      "label": "säveltäjä",
+      "definition": "musiikkia säveltävä henkilö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q36834@2578447484",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ614461811183155686940058031251905607",
+      "label": "lavarunous",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7168247@2559343566",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ8546119733109993937084403869003282091",
+      "label": "lavastaja",
+      "aliases": [
+        "skenografi",
+        "lavastussuunnittelija"
+      ],
+      "definition": "henkilö, joka vastaa esityksen lavasteista",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2707485@2561007838",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ97135600924094872175262951662673863210",
+      "label": "esityssarja",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q43100730@2541088410",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+          "sha256:443ff064830d68413a28fd53be1a753da47d900afa593fc9df2c3bbcf7b71cb5"
+        ]
+      }
+    }
+  ]
+}

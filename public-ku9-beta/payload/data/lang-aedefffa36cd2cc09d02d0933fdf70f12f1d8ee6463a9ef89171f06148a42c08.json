@@ -1,0 +1,930 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "literature",
+  "state_ref": "urn:kristal:state:literature",
+  "surface_digest": "sha256:8651b1b20db54a5750a646b0c83d3030da529f1af74dabf90d32ae77c2e3b7ca",
+  "locale": "en",
+  "entries": [
+    {
+      "node_id": "KQ118637936059262406195208933785299405670",
+      "label": "dramatic monologue",
+      "aliases": [
+        "persona poem"
+      ],
+      "definition": "type of poetry written in the form of a speech of an individual character",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2339879@2514973125",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ119015790840629906183355003982258477651",
+      "label": "tragicomedy",
+      "definition": "literary genre that blends aspects of both tragic and comic forms",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q192881@2574161594",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ123167040629678588909209806801045264162",
+      "label": "Earth",
+      "aliases": [
+        "Planet Earth",
+        "World",
+        "Mother Earth",
+        "The Blue Planet",
+        "The Earth"
+      ],
+      "definition": "third planet from the Sun in the Solar System",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2@2581575302",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ131121713025811624214666648126542355336",
+      "label": "aside",
+      "definition": "dramatic device",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2858150@2581561354",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ132408163464830823196241115512162552866",
+      "label": "Bildungsroman",
+      "aliases": [
+        "novel of formation",
+        "coming-of-age novel",
+        "coming-of-age fiction",
+        "apprenticeship novel",
+        "initiation story",
+        "coming-of-age story"
+      ],
+      "definition": "literary genre that focuses on the psychological and moral growth of the protagonist from youth to adulthood (coming of age)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q223945@2580860431",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139826926415005605971672021052033851723",
+      "label": "canonization",
+      "aliases": [
+        "canonisation"
+      ],
+      "definition": "declaration that a deceased person is an officially recognized saint",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q51621@2578518304",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ141027740374253433016546267305650623147",
+      "label": "Ancient Greek",
+      "aliases": [
+        "Old Greek",
+        "Old Greek language",
+        "Ancient Greek language"
+      ],
+      "definition": "forms of Greek used from around the 9th century BCE to the 6th century CE",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q35497@2577992848",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ143599605544908342424959322685016224487",
+      "label": "proleptic Julian calendar",
+      "aliases": [
+        "Julian calendar",
+        "Julian proleptic calendar"
+      ],
+      "definition": "extension of the regular Julian calendar",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985786@2544588044",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ150906245104224646179829238310857755025",
+      "label": "flash fiction",
+      "aliases": [
+        "short short story",
+        "nanofiction",
+        "microfiction",
+        "fast fiction",
+        "sudden fiction"
+      ],
+      "definition": "style of fictional literature or fiction of extreme brevity",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5457615@2575564633",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ156680242315003350339201053277821525429",
+      "label": "soliloquy",
+      "definition": "dramatic device where a character speaks to his- or herself",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184528@2561406455",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165579989376814310496330993324121989643",
+      "label": "legal case",
+      "aliases": [
+        "court case",
+        "legal dispute",
+        "court action",
+        "legal issue",
+        "legal conflict",
+        "legal action"
+      ],
+      "definition": "dispute resolved by a court",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2334719@2579890251",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165941535947902093624854157344494572386",
+      "label": "historical fiction",
+      "aliases": [
+        "historic fiction"
+      ],
+      "definition": "story that is set in the past; film and literary genre",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1196408@2565136395",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173163457340960260310043415443867461285",
+      "label": "implied author",
+      "definition": "image that the reader can get from the author by reading this text",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1419339@2493374239",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ182067899788467448311297772889842280906",
+      "label": "Italian",
+      "aliases": [
+        "Italian language",
+        "Italiana"
+      ],
+      "definition": "Romance language",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q652@2575396851",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ186003202353301016795180410622739757232",
+      "label": "coauthor",
+      "aliases": [
+        "joint author",
+        "co-author",
+        "co-writer",
+        "cowriter"
+      ],
+      "definition": "person listed in the author list of a creative work as collaborator",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q15735983@2581566795",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ195138016210243851838534256266772022444",
+      "label": "folk tale",
+      "aliases": [
+        "folk fairy tales",
+        "folktale",
+        "fairy tale",
+        "fairytale",
+        "tale",
+        "folktales",
+        "Folk tale"
+      ],
+      "definition": "traditional story that is passed down orally",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1221280@2569202891",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ197698422205837228897426067963963935590",
+      "label": "short story",
+      "aliases": [
+        "tale"
+      ],
+      "definition": "brief work of literature, usually written in narrative prose",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q49084@2574782149",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ210076488961289985440267371343646604645",
+      "label": "embedded story",
+      "aliases": [
+        "inner story",
+        "embedded narrative",
+        "inner narrative"
+      ],
+      "definition": "story that is enclosed by a frame story",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q863900@2417648948",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ213365902434074588918354208029584612763",
+      "label": "footnote",
+      "definition": "note at the foot of a page",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25424643@2541018535",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ215197177561697509612917368796440647387",
+      "label": "free indirect speech",
+      "aliases": [
+        "free indirect discourse",
+        "free indirect style"
+      ],
+      "definition": "style of third-person narration which uses some of the characteristics of third-person along with the essence of first-person direct speech",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1355481@2577580751",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ215535297254136811820145279192908546081",
+      "label": "edition of a translation",
+      "aliases": [
+        "translated copy",
+        "translation",
+        "translations",
+        "translation edition",
+        "translated text",
+        "edition, translated",
+        "ping",
+        "asrama diam",
+        "translated literary work",
+        "translated version of a literary work",
+        "translated source text"
+      ],
+      "definition": "edition or publication translated from another work or edition",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21112633@2565195073",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ221133058666682824094370137805678731049",
+      "label": "narrative role",
+      "aliases": [
+        "narrative role type",
+        "type of narrative role"
+      ],
+      "definition": "general role a character has in the narrative structure of a work",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q109682310@2580717813",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ222316017150380871838659884271957752555",
+      "label": "literary form",
+      "aliases": [
+        "literary format",
+        "form of literature"
+      ],
+      "definition": "category of literary works distinguished by formal characteristics without consideration of content",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4263830@2515936714",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ225390143264465859311739439677526143326",
+      "label": "literary movement",
+      "aliases": [
+        "literary movements",
+        "poetry movement",
+        "movement in literature",
+        "literature movement"
+      ],
+      "definition": "art movement in literature",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3326717@2525392770",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ238061310367140838762968806203100823464",
+      "label": "verse novel",
+      "aliases": [
+        "novel in verse"
+      ],
+      "definition": "literary genre",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q948970@2497925601",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ245851514315993124221645474423285154533",
+      "label": "third-person narrator",
+      "definition": "narrator of a story conveying the story as an uninvolved entity, e.g. not as a character within the story",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q63532437@2260774859",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ248811451118039008972509531111884892442",
+      "label": "text witness",
+      "definition": "concrete, individual copy of an (abstract) textual work",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q61963396@2506772430",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ269944628875129161946082843995475403607",
+      "label": "first-person narrator",
+      "definition": "narrator of a story reporting about the events as one of its characters in the grammatical first person",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q50487981@2401612701",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ272437036745199621610343174959659988187",
+      "label": "digital edition",
+      "aliases": [
+        "electronic edition",
+        "E-dition"
+      ],
+      "definition": "electronic edition",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1224889@2550156872",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ277345741148355920735519496828753155868",
+      "label": "paratext",
+      "aliases": [
+        "paratextuality"
+      ],
+      "definition": "material that surrounds a published main text",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q853520@2525757618",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ278902400638252960242099654777467636800",
+      "label": "controversy",
+      "aliases": [
+        "disagreement",
+        "dispute",
+        "controversies",
+        "disagreements",
+        "disputes"
+      ],
+      "definition": "state of prolonged public dispute or debate",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1255828@2577571351",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ282571105684971248041372403010219375860",
+      "label": "free verse",
+      "definition": "poetic style",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q141126@2578524961",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ289109680183045684542562386954552086157",
+      "label": "unreliable narrator",
+      "definition": "narrator whose credibility has been seriously compromised",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q650118@2580945915",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ295022555108574588271094958058580463400",
+      "label": "interior monologue",
+      "aliases": [
+        "internal monologue"
+      ],
+      "definition": "narrative mode",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q466163@2497276349",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ304370181949511719897354135268932746150",
+      "label": "epistolary novel",
+      "aliases": [
+        "novel in letters"
+      ],
+      "definition": "novel written as a series of letters",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q465821@2575290191",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ308007214354584313698122006609859586717",
+      "label": "blank verse",
+      "aliases": [
+        "pentameter, unrhymed iambic",
+        "pentameter, iambic unrhymed"
+      ],
+      "definition": "classical dramatic verse in German and English literature: unrhymed acatalectic or hypercatalectic iambic pentameter without a fixed caesura",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q739672@2567719549",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ311940905626241840404518915808208180786",
+      "label": "protagonist",
+      "aliases": [
+        "leading protagonist",
+        "main protagonist"
+      ],
+      "definition": "main character of a creative work",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q215972@2574455124",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ333789061706563451839975916504829013786",
+      "label": "geographic",
+      "aliases": [
+        "geographical"
+      ],
+      "definition": "term associated with two dimensions",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q122075147@2577501546",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ338618530474545360155220678328992901243",
+      "label": "social class",
+      "aliases": [
+        "socioeconomic class",
+        "social classes"
+      ],
+      "definition": "group of people categorized in a hierarchy based on socioeconomic factors",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q187588@2581354286",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ36058212513714061246491454852049501463",
+      "label": "belongingness",
+      "aliases": [
+        "belonging"
+      ],
+      "definition": "human emotional need to be an accepted member of a group",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4884527@2499316040",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ38036662876841964484458510983125039422",
+      "label": "code segment",
+      "aliases": [
+        "text segment",
+        "text"
+      ],
+      "definition": "portion of an object file containing executable instructions",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q836978@2565390319",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ50890878430805297594189341512365562756",
+      "label": "sentence",
+      "aliases": [
+        "sentence (non-functional linguistics)",
+        "line"
+      ],
+      "definition": "textual unit consisting of one or more words that are grammatically linked, expressing a complete thought in non-functional linguistics",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41796@2579689252",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ53146461135681841047301535714810043873",
+      "label": "lyric poem",
+      "definition": "poem in the style of song lyrics and/or meant to be set to music",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13431159@2331564583",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ56792141574840245792334865432365968868",
+      "label": "collective agent",
+      "definition": "an agent who is a gathering or organization of two or more persons that bears a particular name and that is capable of acting as a unit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q131085629@2577402338",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ56862658331176528553127961656638632435",
+      "label": "facsimile",
+      "definition": "copy or reproduction of an old book, manuscript, map, art print, or other item of historical value",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q194070@2577715544",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ81995504142905421163500306269025514534",
+      "label": "award",
+      "aliases": [
+        "medal",
+        "honour",
+        "honor",
+        "prize",
+        "Awards and Prizes"
+      ],
+      "definition": "something given to a person or a group of people to recognize their merit or excellence",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q618779@2581102242",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ82258764729971940504202910832468814922",
+      "label": "enjambment",
+      "definition": "incomplete syntax at the end of a line in poetry",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q203402@2579091259",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ9229485537943654252567805048115454405",
+      "label": "second person",
+      "aliases": [
+        "second-person",
+        "2nd person"
+      ],
+      "definition": "grammatical person",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q51929049@2556583994",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ94768509790225852013533366024412640907",
+      "label": "third person",
+      "aliases": [
+        "3rd person",
+        "third-person"
+      ],
+      "definition": "grammatical person",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q51929074@2556571328",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ96008639969510519524721211037710465599",
+      "label": "proleptic Gregorian calendar",
+      "definition": "extension of the Gregorian calendar before its introduction",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+          "sha256:bad06be52cbf2d503889f3e750a3cc626b2a18e5bd1d7e134d632a6a43e1b8c7"
+        ]
+      }
+    }
+  ]
+}

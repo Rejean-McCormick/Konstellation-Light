@@ -1,0 +1,89 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "biodiversity",
+  "state_ref": "urn:kristal:state:biodiversity",
+  "surface_digest": "sha256:a3b58c07a574ac77eb302f258fcd0ee75970457a66df1d06d03237f726295a0c",
+  "locale": "fi",
+  "entries": [
+    {
+      "node_id": "KQ215834820074283358208106730339387050507",
+      "label": "aikaväli",
+      "aliases": [
+        "aikaintervalli"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q186081@2581555008",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ255327447460566225826779036786121910154",
+      "label": "elinvoimainen",
+      "definition": "IUCN:n uhanalaisuusluokitus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q211005@2557607551",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ29505745861654268979151156996941573423",
+      "label": "arvioimatta jätetty",
+      "definition": "IUCN:n uhanalaisuusluokitus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3350324@2543452050",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ58347087065762235930207146241476523904",
+      "label": "lajiston monimuotoisuus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q706937@2554109050",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ63435958142110888757429276914580430856",
+      "label": "puutteellisesti tunnettu laji",
+      "aliases": [
+        "puutteellisesti tunnettu"
+      ],
+      "definition": "IUCN:n uhanalaisuusluokitus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3245245@2572826192",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    }
+  ]
+}

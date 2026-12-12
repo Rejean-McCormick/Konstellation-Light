@@ -1,0 +1,97 @@
+name: Konstellation Light - KU9 public beta exact B
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: 'PUBLIER_BETA_KU9_127 (explicit owner beta decision, not C1-C4)'
+        type: string
+        required: true
+      seal:
+        description: 'SHA256 of the qualified B inventory'
+        type: string
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: konstellation-light-pages
+  cancel-in-progress: false
+jobs:
+  build-public-beta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Require exact owner decision and main branch
+        env:
+          CONFIRM: ${{ inputs.confirmation }}
+          SEAL: ${{ inputs.seal }}
+        run: |
+          test "$GITHUB_REPOSITORY" = 'Rejean-McCormick/Konstellation-Light'
+          test "$GITHUB_REF" = 'refs/heads/main'
+          test "$CONFIRM" = 'PUBLIER_BETA_KU9_127'
+          test "$SEAL" = 'f7e7d3b45bec5377f9f4840215b045dcb26ce5e95a42082355bcc537a2c75c6f'
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install isolated browser test tools
+        run: |
+          mkdir "$RUNNER_TEMP/browser-tools"
+          cd "$RUNNER_TEMP/browser-tools"
+          npm init -y
+          npm install --save-exact playwright@1.56.0
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Reconstruct exact public beta and execute original Node and KU9 browser tests
+        run: |
+          python public-ku9-beta/build.py --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/ku9-beta" --playwright "$RUNNER_TEMP/browser-tools"
+      - name: Original ML6 and public-source browser acceptance
+        run: |
+          WORK="$RUNNER_TEMP/ku9-beta"
+          python -m http.server 47822 --bind 127.0.0.1 --directory "$WORK/SITE-CANDIDAT" &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:47822/data/catalog.json >/dev/null; then break; fi
+            sleep 1
+          done
+          python "$WORK/BUILD-SOURCES/tests/recette-light-ml6.py" --url http://127.0.0.1:47822/ --out "$WORK/ml6-recipe"
+          python "$WORK/BUILD-SOURCES/tests/ml6-public-source-browser.py" --url http://127.0.0.1:47822/ --samples "$WORK/WIKIDATA/samples.json" --out "$WORK/public-source-browser.json"
+      - name: Verify final exact site after all tests
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python -c 'import sys; from pathlib import Path; sys.path.insert(0,"public-ku9-beta"); import build; m,_,_=build.check_payload(Path("public-ku9-beta/payload").absolute()); build.require(build.inventory(Path(sys.argv[1]))==m,"Final site drift"); print(build.SEAL)' "$RUNNER_TEMP/ku9-beta/SITE-CANDIDAT"
+      - name: Preserve public-only test diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ku9-public-beta-diagnostics
+          path: |
+            ${{ runner.temp }}/ku9-beta/LOGS/
+            ${{ runner.temp }}/ku9-beta/browser.json
+            ${{ runner.temp }}/ku9-beta/ml6-recipe/
+            ${{ runner.temp }}/ku9-beta/public-source-browser.json
+          if-no-files-found: ignore
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/ku9-beta/SITE-CANDIDAT
+          include-hidden-files: true
+      - name: Declare actual scope
+        run: |
+          echo '127 already-public surfaces; 96 CC0 Wikidata language packs (partial coverage). Exact B seal verified. Public beta, no C1-C4 qualification or semantic authority.' >> "$GITHUB_STEP_SUMMARY"
+  deploy-public-beta:
+    needs: build-public-beta
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

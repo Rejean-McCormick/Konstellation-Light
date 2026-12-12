@@ -1,0 +1,214 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "geographyspace",
+  "state_ref": "urn:kristal:state:geographyspace",
+  "surface_digest": "sha256:aa7a5793e8cc39b444c4e17305e9b558278e7416ae27a025d2612e50a71d168b",
+  "locale": "es",
+  "entries": [
+    {
+      "node_id": "KQ156506812031647630840642947575815416547",
+      "label": "sistema de referencia espacial",
+      "aliases": [
+        "sistema de coordenadas"
+      ],
+      "definition": "marco de referencia utilizado para la geolocalización",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q161779@2542991729",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ157239694977291113351031362429768971222",
+      "label": "geocódigo",
+      "definition": "código que representa una entidad geográfica (ubicación u objeto)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q36214810@2561932604",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173101946045935180579348854320710270216",
+      "label": "calendario gregoriano proléptico",
+      "definition": "extensión del calendario gregoriano a antes de su introducción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173395436451848457302942472415733786550",
+      "label": "accesibilidad",
+      "aliases": [
+        "accesible"
+      ],
+      "definition": "principio que permite el uso o acceso de un objeto, lugar o experiencia por cualquier persona, independientemente de sus capacidades técnicas, cognitivas o físicas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q555097@2572526432",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ179673599036365565906674762141332120398",
+      "label": "red espacial",
+      "aliases": [
+        "grafo geométrico"
+      ],
+      "definition": "grafo en el cual los vértices son elementos espaciales asociados con objetos geométricos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7574076@2528001275",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ218489148624960793711629675554484685132",
+      "label": "métrica",
+      "aliases": [
+        "función distancia",
+        "metrica",
+        "funcion distancia"
+      ],
+      "definition": "función matemática",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q865746@2564926739",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ228248033970066182987460979694353753157",
+      "label": "área de jurisdicción",
+      "aliases": [
+        "jurisdiccion"
+      ],
+      "definition": "área con una serie de leyes",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5982983@2580389832",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ234855337616279871770549922546769619387",
+      "label": "intervalo de tiempo",
+      "aliases": [
+        "intervalo temporal",
+        "periodo de tiempo",
+        "fracción de tiempo"
+      ],
+      "definition": "tramo en el tiempo con un inicio, un fin y una duración",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q186081@2581555008",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ24062032502022944234360422049807221782",
+      "label": "entidad espacial",
+      "definition": "objeto que ocupa algún espacio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25404640@2579336758",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ241630423830637919953675236605604868625",
+      "label": "relación espacial",
+      "definition": "ubicación de un objeto en un espacio relativa a un punto de referencia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2178623@2573711176",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ261253146322044278157456881344083481527",
+      "label": "Chevauché",
+      "definition": "apellido",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q42309138@2416975594",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ32927905025346587831956329433479855428",
+      "label": "resolución óptica",
+      "aliases": [
+        "resolución angular"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q740898@2551113811",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "history",
+  "state_ref": "urn:kristal:state:history",
+  "surface_digest": "sha256:f4f6cb178b04a2432112cb3379b695b092e7e536ee4a38d1581866458f58302c",
+  "locale": "fr",
+  "entries": [
+    {
+      "node_id": "KQ117151453784130403353455805591070200126",
+      "label": "Buzz Aldrin",
+      "aliases": [
+        "Edwin Eugene Aldrin Jr."
+      ],
+      "definition": "astronaute américain",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2252@2565946503",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139311111757482308424260001341925567966",
+      "label": "Organisation des Nations unies",
+      "aliases": [
+        "Nations unies",
+        "NU"
+      ],
+      "definition": "organisation internationale et intergouvernementale regroupant, à quelques exceptions près, tous les États du monde",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1065@2581076154",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ15206304441884450284963354746806151451",
+      "label": "calendrier grégorien proleptique",
+      "definition": "extension du calendrier grégorien à avant son introduction",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ178655351071785231385775616436549630181",
+      "label": "minute",
+      "aliases": [
+        "min"
+      ],
+      "definition": "unité de temps",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7727@2576960359",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ183204875488898816444483918177764602919",
+      "label": "Asie centrale",
+      "definition": "région d'Asie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q27275@2581433189",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ189441229116983174780860562777855235977",
+      "label": "seconde",
+      "aliases": [
+        "s"
+      ],
+      "definition": "unité SI de mesure de temps",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11574@2580348252",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ207226560567664967563803480390046969387",
+      "label": "couronne suédoise",
+      "aliases": [
+        "SEK",
+        "svensk krona"
+      ],
+      "definition": "unité monétaire principale de la Suède",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q122922@2575031027",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ254744846484815366643100162861331158097",
+      "label": "second congrès continental",
+      "aliases": [
+        "Second Congres continental"
+      ],
+      "definition": "assemblée de délégués des treize colonies américaines, de 1775 à 1781, ayant prononcé l’indépendance des États-Unis en 1776",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1983034@2567239616",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ266250722711028487936160270557738423312",
+      "label": "Robert Cailliau",
+      "definition": "ingénieur et informaticien belge co-inventeur du World Wide Web",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q92749@2569704098",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ300764800249203115940132011112869462829",
+      "label": "calendrier julien proleptique",
+      "definition": "extension du calendrier julien régulier",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985786@2544588044",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ55426357654239544231657023052013488285",
+      "label": "Terre",
+      "aliases": [
+        "Planète bleue",
+        "Monde",
+        "globe",
+        "Planète Terre",
+        "globe terrestre",
+        "notre planète",
+        "la Terre"
+      ],
+      "definition": "troisième planète du Système solaire en partant du Soleil",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2@2581575302",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+          "sha256:e25f0c01847db98a180cede71e5ca3bcf13156242e377f5012f36b847ae51cc2"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "fungi",
+  "state_ref": "urn:kristal:state:fungi",
+  "surface_digest": "sha256:d2c59ae1742a367577c8ce2815663d1d6cdbe0da6cfda6a4af41fe1bf552a546",
+  "locale": "it",
+  "entries": [
+    {
+      "node_id": "KQ110415679246873880412193882544331578244",
+      "label": "Ectomicorriza",
+      "aliases": [
+        "Ectomicorrize"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3047120@2570269229",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ149811821872484764817843857792660633913",
+      "label": "chitina",
+      "aliases": [
+        "(C8H13NO5)n"
+      ],
+      "definition": "biopolimero, uno dei principali componenti dell'esoscheletro degli artropodi e della parete cellulare dei funghi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q161219@2581291224",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ160688072521637476804509001961895858425",
+      "label": "umiditä",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q217651@2553472874",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ180727020154707386023550382707500590583",
+      "label": "microrganismo patogeno",
+      "aliases": [
+        "agenti patogeni",
+        "patogeni",
+        "agente patogeno",
+        "microrganismi patogeni",
+        "patogeno",
+        "microorganismi patogeni"
+      ],
+      "definition": "agente biologico responsabile di malattie infettive nell'organismo ospite",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q170065@2576845775",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ2005593561365739878721224908361154230",
+      "label": "riproduzione asessuata",
+      "aliases": [
+        "riproduzione asessuale",
+        "riproduzione agamica",
+        "agamica"
+      ],
+      "definition": "formazione di nuovi organismi da un singolo organismo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q173432@2581320464",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ212041616520983819369132682965425469280",
+      "label": "grammi per mole",
+      "aliases": [
+        "g/mol",
+        "grammi su mole"
+      ],
+      "definition": "unità per la massa molaer",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28924752@2374826253",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ220381911362695445221845834739170842940",
+      "label": "lignina",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184817@2581345378",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ221648262235317222992359035785749313796",
+      "label": "ciclo del carbonio",
+      "definition": "tipo di ciclo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q167751@2581306568",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ249112846366592480894573528858990247055",
+      "label": "ifa",
+      "aliases": [
+        "ife"
+      ],
+      "definition": "struttura lunga e filamentosa nei funghi o negli attinobatteri",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193129@2581369496",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253171197149570764253093735584330543463",
+      "label": "parete cellulare",
+      "definition": "struttura di rivestimento che circonda vari tipi di cellule",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q128700@2581151177",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ284854840521273774799789152538474190031",
+      "label": "cariogamia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1454719@2421231391",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ287586965071156950836441790722195776756",
+      "label": "eterotrofia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5747897@2523593258",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ297879982850133001957670123929958192239",
+      "label": "riproduzione sessuata",
+      "aliases": [
+        "gamia",
+        "riproduzione sessuale",
+        "riproduzione gamica",
+        "anfigonia"
+      ],
+      "definition": "processo di riproduzione che crea un nuovo organismo combinando il materiale genetico di due organismi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182353@2574547289",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ335268151025878144193464296185115885511",
+      "label": "calendario gregoriano prolettico",
+      "definition": "estensione del calendario gregoriano per le date prima della sua introduzione",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ35068120434771221053036740042205798045",
+      "label": "lievito",
+      "aliases": [
+        "Lieviti",
+        "lievitazione"
+      ],
+      "definition": "gruppo di funghi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q45422@2581525810",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ64267591116816746927783858777556641022",
+      "label": "Plasmogamia",
+      "definition": "Processo biologico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q592140@2532206708",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65579585025333711311719533109969019143",
+      "label": "materia organica",
+      "aliases": [
+        "materiale organico"
+      ],
+      "definition": "tipo di materia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1783121@2574825316",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ98206743892831141112606004334968511923",
+      "label": "micorriza",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q99974@2573485507",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+          "sha256:db341cba2609a8abf0dfbb3ebcf61ef6e6609ee124071ded5ee14d6b998d2808"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "mythology",
+  "state_ref": "urn:kristal:mythology:state",
+  "surface_digest": "sha256:f61bee1a4c80b52f853344e94bb671567fe735b611d85496f8d6660ebfff7ac2",
+  "locale": "fr",
+  "entries": [
+    {
+      "node_id": "KQ110695605734212409068772127470494669302",
+      "label": "calendrier julien proleptique",
+      "definition": "extension du calendrier julien régulier",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985786@2544588044",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ115655620078810085581764577430285660727",
+      "label": "calendrier grégorien proleptique",
+      "definition": "extension du calendrier grégorien à avant son introduction",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ169368719604883942535050236257768646854",
+      "label": "vers",
+      "definition": "suite de mots rythmés formant l'unité de base d'une composition poétique",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1661@2574245906",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ272950680337191578874800190081996852075",
+      "label": "Edda de Snorri",
+      "aliases": [
+        "Snorra Edda",
+        "Edda en Prose"
+      ],
+      "definition": "texte littéraire islandais du XIIIe siècle",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q205882@2528466633",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ31387675979476716759517369759182048213",
+      "label": "Edda poétique",
+      "aliases": [
+        "Edda poetique",
+        "Poème eddique"
+      ],
+      "definition": "ensemble de poèmes en vieux norrois rassemblés dans un manuscrit islandais du XIIIe siècle",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q205874@2528466595",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ319950983726303444782514873058903024217",
+      "label": "Théogonie",
+      "aliases": [
+        "Theogonie",
+        "La Théogonie"
+      ],
+      "definition": "œuvre d'Hésiode",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q156498@2574400740",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ36750227916257355013116344084807086359",
+      "label": "Popol Vuh",
+      "aliases": [
+        "Pop wuh",
+        "Popol-Vuh"
+      ],
+      "definition": "texte racontant la mythologie et l'histoire maya",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q220264@2574548211",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ89874290446360331512384047568954022208",
+      "label": "Odyssée",
+      "aliases": [
+        "Odyssée d'Homère",
+        "Odesseye",
+        "L'Odyssée"
+      ],
+      "definition": "épopée attribuée à Homère",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q35160@2578950395",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+          "sha256:98bae9c05999e3f3280a3b12ea04da0fffa969e84904c0ef0ede9260e23b1b32"
+        ]
+      }
+    }
+  ]
+}

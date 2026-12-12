@@ -1,0 +1,182 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "biodiversity",
+  "state_ref": "urn:kristal:state:biodiversity",
+  "surface_digest": "sha256:a3b58c07a574ac77eb302f258fcd0ee75970457a66df1d06d03237f726295a0c",
+  "locale": "fr",
+  "entries": [
+    {
+      "node_id": "KQ164740517815117519267471583424493978175",
+      "label": "Diversité phylogénétique",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7189436@2556390624",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ201454632394156058583972627158093644101",
+      "label": "calendrier grégorien proleptique",
+      "definition": "extension du calendrier grégorien à avant son introduction",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ208209520905039336113120276249351123268",
+      "label": "Diversité bêta",
+      "aliases": [
+        "Diversite beta"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q36039@2556448156",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ215834820074283358208106730339387050507",
+      "label": "intervalle de temps",
+      "aliases": [
+        "intervalle temporel",
+        "période de temps"
+      ],
+      "definition": "grandeur physique correspondant à l'intervalle entre deux instants temporels",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q186081@2581555008",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ255327447460566225826779036786121910154",
+      "label": "espèce de préoccupation mineure",
+      "aliases": [
+        "préoccupation mineure"
+      ],
+      "definition": "catégorie de conservation de l'UICN",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q211005@2557607551",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ278545935982540939911447986741208138712",
+      "label": "aire de répartition",
+      "definition": "espace géographique dans lequel un écosystème et l’ensemble de son environnement sont répartis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4257161@2580458040",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ282226928264629652972065194667263141352",
+      "label": "Concept d'espèce",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2984250@2348126249",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ29505745861654268979151156996941573423",
+      "label": "espèce non évaluée",
+      "aliases": [
+        "non évalué"
+      ],
+      "definition": "catégorie de conservation de l'UICN",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3350324@2543452050",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ58347087065762235930207146241476523904",
+      "label": "Richesse spécifique",
+      "aliases": [
+        "Éocologie des peuplements",
+        "Écologie des peuplements",
+        "Richesse specifique",
+        "Diversité alpha",
+        "Richesses spécifiques",
+        "Richesse en espèces",
+        "Diversité spécifique"
+      ],
+      "definition": "Concept en écologie",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q706937@2554109050",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ63435958142110888757429276914580430856",
+      "label": "espèce à données insuffisantes",
+      "aliases": [
+        "données insuffisantes"
+      ],
+      "definition": "catégorie de conservation de l'UICN",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3245245@2572826192",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+          "sha256:62014c61754af8e2ea5369485a4676b20d2898a472e8a6325ff3228c7a393068"
+        ]
+      }
+    }
+  ]
+}

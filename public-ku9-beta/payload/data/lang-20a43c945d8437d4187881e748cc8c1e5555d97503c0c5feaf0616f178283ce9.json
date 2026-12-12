@@ -1,0 +1,1233 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "solarsystem",
+  "state_ref": "urn:kristal:state:solar-system",
+  "surface_digest": "sha256:34a60ea67839a45833c4de5244fa47ff3d14af39dd98d34f0fbe870d00a51ffc",
+  "locale": "de",
+  "entries": [
+    {
+      "node_id": "KQ10333316383943396393415697765147455675",
+      "label": "proleptischer Julianischer Kalender",
+      "aliases": [
+        "Julianischer Kalender"
+      ],
+      "definition": "in frühere Jahre verlängerte Version des Julianischen Kalenders",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985786@2544588044",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ117601130252321939332700088143691539243",
+      "label": "Kilogramm pro Kubikmeter",
+      "aliases": [
+        "kg/m³"
+      ],
+      "definition": "SI-Einheit der Massendichte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q844211@2561097897",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ122349992698745624279665233423077275096",
+      "label": "Jahr",
+      "definition": "periodischer wiederkehrender Zeitraum",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q577@2580227394",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ123466084050315562111145342492372428069",
+      "label": "Ganymed",
+      "aliases": [
+        "Jupiter III"
+      ],
+      "definition": "Mond des Gasplaneten Jupiter",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3169@2574523077",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ126422258987196876749065427175731902597",
+      "label": "Gigawatt",
+      "aliases": [
+        "GW"
+      ],
+      "definition": "SI-Einheit der Leistung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5879479@2576374687",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ137664560598929915865532934714769849718",
+      "label": "Zentimeter pro Quadratsekunde",
+      "definition": "Einheit der Beschleunigung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q39699418@2498181284",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ138684570078828537400025046997795371259",
+      "label": "Jahrmilliarde",
+      "definition": "Zeiteinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q524410@2580159207",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ139384406826681353138887800818810760745",
+      "label": "Halleyscher Komet",
+      "definition": "bekanntester periodischer Komet, erwartete Wiederkehr 2061",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q23054@2580122306",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ140917926127200253198707730364656298882",
+      "label": "julianisches Datum",
+      "definition": "fortlaufende Tageszählung in den Naturwissenschaften",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q14267@2553001726",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ146669979719290845932365012444638405319",
+      "label": "Saturn",
+      "aliases": [
+        "♄"
+      ],
+      "definition": "sechster Planet des Sonnensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193@2581539666",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ149516985570263798881705181461814203596",
+      "label": "Jupitermasse",
+      "aliases": [
+        "M_J"
+      ],
+      "definition": "Masse von Jupiter als astronomische Maßeinheit für Massen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q651336@2575445973",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ150980270463821675259241687223065414366",
+      "label": "Ronnagramm",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q115359865@2411197508",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ151381583764349862750083024079913848630",
+      "label": "Erde",
+      "aliases": [
+        "Blauer Planet",
+        "Erdkörper",
+        "Welt"
+      ],
+      "definition": "dritter Planet von der Sonne aus im Sonnensystem",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2@2581575302",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ151427910662274336552135733715859110089",
+      "label": "Phobos",
+      "definition": "Satellit des Planeten Mars",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7547@2576861585",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165445159053392130535764805927002486669",
+      "label": "Tag",
+      "aliases": [
+        "Tage",
+        "d"
+      ],
+      "definition": "Einheit für einen Zeitraum mit verschiedenen Bedeutungen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q573@2578744375",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ170149908415336031532345728497827041365",
+      "label": "Deimos",
+      "definition": "natürlicher Satellit des Planeten Mars",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7548@2576861180",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ174117418215434616549267584062970406669",
+      "label": "Merkur",
+      "aliases": [
+        "Sol I"
+      ],
+      "definition": "innerster Planet unseres Sonnensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q308@2581540124",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ180965351185621979039649553522037738564",
+      "label": "Pluto",
+      "aliases": [
+        "(134340) Pluto"
+      ],
+      "definition": "Zwergplanet im Kuipergürtel",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q339@2576810927",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ185406852647524403991373217892255003459",
+      "label": "Io",
+      "aliases": [
+        "Jupiter I"
+      ],
+      "definition": "Mond des Jupiters",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3123@2574522869",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ185638475829268635298292170693908681673",
+      "label": "Neptun I Triton",
+      "aliases": [
+        "Neptun I",
+        "Triton"
+      ],
+      "definition": "größter Mond des Planeten Neptun",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3359@2574523597",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ193014882291282683410717236710112605911",
+      "label": "Makemake",
+      "aliases": [
+        "2005 FY9",
+        "136472",
+        "(136472) Makemake"
+      ],
+      "definition": "Zwergplanet im Kuipergürtel",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q604@2576810937",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ193499629642266221464058536538517504053",
+      "label": "Grad Celsius",
+      "aliases": [
+        "Celsius",
+        "Centigrade"
+      ],
+      "definition": "SI-Einheit der Celsius-Temperatur",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25267@2581573125",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ195727699890084955404276551418405350679",
+      "label": "Kubikkilometer",
+      "definition": "Volumeneinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4243638@2561736970",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ201183349492836049475056001509539272441",
+      "label": "Meter",
+      "definition": "Basiseinheit der Länge",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11573@2580496276",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ207068335566544702908295217956059294663",
+      "label": "Winkelsekunde",
+      "aliases": [
+        "Bogensekunde",
+        "Sekunde"
+      ],
+      "definition": "Winkelmaßeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q829073@2575567166",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ209002305016461985625542693427916765540",
+      "label": "Zettagramm",
+      "aliases": [
+        "Zg"
+      ],
+      "definition": "Maßeinheit der Masse",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q14754979@2402118975",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ209675654038105368851913493877764392827",
+      "label": "Quadratkilometer",
+      "aliases": [
+        "km²"
+      ],
+      "definition": "Flächenmaß",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q712226@2573124719",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ210269209979535451430805926278842860911",
+      "label": "Jupiter",
+      "aliases": [
+        "Jupiter (Planet)"
+      ],
+      "definition": "fünfter Planet des Sonnensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q319@2581540196",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ214085109173677938941474524910754570099",
+      "label": "Kilometer",
+      "aliases": [
+        "km"
+      ],
+      "definition": "Längenmaß",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q828224@2581390814",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ218682909874963607918643672523458633885",
+      "label": "Gramm pro Kubikzentimeter",
+      "aliases": [
+        "Gramm pro Kubikcentimeter"
+      ],
+      "definition": "Dichtemaß im CGS-Einheitensystem",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13147228@2560043025",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ222827289420936179943347057254565296989",
+      "label": "Eris",
+      "aliases": [
+        "(136199) Eris"
+      ],
+      "definition": "Zwergplanet in der Scattered Disk",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q611@2578570111",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ224763807134392370369356388294245653477",
+      "label": "Sonne",
+      "aliases": [
+        "Helios",
+        "☉",
+        "🌞"
+      ],
+      "definition": "Stern im Zentrum des Sonnensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q525@2580980895",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ229889014802750476476875346704123343197",
+      "label": "Venus",
+      "aliases": [
+        "Sol II"
+      ],
+      "definition": "zweiter Planet unseres Sonnensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q313@2581540161",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ230544080226910639456338956011369726183",
+      "label": "Kilogramm",
+      "aliases": [
+        "Massekilogramm",
+        "kg",
+        "㎏",
+        "Kilo"
+      ],
+      "definition": "SI-Basiseinheit der Masse",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11570@2580525447",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ234152738609602639617884928761026180259",
+      "label": "Teragramm",
+      "aliases": [
+        "Tg"
+      ],
+      "definition": "Maßeinheit der Masse",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1770733@2352724413",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ234475570477064812609969647917637384016",
+      "label": "Haumea",
+      "aliases": [
+        "2003 EL61",
+        "136108",
+        "Ataecina",
+        "(136108) 2003 EL61",
+        "(136108) Haumea"
+      ],
+      "definition": "Zwergplanet im Kuipergürtel",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q601@2568096354",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ234754540551698735668759454552046131247",
+      "label": "Uranus",
+      "aliases": [
+        "Sol VII",
+        "Sol 7"
+      ],
+      "definition": "siebter Planet unseres Sonnensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q324@2581540233",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ235249439530111191516273728267185506196",
+      "label": "Stunde",
+      "aliases": [
+        "SI-Stunde",
+        "Volle Stunde",
+        "Std"
+      ],
+      "definition": "vierundzwanzigster Teil eines Tages",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25235@2580120685",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ238416234708278927740625926985524594251",
+      "label": "Grad",
+      "aliases": [
+        "Bogengrad",
+        "Winkelgrade",
+        "Altgrad",
+        "Winkelgrad",
+        "Gradmaß"
+      ],
+      "definition": "Winkelmaß",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28390@2581573114",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ251941175685846290924251840220637277965",
+      "label": "Mond",
+      "aliases": [
+        "Erdmond",
+        "Erdtrabant"
+      ],
+      "definition": "einziger natürlicher Trabant der Erde",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q405@2580981317",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ252132413963447091157870140810675993820",
+      "label": "astronomische Einheit",
+      "aliases": [
+        "AE",
+        "au",
+        "AU",
+        "ua"
+      ],
+      "definition": "astronomische Längenmaßeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1811@2581162612",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ254644668749571004143467960858228926208",
+      "label": "Enceladus",
+      "aliases": [
+        "Saturnus II",
+        "Saturn II"
+      ],
+      "definition": "Mond des Saturns",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3303@2576098986",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ255997682408337837228084342364225746460",
+      "label": "Titan",
+      "aliases": [
+        "Saturn VI"
+      ],
+      "definition": "größter Mond des Planeten Saturn",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2565@2577209654",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ261421119304616869912955851159938057276",
+      "label": "Sonnenradius",
+      "definition": "Längeneinheit‎",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q48440@2575445911",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ289877597150671637917819507534041040951",
+      "label": "Kubikmeter",
+      "aliases": [
+        "㎥",
+        "m³"
+      ],
+      "definition": "SI-Einheit des Volumens",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25517@2579123627",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ293704471609182320564196568796048565709",
+      "label": "Meile",
+      "definition": "Längeneinheit‎",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q253276@2581391038",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ294224259500839351474829534672209866783",
+      "label": "(486958) Arrokoth",
+      "aliases": [
+        "Ultima Thule",
+        "(486958) 2014 MU69",
+        "2014 MU69",
+        "Arrokoth"
+      ],
+      "definition": "Asteroid",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q18325885@2564019931",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ294615639200710675489131825130039464980",
+      "label": "Meter pro Quadratsekunde",
+      "aliases": [
+        "Meter pro Sekunde pro Sekunde",
+        "Meter pro Sekunde zum Quadrat",
+        "m/s²",
+        "Meter pro Sekundenquadrat",
+        "Meter pro Sekunde Quadrat"
+      ],
+      "definition": "SI-Einheit der Beschleunigung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1051665@2579932538",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ299593211157080010768943037434898440983",
+      "label": "Yottagramm",
+      "aliases": [
+        "Yg"
+      ],
+      "definition": "Maßeinheit der Masse",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q613726@2489283689",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ304702737952005705239682934923853872651",
+      "label": "Europa",
+      "aliases": [
+        "Jupiter II"
+      ],
+      "definition": "Mond des Planeten Jupiter",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3143@2577823425",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ309322585250513914732702649655163093508",
+      "label": "Exagramm",
+      "aliases": [
+        "Eg"
+      ],
+      "definition": "Maßeinheit der Masse",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2655272@2545798068",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ31070672719880496954452444229759712224",
+      "label": "Sonnenmasse",
+      "aliases": [
+        "Sternmasse"
+      ],
+      "definition": "astronomische Maßeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180892@2575567350",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322329442879093962004722527764229157040",
+      "label": "Joule pro Tesla",
+      "definition": "SI-Einheit des magnetischen Moments",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21088638@2580172741",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322428394824859457718813631256905409482",
+      "label": "Proleptischer Gregorianischer Kalender",
+      "definition": "Erweiterung des Gregorianischen Kalenders auf die Zeit vor seiner Einführung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ325126056860690009702914581967434038290",
+      "label": "Kelvin",
+      "aliases": [
+        "Grad Kelvin",
+        "K"
+      ],
+      "definition": "SI-Einheit der thermodynamischen Temperatur",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11579@2580348514",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ338692100832056359732615397626134684563",
+      "label": "Kilometer pro Stunde",
+      "aliases": [
+        "Stundenkilometer",
+        "Kilometer durch Stunde",
+        "kmh"
+      ],
+      "definition": "Einheit für Geschwindigkeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180154@2575206856",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ38574284452713357877062738844945405242",
+      "label": "Gigameter",
+      "definition": "astronomische Entfernungseinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q854546@2537029284",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ44693729465556006543545984436525847983",
+      "label": "(4) Vesta",
+      "definition": "schwerster Asteroid im Asteroiden-Hauptgürtel",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3030@2575096429",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ45349106501289709165182807334062032679",
+      "label": "Kilometer pro Sekunde",
+      "definition": "Einheit der Geschwindigkeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3674704@2574959850",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ45651499991175852811620517950156436583",
+      "label": "Kilopascal",
+      "aliases": [
+        "kPa"
+      ],
+      "definition": "Druckeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21064807@2581375559",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ47325908803784906716447698462584968014",
+      "label": "Kallisto",
+      "aliases": [
+        "Callisto",
+        "Jupiter IV"
+      ],
+      "definition": "Mond des Planeten Jupiter",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3134@2574522894",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ47772698705627780949084846729833823985",
+      "label": "Sekunde",
+      "aliases": [
+        "s",
+        "sec",
+        "sek",
+        "Sek.",
+        "Sek"
+      ],
+      "definition": "SI-Basiseinheit der Zeit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11574@2580348252",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ53817032917951751317488282138785644960",
+      "label": "Neptun",
+      "aliases": [
+        "♆",
+        "Sol VIII",
+        "Sol 8"
+      ],
+      "definition": "achter und äußerster Planet des Sonnensystems",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q332@2581540266",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ73845788937335678022392143597736022981",
+      "label": "Winkelminute",
+      "aliases": [
+        "Gradminute",
+        "Bogenminute",
+        "Minute"
+      ],
+      "definition": "Winkelmaßeinheit",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q209426@2576960532",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ74883613351133835585457534843364700049",
+      "label": "Ampere-Quadratmeter",
+      "aliases": [
+        "Amperequadratmeter"
+      ],
+      "definition": "SI-Einheit des magnetischen Moments",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q71581529@2579929399",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ88593408297987340507338278124773976067",
+      "label": "(433) Eros",
+      "aliases": [
+        "1898 DQ"
+      ],
+      "definition": "Asteroid",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q16711@2549921386",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ89509187301728989376251231511789423781",
+      "label": "Mars",
+      "aliases": [
+        "Roter Planet"
+      ],
+      "definition": "vierter Planet des Sonnensystems, tellurisch und orange-rot aufgrund von Eisenoxid",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q111@2581143046",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ9307223259501302937698423939090261083",
+      "label": "Ceres",
+      "aliases": [
+        "1 Ceres",
+        "⚳",
+        "(1) Ceres"
+      ],
+      "definition": "Zwergplanet im Asteroidengürtel",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q596@2565045596",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+          "sha256:2b1dd7ca44a3bb71608365e898a6e6bdb48f06bbad164d61f26d365d110a3af8"
+        ]
+      }
+    }
+  ]
+}

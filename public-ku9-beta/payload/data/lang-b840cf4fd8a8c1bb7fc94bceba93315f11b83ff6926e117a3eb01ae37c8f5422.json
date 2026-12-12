@@ -1,0 +1,642 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "mineralogy",
+  "state_ref": "urn:kristal:mineralogy:state",
+  "surface_digest": "sha256:00c734e4197e7ffdb61feac837cb255e6c8f422a0f1058dcfaf8a321ee06115b",
+  "locale": "fi",
+  "entries": [
+    {
+      "node_id": "KQ104419125641325878331701318209060596435",
+      "label": "halidi",
+      "aliases": [
+        "Halogenidi"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193086@2573199622",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ111282115533546919079830416833958072027",
+      "label": "anortiitti",
+      "aliases": [
+        "Kalkkimaasälpä"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q244994@2572016334",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ112810752626427610007050180090395318605",
+      "label": "pascal",
+      "aliases": [
+        "Pa"
+      ],
+      "definition": "paineen ja mekaanisen jännityksen SI-johdannaisyksikkö (Pa)",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q44395@2580346538",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ114523662699131912256230243660585213435",
+      "label": "Nefeliini",
+      "aliases": [
+        "Nefeliitti"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q407339@2563398065",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ130285880088724550514880691377492626152",
+      "label": "sinooperi",
+      "aliases": [
+        "elohopeasulfidi",
+        "sinoperi",
+        "sinooberi"
+      ],
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q104614@2572578228",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ146850862814380908992110905043096685861",
+      "label": "Mikrokliini",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q421841@2573486236",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ149970977083926545700598139058750022751",
+      "label": "grammaa per kuutiosenttimetri",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13147228@2560043025",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ166246054972288409394760587531843336190",
+      "label": "Sillimaniitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q119632@2573995024",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ166350959244689963078798371819874643033",
+      "label": "spodumeeni",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q120547@2563423317",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ166564638711830113745702227896231996202",
+      "label": "Analsiimi",
+      "aliases": [
+        "analsiitti"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q239589@2575375978",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ167527552360668934624655538736977827933",
+      "label": "sinkkivälke",
+      "aliases": [
+        "sfaleriitti"
+      ],
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q105006@2563423253",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ181275840879117148321590258201891955823",
+      "label": "monokliininen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q624543@2562996584",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ192873924761261388117229460212152915425",
+      "label": "baryytti",
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184196@2567716296",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ196419045446860912269535263557638504196",
+      "label": "Kyaniitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193450@2563354507",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ198950577411426659652641681803362438637",
+      "label": "tremoliitti",
+      "definition": "amfiboliryhmän mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q423051@2563426709",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ20185848491296259810055826417007287117",
+      "label": "Anhydriitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q105439@2575372915",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ21215103734842356703892501769161140222",
+      "label": "kilogrammaa kuutiometrissä",
+      "aliases": [
+        "kg/m³",
+        "kg/m3",
+        "kg/m^3"
+      ],
+      "definition": "SI-järjestelmän mukainen tiheyden mittayksikkö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q844211@2561097897",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ216384612260537938863866356522928924110",
+      "label": "ortoklaasi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21813710@2568007009",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ247213456104805702703925182834039206325",
+      "label": "pegmatiitti",
+      "definition": "hyvin karkearakeinen kivi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q105630@2575074324",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ251670924395225967805243420529216301195",
+      "label": "Colemaniitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2293541@2563418445",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ255966626999516108031859688395738034492",
+      "label": "titaniitti",
+      "definition": "silikaattimineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q377280@2575554030",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ258792334564385444459476009575311436649",
+      "label": "epidootti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q272844@2557664195",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ27993457323897444818885106921401904950",
+      "label": "Enstatiitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q423010@2563357626",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ284571338836969946498906055908704937299",
+      "label": "Mohsin kovuus",
+      "aliases": [
+        "Mohsin asteikko"
+      ],
+      "definition": "yksikkö, joka kertoo mineraalejen kovuuden",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41472@2573507870",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ294088864534941286748781739008737641905",
+      "label": "borniitti",
+      "aliases": [
+        "kirjava kuparikiisu"
+      ],
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q108694@2578536104",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ320669092764948870963757441792090798123",
+      "label": "Grossulaari",
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q220373@2563355086",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ329488175433373411399459828195963286434",
+      "label": "andalusiitti",
+      "definition": "alumiinisilikaatin muoto",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q192637@2579456457",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ41903223238039972018805950505439081111",
+      "label": "molybdeenihohde",
+      "aliases": [
+        "molybdeniitti"
+      ],
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q382994@2563398009",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ46689067346687327464878593026813075208",
+      "label": "fayaliitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q411130@2563419093",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ52920159922819774385050344701542648043",
+      "label": "kiderakenne",
+      "aliases": [
+        "Kidehila",
+        "HCP",
+        "Alkeiskoppi",
+        "Kidejärjestelmä",
+        "Kidemuoto"
+      ],
+      "definition": "atomien järjestys kiteisessä aineessa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q895901@2574117417",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ57145716046791547127254466913023237686",
+      "label": "forsteriitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q415037@2566620267",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ61207708323913076155471305491055648790",
+      "label": "kelvin",
+      "aliases": [
+        "K"
+      ],
+      "definition": "SI-järjestelmän mukainen lämpötilan yksikkö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11579@2580348514",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ62768633366249308098554281694903915143",
+      "label": "sylviini",
+      "aliases": [
+        "sylviitti"
+      ],
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q409091@2576034414",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65257708619495356509934808233711168522",
+      "label": "trikliininen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q376927@2556422708",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ71185138213540805546640549066778068970",
+      "label": "korundi",
+      "aliases": [
+        "amarylli"
+      ],
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q131777@2579330726",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ78327537134189294353087050856933224234",
+      "label": "boraatti",
+      "definition": "kemiallinen yhdiste",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q421726@2581510616",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ87164211507498026057953086960620978727",
+      "label": "markasiitti",
+      "definition": "mineraali",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q409087@2563397588",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ8953982008357212317141215622242733279",
+      "label": "hydroksyyliapatiitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q413478@2581493904",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ93762641850412809016240578386708354907",
+      "label": "kordieriitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q410336@2563397704",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ97272090417523377691263882508249896699",
+      "label": "kryoliitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193502@2563396915",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+          "sha256:486a078131334dbab7cbda3e1018deef45f5cbfae557fd53d3814abcd05f412d"
+        ]
+      }
+    }
+  ]
+}

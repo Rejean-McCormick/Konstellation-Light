@@ -1,0 +1,2043 @@
+{
+  "format": "konstellation.light-catalog/1.0",
+  "notice": "Navigation dérivée. Aucun contrôle de signature, publication, activation ou autorité sémantique.",
+  "entries": [
+    {
+      "slug": "accounting",
+      "title": "Accounting",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:accounting:state",
+      "surface_digest": "sha256:8a69da443e6a2cba3cd5e06b0f08a6c94ddff3d05b44f5612758055bcadc2a6a",
+      "path": "data/pack-3068d5ea7f89466e4d4e4aedb8f14a000bee69c3071daa0a0da0d4c34f57b7c7.json",
+      "sha256": "sha256:3068d5ea7f89466e4d4e4aedb8f14a000bee69c3071daa0a0da0d4c34f57b7c7",
+      "bytes": 42861,
+      "members": 2,
+      "files": 33
+    },
+    {
+      "slug": "aerospace",
+      "title": "Aerospace",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:aerospace:state",
+      "surface_digest": "sha256:81b4de0450616394ba983fd7bf60d3079f691c76b37b55af5cac37036c2b7883",
+      "path": "data/pack-8378696e14c0e4603f3fafd20596c97fd9d8a610a54986c6c02dee4400059b7d.json",
+      "sha256": "sha256:8378696e14c0e4603f3fafd20596c97fd9d8a610a54986c6c02dee4400059b7d",
+      "bytes": 414830,
+      "members": 15,
+      "files": 112
+    },
+    {
+      "slug": "aging",
+      "title": "Aging",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:aging:state",
+      "surface_digest": "sha256:ac7c9682a4f543b6749bbf2cfbe3d6ed46adb3963a6cc012157728c2abeab169",
+      "path": "data/pack-bf6b71fa61365f390dddc1c8bd006d867a4d70576007f7205672129c413e02b4.json",
+      "sha256": "sha256:bf6b71fa61365f390dddc1c8bd006d867a4d70576007f7205672129c413e02b4",
+      "bytes": 33908,
+      "members": 2,
+      "files": 31
+    },
+    {
+      "slug": "agriculture",
+      "title": "Agriculture",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:agriculture:state",
+      "surface_digest": "sha256:ff8a70af2d982366e92ed77d5511ea9a0d5f8a16b70a88a3089f2aafaf063812",
+      "path": "data/pack-2ad37693d7b68f2196fec5d8df4b8fb0fa556655f235df5becd85da77ab58db7.json",
+      "sha256": "sha256:2ad37693d7b68f2196fec5d8df4b8fb0fa556655f235df5becd85da77ab58db7",
+      "bytes": 228436,
+      "members": 10,
+      "files": 78
+    },
+    {
+      "slug": "ai",
+      "title": "AI",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:ai:state",
+      "surface_digest": "sha256:2aefee04be8271e4aed80d5fef8d239d53ce0bc0ddb46fde4119635214ea9df8",
+      "path": "data/pack-f3f2b100ca585a70a3adb4999b4072f4d17473899760d7bea206a0c1d3531799.json",
+      "sha256": "sha256:f3f2b100ca585a70a3adb4999b4072f4d17473899760d7bea206a0c1d3531799",
+      "bytes": 232914,
+      "members": 14,
+      "files": 98
+    },
+    {
+      "slug": "anthropology",
+      "title": "Anthropology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:anthropology:state",
+      "surface_digest": "sha256:125793edcc195430169144d1e612b04047eb979df0b75b67fde5c10e48e86d76",
+      "path": "data/pack-e5dcaac32da7d36622eb80e01f2d75571cbae340c6dcb2a7e43d879965c58bc8.json",
+      "sha256": "sha256:e5dcaac32da7d36622eb80e01f2d75571cbae340c6dcb2a7e43d879965c58bc8",
+      "bytes": 100101,
+      "members": 9,
+      "files": 74
+    },
+    {
+      "slug": "architecture",
+      "title": "Architecture",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:architecture:state",
+      "surface_digest": "sha256:92693df91c7906bd8ab0bb25940fc5b0b18b5e0891be6670df212c5efcb48d15",
+      "path": "data/pack-b15724dbbd4c7f56f3e60408dc0007736a72f1c7ff0d8272daeed9caf9defffb.json",
+      "sha256": "sha256:b15724dbbd4c7f56f3e60408dc0007736a72f1c7ff0d8272daeed9caf9defffb",
+      "bytes": 136329,
+      "members": 10,
+      "files": 78
+    },
+    {
+      "slug": "astronomy",
+      "title": "Astronomy",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:astronomy:state",
+      "surface_digest": "sha256:be2d1d22d57ceee374db2a11610c903ccd3eda409b326011f25d7774fd60826d",
+      "path": "data/pack-0279a5ee60b20bf53451e0b39a79969bf58aca7d70c676b0eaf864c41c8e4a98.json",
+      "sha256": "sha256:0279a5ee60b20bf53451e0b39a79969bf58aca7d70c676b0eaf864c41c8e4a98",
+      "bytes": 1299260,
+      "members": 13,
+      "files": 55,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-5b6c2aed4db12e5b1287710190a63d34a2a2eda92b2573ae67bf99341b775930.json",
+          "sha256": "sha256:5b6c2aed4db12e5b1287710190a63d34a2a2eda92b2573ae67bf99341b775930",
+          "bytes": 25020
+        },
+        "en": {
+          "path": "data/lang-282ea9a785e13644966dc186f615d95939b96a6dfaa1b27444d2a4bc47c62b7b.json",
+          "sha256": "sha256:282ea9a785e13644966dc186f615d95939b96a6dfaa1b27444d2a4bc47c62b7b",
+          "bytes": 25716
+        },
+        "es": {
+          "path": "data/lang-ed7681ed9f5aa5912c974774f8f9477a248f01aa2a110920f4a868bfd6634d27.json",
+          "sha256": "sha256:ed7681ed9f5aa5912c974774f8f9477a248f01aa2a110920f4a868bfd6634d27",
+          "bytes": 26316
+        },
+        "it": {
+          "path": "data/lang-2b8e3b661cb0e3f096e4a3dc4f9500658bf46ba784ee20383cb398ef74f4c7b2.json",
+          "sha256": "sha256:2b8e3b661cb0e3f096e4a3dc4f9500658bf46ba784ee20383cb398ef74f4c7b2",
+          "bytes": 24272
+        },
+        "fi": {
+          "path": "data/lang-433feb34c784a5aeff559e1344e3a78b85ba266b8d28aaca74f7c46d6ed08cba.json",
+          "sha256": "sha256:433feb34c784a5aeff559e1344e3a78b85ba266b8d28aaca74f7c46d6ed08cba",
+          "bytes": 20816
+        },
+        "de": {
+          "path": "data/lang-130f65d302321a8de0b96c43fb009f29cad79dcd45066899647b9199b948a4fc.json",
+          "sha256": "sha256:130f65d302321a8de0b96c43fb009f29cad79dcd45066899647b9199b948a4fc",
+          "bytes": 23372
+        }
+      }
+    },
+    {
+      "slug": "atmosphere",
+      "title": "Atmosphere",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:atmosphere:state",
+      "surface_digest": "sha256:e228851410b1deaf500782f66bfcf49470cc8a6bc67ff9e296ec5ba57502af2f",
+      "path": "data/pack-24eb55ae096e5f0ffb4d4bd8d42ca9d5d3c748e3b1b56c4a0777a52772ac57b7.json",
+      "sha256": "sha256:24eb55ae096e5f0ffb4d4bd8d42ca9d5d3c748e3b1b56c4a0777a52772ac57b7",
+      "bytes": 171840,
+      "members": 14,
+      "files": 98
+    },
+    {
+      "slug": "bible",
+      "title": "Bible",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:bible:state",
+      "surface_digest": "sha256:d2b967e87dac93946c3c13b575f9220ddcc3e16ffa407360c80485c8430901e9",
+      "path": "data/pack-b528e0732cab3cad1af2fdaf7218a6215a76afd989ef690be36d0367897960a6.json",
+      "sha256": "sha256:b528e0732cab3cad1af2fdaf7218a6215a76afd989ef690be36d0367897960a6",
+      "bytes": 1764728,
+      "members": 9,
+      "files": 74
+    },
+    {
+      "slug": "biodiversity",
+      "title": "Biodiversity",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:biodiversity",
+      "surface_digest": "sha256:a3b58c07a574ac77eb302f258fcd0ee75970457a66df1d06d03237f726295a0c",
+      "path": "data/pack-0c4b485d2d2e4cdff00da4d20909539e498fb1f099617ce69bbe7a255b28c8e1.json",
+      "sha256": "sha256:0c4b485d2d2e4cdff00da4d20909539e498fb1f099617ce69bbe7a255b28c8e1",
+      "bytes": 325759,
+      "members": 12,
+      "files": 49,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-b85d21c069220e5e7dff1bb976f72fcc1c7e0b1d0d9663e14dd1fecc7f046ff9.json",
+          "sha256": "sha256:b85d21c069220e5e7dff1bb976f72fcc1c7e0b1d0d9663e14dd1fecc7f046ff9",
+          "bytes": 7073
+        },
+        "en": {
+          "path": "data/lang-5d4137dcdec95b5a80aa74792dd27df613b083e3e3ec697cf790d753b81a69cc.json",
+          "sha256": "sha256:5d4137dcdec95b5a80aa74792dd27df613b083e3e3ec697cf790d753b81a69cc",
+          "bytes": 7738
+        },
+        "es": {
+          "path": "data/lang-ab9122b9e8f43108b31bfe3549cd8357c9780c6187fd407f188c97b15ead5424.json",
+          "sha256": "sha256:ab9122b9e8f43108b31bfe3549cd8357c9780c6187fd407f188c97b15ead5424",
+          "bytes": 6620
+        },
+        "it": {
+          "path": "data/lang-0196293f5240936d7a6bd741819b2df22509a99e8d0f218017fd3617f98405db.json",
+          "sha256": "sha256:0196293f5240936d7a6bd741819b2df22509a99e8d0f218017fd3617f98405db",
+          "bytes": 4644
+        },
+        "fi": {
+          "path": "data/lang-1c9daea83306e2ad0617068fbb4108464df97b66a5f2eec80ee9f34e32fd0134.json",
+          "sha256": "sha256:1c9daea83306e2ad0617068fbb4108464df97b66a5f2eec80ee9f34e32fd0134",
+          "bytes": 3377
+        },
+        "de": {
+          "path": "data/lang-db366c772e70537c1fbbaf74101c4eb286bf4b222f7b60500d062c4a4180ea12.json",
+          "sha256": "sha256:db366c772e70537c1fbbaf74101c4eb286bf4b222f7b60500d062c4a4180ea12",
+          "bytes": 5960
+        }
+      }
+    },
+    {
+      "slug": "biology",
+      "title": "Biology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:biology",
+      "surface_digest": "sha256:be3cb3a25278a549b21b68d9dde28516b92c596df06fce19a2de6a8404cdf678",
+      "path": "data/pack-d393d73bf9a9dd4964797819469f8c8e452b37d556efac4da66627c37966e6cd.json",
+      "sha256": "sha256:d393d73bf9a9dd4964797819469f8c8e452b37d556efac4da66627c37966e6cd",
+      "bytes": 110085,
+      "members": 9,
+      "files": 72
+    },
+    {
+      "slug": "botany",
+      "title": "Botany",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:botany",
+      "surface_digest": "sha256:b68fac3c90684ed1368bbf1ad687f9c9450168c61527e92feb5fff9a81127aad",
+      "path": "data/pack-5bc9e1443159e4cf1625d5abf4f659807c98abb78937d600ad2bf444653d4f8c.json",
+      "sha256": "sha256:5bc9e1443159e4cf1625d5abf4f659807c98abb78937d600ad2bf444653d4f8c",
+      "bytes": 40005,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "cartography",
+      "title": "Cartography",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:cartography",
+      "surface_digest": "sha256:98f404ca6183112dfe08ddcaf3f644b396ab1bbdcc769d90889291ffb5b30e0c",
+      "path": "data/pack-cd5d3b8d0fad9aeafb7f187fd62a98b2567be9c36f3e9c046a520adbb604ae3d.json",
+      "sha256": "sha256:cd5d3b8d0fad9aeafb7f187fd62a98b2567be9c36f3e9c046a520adbb604ae3d",
+      "bytes": 371579,
+      "members": 10,
+      "files": 80
+    },
+    {
+      "slug": "catho",
+      "title": "Catho",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:catho",
+      "surface_digest": "sha256:54161931a058300560236741901aeba27cf40cd566b5edb3af386486de199cd9",
+      "path": "data/pack-3057ef8e0577d1dc90816925aaa1767ff3a329b0634c5f33532d14d203c87791.json",
+      "sha256": "sha256:3057ef8e0577d1dc90816925aaa1767ff3a329b0634c5f33532d14d203c87791",
+      "bytes": 187364,
+      "members": 6,
+      "files": 326
+    },
+    {
+      "slug": "chemistry",
+      "title": "Chemistry",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:chemistry",
+      "surface_digest": "sha256:6defa7adc7cc60ad77cee08ce45e5d039d48358a4c137794b42b14ec5f1830a8",
+      "path": "data/pack-23b2f1a636756b2e73af59a92a62cc585323ad88be58c4daa6e116a5c5446d0c.json",
+      "sha256": "sha256:23b2f1a636756b2e73af59a92a62cc585323ad88be58c4daa6e116a5c5446d0c",
+      "bytes": 6234324,
+      "members": 12,
+      "files": 49,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-017970d117ecd12e5fa1392a0a395a639439e4ee08c15c6dc026d3f381731a29.json",
+          "sha256": "sha256:017970d117ecd12e5fa1392a0a395a639439e4ee08c15c6dc026d3f381731a29",
+          "bytes": 88588
+        },
+        "en": {
+          "path": "data/lang-9f1665bed3a09fb4ac35e71f347ba0801a77245e1fdcfcea474d57a69879ea67.json",
+          "sha256": "sha256:9f1665bed3a09fb4ac35e71f347ba0801a77245e1fdcfcea474d57a69879ea67",
+          "bytes": 92928
+        },
+        "es": {
+          "path": "data/lang-6db3cf8a796e8e7ca2fdf740755cb707bfa7e35504a0693d6de8ad9938de9962.json",
+          "sha256": "sha256:6db3cf8a796e8e7ca2fdf740755cb707bfa7e35504a0693d6de8ad9938de9962",
+          "bytes": 87724
+        },
+        "it": {
+          "path": "data/lang-9947c5ef6a539846d5f56f8d5b4c6d253132f0d9732dab28753caec8850e385d.json",
+          "sha256": "sha256:9947c5ef6a539846d5f56f8d5b4c6d253132f0d9732dab28753caec8850e385d",
+          "bytes": 75204
+        },
+        "fi": {
+          "path": "data/lang-2983570d3e5bcef7f0687972892f4e4a700a58cd9f4ab142f45fa36386bc928e.json",
+          "sha256": "sha256:2983570d3e5bcef7f0687972892f4e4a700a58cd9f4ab142f45fa36386bc928e",
+          "bytes": 63146
+        },
+        "de": {
+          "path": "data/lang-2de9a7ba0fa44269ba0d31e937596a82973fe4aec51f620ec0376b08dcd286a1.json",
+          "sha256": "sha256:2de9a7ba0fa44269ba0d31e937596a82973fe4aec51f620ec0376b08dcd286a1",
+          "bytes": 88509
+        }
+      }
+    },
+    {
+      "slug": "civilengineering",
+      "title": "CivilEngineering",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:civilengineering",
+      "surface_digest": "sha256:2efa0ea426aa629e6f3d02a5f1a68aa00ca5f03edb331b911ab5ce49bf115da3",
+      "path": "data/pack-88413f5afcb973c65c720fee55f4012baca6c321ab664c252484b39248a62a26.json",
+      "sha256": "sha256:88413f5afcb973c65c720fee55f4012baca6c321ab664c252484b39248a62a26",
+      "bytes": 45001,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "climate",
+      "title": "Climate",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:climate",
+      "surface_digest": "sha256:6e173ad60e49bcee7ad43f40b35600500db7470a45f4b0e8551d009befaa63ef",
+      "path": "data/pack-e8eba03d4c923761f65021d31e4ecf1585a573297b5f3b946a30ade45543d504.json",
+      "sha256": "sha256:e8eba03d4c923761f65021d31e4ecf1585a573297b5f3b946a30ade45543d504",
+      "bytes": 122530,
+      "members": 13,
+      "files": 91
+    },
+    {
+      "slug": "computing",
+      "title": "Computing",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:computing",
+      "surface_digest": "sha256:fef967eb0fdb2acf289a1adc612c03c74840465ba97c1df988d5e5802ae55a3d",
+      "path": "data/pack-4e25fd18ed54c045e08bc17fcda6f660ca5061a9d0428698bbd4bbcd3eb1743e.json",
+      "sha256": "sha256:4e25fd18ed54c045e08bc17fcda6f660ca5061a9d0428698bbd4bbcd3eb1743e",
+      "bytes": 116597,
+      "members": 9,
+      "files": 72
+    },
+    {
+      "slug": "controlsystems",
+      "title": "ControlSystems",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:controlsystems",
+      "surface_digest": "sha256:bd8c087de27e48bf040c7dae1dfa6401dc04fec7e86e8c0b09559cf46bf275c3",
+      "path": "data/pack-28ebdeafeeb6433fd9906687b5d332ff1d73359590551012d00556d65e2ff5eb.json",
+      "sha256": "sha256:28ebdeafeeb6433fd9906687b5d332ff1d73359590551012d00556d65e2ff5eb",
+      "bytes": 43999,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "cosmology",
+      "title": "Cosmology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:cosmology",
+      "surface_digest": "sha256:b96ffb8caf8a5088c33ba29402cfe8440be5aa173b55dace41c3176283420b27",
+      "path": "data/pack-29f78e4c449a611c080afd6ce826a7c08ae987fef55b2b3708c0d749b9f1186e.json",
+      "sha256": "sha256:29f78e4c449a611c080afd6ce826a7c08ae987fef55b2b3708c0d749b9f1186e",
+      "bytes": 201338,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "craft",
+      "title": "Craft",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:craft",
+      "surface_digest": "sha256:08077f253abfd241e56b757fb9bfd8d1861ecbf29081cc37d5b59647254e1305",
+      "path": "data/pack-b71e90612e215f57466fbf325b939f26cc6f4fc14e850afff0b03601da2caa39.json",
+      "sha256": "sha256:b71e90612e215f57466fbf325b939f26cc6f4fc14e850afff0b03601da2caa39",
+      "bytes": 36447,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "cybersecurity",
+      "title": "Cybersecurity",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:cybersecurity",
+      "surface_digest": "sha256:8d71fa1ae1959c7e32ef488fc51b6b17c6404c38ad2a1be101392c278adf8d46",
+      "path": "data/pack-16453eff3787c8f9f993ebbe17ab1c780e9cca20729cf5193e4ad249afe9f492.json",
+      "sha256": "sha256:16453eff3787c8f9f993ebbe17ab1c780e9cca20729cf5193e4ad249afe9f492",
+      "bytes": 33419,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "data",
+      "title": "Data",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:data",
+      "surface_digest": "sha256:26e3c579b3a0bf03e16f9c8a53bbf3aaad8759d7aac3136c3734f87874d165f6",
+      "path": "data/pack-8fb351abe9072b0f5691759e0651961dfac482c96299353552bd743efa9e2bcf.json",
+      "sha256": "sha256:8fb351abe9072b0f5691759e0651961dfac482c96299353552bd743efa9e2bcf",
+      "bytes": 35149,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "demography",
+      "title": "Demography",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:demography",
+      "surface_digest": "sha256:378f4f571c34230705e7203cbc5d59ad3adec5ea4f018164c388e2f2d0060204",
+      "path": "data/pack-bcac44f848668e6aed432cef6fb534808a975326951ae0d6ce8e04724d28ea73.json",
+      "sha256": "sha256:bcac44f848668e6aed432cef6fb534808a975326951ae0d6ce8e04724d28ea73",
+      "bytes": 283392,
+      "members": 5,
+      "files": 33
+    },
+    {
+      "slug": "design",
+      "title": "Design",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:design",
+      "surface_digest": "sha256:b709099a960b5baa58f6b74e7f9b7446426059fa1814bf583cdd9920bbee3db8",
+      "path": "data/pack-8896353e363522516b9fa776df285dbd850f3b6dfa87dba5c29739b4879816c9.json",
+      "sha256": "sha256:8896353e363522516b9fa776df285dbd850f3b6dfa87dba5c29739b4879816c9",
+      "bytes": 30089,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "development",
+      "title": "Development",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:development",
+      "surface_digest": "sha256:5f8429b890802c0559b018cdba29f0c38d36969d3f422a41fdcd5c9111dd5aa3",
+      "path": "data/pack-135eaec35f007e3a971dea28c911ebb4d53b4ee6bc9ea42c20cfdc64df318554.json",
+      "sha256": "sha256:135eaec35f007e3a971dea28c911ebb4d53b4ee6bc9ea42c20cfdc64df318554",
+      "bytes": 33209,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "disasters",
+      "title": "Disasters",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:disasters",
+      "surface_digest": "sha256:4cd2cda70c7ebc01f50e6b652917490b2aefee35c77778802277b53371427f71",
+      "path": "data/pack-32cb46900ff2e75da4f762440461e33ca17a7591939d74429315204bdc14c11e.json",
+      "sha256": "sha256:32cb46900ff2e75da4f762440461e33ca17a7591939d74429315204bdc14c11e",
+      "bytes": 122543,
+      "members": 13,
+      "files": 90
+    },
+    {
+      "slug": "droit-international-global",
+      "title": "Droit-International-Global",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:droit-international-global",
+      "surface_digest": "sha256:89c5f30b3046669552a2059a4dee915b06d4481133e99bf05bb0bd4e32f59f03",
+      "path": "data/pack-28c1b7b23d2329810db9075e7755589a862aa67d4082dc2e54af6e75691b1aa4.json",
+      "sha256": "sha256:28c1b7b23d2329810db9075e7755589a862aa67d4082dc2e54af6e75691b1aa4",
+      "bytes": 35615,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "earth",
+      "title": "Earth",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:earth",
+      "surface_digest": "sha256:ec0efa99d08adedb196fa828bae189c7178c8a87424c5ad0774996fade985873",
+      "path": "data/pack-da316c4e0c8a579bd89e4222947894e5b1f424c3c5822e16b6a41b61b8e671bf.json",
+      "sha256": "sha256:da316c4e0c8a579bd89e4222947894e5b1f424c3c5822e16b6a41b61b8e671bf",
+      "bytes": 187571,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "ecology",
+      "title": "Ecology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-ecology",
+      "surface_digest": "sha256:48d40ee09aa397268b8ad15820bb39b39967fb3cb31e013b20a076ae2999fe66",
+      "path": "data/pack-a83d33c14a3a84ed0e0a14ef4e802078a3b47f2aee649690ec7cf47ed359c743.json",
+      "sha256": "sha256:a83d33c14a3a84ed0e0a14ef4e802078a3b47f2aee649690ec7cf47ed359c743",
+      "bytes": 173481,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "economics",
+      "title": "Economics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-economics",
+      "surface_digest": "sha256:4aceddd7b878632657d0746f853e27cde4b110588d38262b535a6605434d8e83",
+      "path": "data/pack-8517b5862212cf6309556d7cf9392c8b8287ba41b6e09f12a9de23cf3a05f38c.json",
+      "sha256": "sha256:8517b5862212cf6309556d7cf9392c8b8287ba41b6e09f12a9de23cf3a05f38c",
+      "bytes": 146515,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "education",
+      "title": "Education",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-education",
+      "surface_digest": "sha256:2415eae2fb6b4b94e8adf5d119ee68efa752a4de431da19977ea4b2e2f87f919",
+      "path": "data/pack-d189a0bdb59ae2cc5883bd8fb5ddd2862b9e123477a55783d514b92232f1eace.json",
+      "sha256": "sha256:d189a0bdb59ae2cc5883bd8fb5ddd2862b9e123477a55783d514b92232f1eace",
+      "bytes": 38750,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "electricalengineering",
+      "title": "ElectricalEngineering",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-electricalengineering",
+      "surface_digest": "sha256:fe5d37017f49d3932b2cb60811357425d876019effc838e985730787f6402d63",
+      "path": "data/pack-f0da90642965ef96e16f20b6d0d7fd5ced7c8f0b52ea6d6df988a8ce64867a1a.json",
+      "sha256": "sha256:f0da90642965ef96e16f20b6d0d7fd5ced7c8f0b52ea6d6df988a8ce64867a1a",
+      "bytes": 37666,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "electronics",
+      "title": "Electronics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-electronics",
+      "surface_digest": "sha256:d0ded0504babd05af885af46dcfec6d46c0899c11cc49549d2b7967fd51787da",
+      "path": "data/pack-b809bea670dacd177cb7ba67c74c613c01c0cff036aadf0429ec1a5b3e1f39d0.json",
+      "sha256": "sha256:b809bea670dacd177cb7ba67c74c613c01c0cff036aadf0429ec1a5b3e1f39d0",
+      "bytes": 34547,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "energy",
+      "title": "Energy",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-energy",
+      "surface_digest": "sha256:610174447ae4a85d387ba495172bd718e6b537b72542576261db9b32bfe7adc0",
+      "path": "data/pack-64e4a5c53eca70f4d51d8c55d8dcedffa205dbf553238c0afd9731d7a656ef43.json",
+      "sha256": "sha256:64e4a5c53eca70f4d51d8c55d8dcedffa205dbf553238c0afd9731d7a656ef43",
+      "bytes": 180161,
+      "members": 13,
+      "files": 93
+    },
+    {
+      "slug": "engineeringconstraints",
+      "title": "EngineeringConstraints",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-engineeringconstraints",
+      "surface_digest": "sha256:29e1ab8d561a2557f254f10a4c73830ae37519952619a2c1c73b808f0fb861c0",
+      "path": "data/pack-afe7fd2a5564b7bdbdd19ea6eb0be168536a287159e2dbb338f48d6dc35d81a5.json",
+      "sha256": "sha256:afe7fd2a5564b7bdbdd19ea6eb0be168536a287159e2dbb338f48d6dc35d81a5",
+      "bytes": 37930,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "epistemology",
+      "title": "Epistemology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-epistemology",
+      "surface_digest": "sha256:0dadb9de4871fe4d506639b62b0fe9844876df533624c289462c924902773381",
+      "path": "data/pack-b11159f9d49f433dfa327b9e8e966d3c49eabc2d7931cdc2d64a104d82b5e0e6.json",
+      "sha256": "sha256:b11159f9d49f433dfa327b9e8e966d3c49eabc2d7931cdc2d64a104d82b5e0e6",
+      "bytes": 111128,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "ethics",
+      "title": "Ethics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-ethics",
+      "surface_digest": "sha256:aff07f044934c6916a0c5c426640b5b39d827498cca1a543f5b3aba9766e7bbe",
+      "path": "data/pack-11c9cf8de7368e1d559bd8a1c103fcc9c4e809d965340119f8292be409d80087.json",
+      "sha256": "sha256:11c9cf8de7368e1d559bd8a1c103fcc9c4e809d965340119f8292be409d80087",
+      "bytes": 289095,
+      "members": 13,
+      "files": 90
+    },
+    {
+      "slug": "evolution",
+      "title": "Evolution",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-evolution",
+      "surface_digest": "sha256:370e7219300c459a7687790df058d917583e883056442eb703f2f58b792f540c",
+      "path": "data/pack-ce4f121afff36824a03cbb033ada6d39f3c061ac009c3a8b65f42ef8a43a7576.json",
+      "sha256": "sha256:ce4f121afff36824a03cbb033ada6d39f3c061ac009c3a8b65f42ef8a43a7576",
+      "bytes": 332777,
+      "members": 14,
+      "files": 107
+    },
+    {
+      "slug": "finance",
+      "title": "Finance",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:finance",
+      "surface_digest": "sha256:4c0a774ce56f657e73d21c1eabe94b7c6bb8216da349461536068e4722ce10da",
+      "path": "data/pack-1a5ad723a2dad24e84b1aa56d2d3ddddd4451165dc55459998f5ffba3446ee40.json",
+      "sha256": "sha256:1a5ad723a2dad24e84b1aa56d2d3ddddd4451165dc55459998f5ffba3446ee40",
+      "bytes": 447499,
+      "members": 14,
+      "files": 97
+    },
+    {
+      "slug": "foodbrands",
+      "title": "FoodBrands",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:foodbrands",
+      "surface_digest": "sha256:d8a2a8d5698be67c8a930946e49ce7e1a391b6f52c39b4a012f9981ed6de67dc",
+      "path": "data/pack-52ec032bf836a4d5c14b185543c27050e4842526a59957a12cd6676d574899e5.json",
+      "sha256": "sha256:52ec032bf836a4d5c14b185543c27050e4842526a59957a12cd6676d574899e5",
+      "bytes": 40760,
+      "members": 6,
+      "files": 37
+    },
+    {
+      "slug": "foodscience",
+      "title": "FoodScience",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:foodscience",
+      "surface_digest": "sha256:ab347e2957580a09978bd89f76933ab1b96bdb28e88e5292a67a6596809bc59f",
+      "path": "data/pack-0c346ce6808b107eabe4faa7b72c63f3f431e1c0c7c2b50202cf6bcc9fce9f3e.json",
+      "sha256": "sha256:0c346ce6808b107eabe4faa7b72c63f3f431e1c0c7c2b50202cf6bcc9fce9f3e",
+      "bytes": 566963,
+      "members": 13,
+      "files": 97
+    },
+    {
+      "slug": "forensics",
+      "title": "Forensics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:forensics",
+      "surface_digest": "sha256:926448c69e608911dd3b7f5189c17843a1cf89a77edb1da2ab9abfcdd2efd744",
+      "path": "data/pack-2159f05738a700e18d35cade14620633c796b0edb1e21d7b461ec182d3890bc0.json",
+      "sha256": "sha256:2159f05738a700e18d35cade14620633c796b0edb1e21d7b461ec182d3890bc0",
+      "bytes": 39255,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "forestry",
+      "title": "Forestry",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:forestry",
+      "surface_digest": "sha256:2e935a2c783676fc3e086d9c34c0172aa899a9a9ae025b072e5c448edd83c7b7",
+      "path": "data/pack-fc970e0c76d3823e649c91ea2e3661c54f96bbf99ee833062537112961e6afdd.json",
+      "sha256": "sha256:fc970e0c76d3823e649c91ea2e3661c54f96bbf99ee833062537112961e6afdd",
+      "bytes": 394824,
+      "members": 14,
+      "files": 103
+    },
+    {
+      "slug": "fungi",
+      "title": "Fungi",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:fungi",
+      "surface_digest": "sha256:d2c59ae1742a367577c8ce2815663d1d6cdbe0da6cfda6a4af41fe1bf552a546",
+      "path": "data/pack-fd8b1cd01fd8bba9ba96187060f718e5b551042ec2a748fa38ef68b59c81cce3.json",
+      "sha256": "sha256:fd8b1cd01fd8bba9ba96187060f718e5b551042ec2a748fa38ef68b59c81cce3",
+      "bytes": 833529,
+      "members": 12,
+      "files": 48,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-43ca5b01506eb06d55f1831d4af6d0d2cee70cd6064578922d519174fac476c9.json",
+          "sha256": "sha256:43ca5b01506eb06d55f1831d4af6d0d2cee70cd6064578922d519174fac476c9",
+          "bytes": 16011
+        },
+        "en": {
+          "path": "data/lang-bcb43146e7e7009f5188845eb0058bcaa25e9bf9aa6cd7e78f0c680caea8d62a.json",
+          "sha256": "sha256:bcb43146e7e7009f5188845eb0058bcaa25e9bf9aa6cd7e78f0c680caea8d62a",
+          "bytes": 17452
+        },
+        "es": {
+          "path": "data/lang-f8974022df38bb1698ded91ca9a88e69437c0b544703f1fb333b038a675aa8ca.json",
+          "sha256": "sha256:f8974022df38bb1698ded91ca9a88e69437c0b544703f1fb333b038a675aa8ca",
+          "bytes": 17382
+        },
+        "it": {
+          "path": "data/lang-66c0b800d65c96afa42bfe7782dcd7c5f093d7507b32a9f5889c05b917d6668e.json",
+          "sha256": "sha256:66c0b800d65c96afa42bfe7782dcd7c5f093d7507b32a9f5889c05b917d6668e",
+          "bytes": 11980
+        },
+        "fi": {
+          "path": "data/lang-b67e076c12a7a8fdb56694ee922c8ef62eabfa833471c43ce42003c5a1a3e59d.json",
+          "sha256": "sha256:b67e076c12a7a8fdb56694ee922c8ef62eabfa833471c43ce42003c5a1a3e59d",
+          "bytes": 9978
+        },
+        "de": {
+          "path": "data/lang-2ad0f6b87ce77a9fa1964ec00a1dad96f908e5608ec2b6626a6ec8d77a0f8ec0.json",
+          "sha256": "sha256:2ad0f6b87ce77a9fa1964ec00a1dad96f908e5608ec2b6626a6ec8d77a0f8ec0",
+          "bytes": 15209
+        }
+      }
+    },
+    {
+      "slug": "games",
+      "title": "Games",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:games",
+      "surface_digest": "sha256:a0735b68a7f661527376a22dcb73d67382ac9c59293a27c963ee19e80fcae16c",
+      "path": "data/pack-a1d747d178f512d1a36a6cac4762085361554aab893bff325c2207f812fb6245.json",
+      "sha256": "sha256:a1d747d178f512d1a36a6cac4762085361554aab893bff325c2207f812fb6245",
+      "bytes": 37254,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "genetics",
+      "title": "Genetics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:genetics",
+      "surface_digest": "sha256:144d5cabc6e6a6c8c29235ebb17e286d1046628f2a59786d9ed22d2e076f9438",
+      "path": "data/pack-61d3cc2251ce9d576ef3900cc1fa03d00672698e4efb1634b71b64e84410cb02.json",
+      "sha256": "sha256:61d3cc2251ce9d576ef3900cc1fa03d00672698e4efb1634b71b64e84410cb02",
+      "bytes": 133974,
+      "members": 13,
+      "files": 90
+    },
+    {
+      "slug": "geographyspace",
+      "title": "GeographySpace",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:geographyspace",
+      "surface_digest": "sha256:aa7a5793e8cc39b444c4e17305e9b558278e7416ae27a025d2612e50a71d168b",
+      "path": "data/pack-9b19607494315d9572d40ec3a08b0f3f4698a5ca84216ac0e85f094a3f5fac78.json",
+      "sha256": "sha256:9b19607494315d9572d40ec3a08b0f3f4698a5ca84216ac0e85f094a3f5fac78",
+      "bytes": 401214,
+      "members": 12,
+      "files": 50,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-862e352ed65f97149cc9a520afaeb3c19857ded7dd7c8143fa645f96470323dc.json",
+          "sha256": "sha256:862e352ed65f97149cc9a520afaeb3c19857ded7dd7c8143fa645f96470323dc",
+          "bytes": 9831
+        },
+        "en": {
+          "path": "data/lang-c1732fb4bee1a3a4c0ba3381cda6d2285cdba6cb0bd25d627dee350ae1a4af4f.json",
+          "sha256": "sha256:c1732fb4bee1a3a4c0ba3381cda6d2285cdba6cb0bd25d627dee350ae1a4af4f",
+          "bytes": 10782
+        },
+        "es": {
+          "path": "data/lang-39e5bf72022a65411e173a0a479e38687d94f0560b9b738dfd79b6e5e5b335b5.json",
+          "sha256": "sha256:39e5bf72022a65411e173a0a479e38687d94f0560b9b738dfd79b6e5e5b335b5",
+          "bytes": 8446
+        },
+        "it": {
+          "path": "data/lang-f32de328dec852b9c67d8c380ad448c0354a343b69fe45c0c86f757b0765e759.json",
+          "sha256": "sha256:f32de328dec852b9c67d8c380ad448c0354a343b69fe45c0c86f757b0765e759",
+          "bytes": 7390
+        },
+        "fi": {
+          "path": "data/lang-89cb1fdbf33b2d0d7de6e9c1bff5baa681f746d9957f0433759a5691f462edb4.json",
+          "sha256": "sha256:89cb1fdbf33b2d0d7de6e9c1bff5baa681f746d9957f0433759a5691f462edb4",
+          "bytes": 6475
+        },
+        "de": {
+          "path": "data/lang-06977ad41ab4307df56d45ead61032a6109cb64238596643f32c4edeb1ff9108.json",
+          "sha256": "sha256:06977ad41ab4307df56d45ead61032a6109cb64238596643f32c4edeb1ff9108",
+          "bytes": 9507
+        }
+      }
+    },
+    {
+      "slug": "geology",
+      "title": "Geology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:geology",
+      "surface_digest": "sha256:1acf60b1f9a33944a630f12055c043c52f39c662dd343bd984de5f2e8e5517b3",
+      "path": "data/pack-a53dba742fb72fb4a2543f3248a0c029b0c5280958570d0286011f56cb5de393.json",
+      "sha256": "sha256:a53dba742fb72fb4a2543f3248a0c029b0c5280958570d0286011f56cb5de393",
+      "bytes": 338842,
+      "members": 14,
+      "files": 101
+    },
+    {
+      "slug": "governance",
+      "title": "Governance",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:governance",
+      "surface_digest": "sha256:9b35236e458713cbee21a6e0cfcdd117f2627589536d0ac0e46fbc15a1314309",
+      "path": "data/pack-4fd81b295ce349a4436c76f10c86eb1a31faf1711fd167c91f1833373eb44530.json",
+      "sha256": "sha256:4fd81b295ce349a4436c76f10c86eb1a31faf1711fd167c91f1833373eb44530",
+      "bytes": 118123,
+      "members": 14,
+      "files": 93
+    },
+    {
+      "slug": "hci",
+      "title": "HCI",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:hci",
+      "surface_digest": "sha256:bd181a15b5eccf089319ee11b4e3e81a3a65a930b5059b79cb10c7865d463501",
+      "path": "data/pack-2d29663a6f3da54587f3d5aedb492c4b1f5015bccfd524d8365fb8b26a330fa3.json",
+      "sha256": "sha256:2d29663a6f3da54587f3d5aedb492c4b1f5015bccfd524d8365fb8b26a330fa3",
+      "bytes": 41006,
+      "members": 2,
+      "files": 29
+    },
+    {
+      "slug": "history",
+      "title": "History",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:history",
+      "surface_digest": "sha256:f4f6cb178b04a2432112cb3379b695b092e7e536ee4a38d1581866458f58302c",
+      "path": "data/pack-7c1e6cfaec9f6a9a3ca2bc6d564726b32f8fd80d975040d9db57abbe78437e4a.json",
+      "sha256": "sha256:7c1e6cfaec9f6a9a3ca2bc6d564726b32f8fd80d975040d9db57abbe78437e4a",
+      "bytes": 1223289,
+      "members": 13,
+      "files": 51,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-972a9af85334cfa9dad21935fb6c9b3925a28b140254a12f0509cbd5de7c600a.json",
+          "sha256": "sha256:972a9af85334cfa9dad21935fb6c9b3925a28b140254a12f0509cbd5de7c600a",
+          "bytes": 7824
+        },
+        "en": {
+          "path": "data/lang-bf3c2cf43587d8ba200608dc7e7f7aba6d911c68344aadeca35a8c7b4993a1c8.json",
+          "sha256": "sha256:bf3c2cf43587d8ba200608dc7e7f7aba6d911c68344aadeca35a8c7b4993a1c8",
+          "bytes": 7878
+        },
+        "es": {
+          "path": "data/lang-5c547fbe5e8156ecb88fc28ad91d272ed95f66e843193f69468a7161e61d68ce.json",
+          "sha256": "sha256:5c547fbe5e8156ecb88fc28ad91d272ed95f66e843193f69468a7161e61d68ce",
+          "bytes": 7861
+        },
+        "it": {
+          "path": "data/lang-aa9e14c98a1c11a8953f63113f3c2f1bd2108f70e5047059b9a55f8b71191495.json",
+          "sha256": "sha256:aa9e14c98a1c11a8953f63113f3c2f1bd2108f70e5047059b9a55f8b71191495",
+          "bytes": 7694
+        },
+        "fi": {
+          "path": "data/lang-89a426a5651432949d65ccfaddad036d755ac9b4c698d7eb667a96752017db4a.json",
+          "sha256": "sha256:89a426a5651432949d65ccfaddad036d755ac9b4c698d7eb667a96752017db4a",
+          "bytes": 6021
+        },
+        "de": {
+          "path": "data/lang-2edb921f97bc0e544813ee6bd9d0638740d45b239353bfc9e6ec423d0755c8d7.json",
+          "sha256": "sha256:2edb921f97bc0e544813ee6bd9d0638740d45b239353bfc9e6ec423d0755c8d7",
+          "bytes": 7691
+        }
+      }
+    },
+    {
+      "slug": "historytech",
+      "title": "HistoryTech",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:historytech",
+      "surface_digest": "sha256:e4fcc113ce1738890c8d5d9a13143c7374d6b6b0ba559b1e93b8451461791436",
+      "path": "data/pack-64dcc1a848438b5bb445704b9ead5a12f7ef40ae18501c83f1e3329daa7ced6a.json",
+      "sha256": "sha256:64dcc1a848438b5bb445704b9ead5a12f7ef40ae18501c83f1e3329daa7ced6a",
+      "bytes": 3727663,
+      "members": 13,
+      "files": 53,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-c551fad0790b679593cb3084a805c8c483f190b1b844a1607406636feec33aee.json",
+          "sha256": "sha256:c551fad0790b679593cb3084a805c8c483f190b1b844a1607406636feec33aee",
+          "bytes": 50153
+        },
+        "en": {
+          "path": "data/lang-a11bc9e1e76dcf68204a68b76680e473717db745248d2bd42e7c4c667a996c11.json",
+          "sha256": "sha256:a11bc9e1e76dcf68204a68b76680e473717db745248d2bd42e7c4c667a996c11",
+          "bytes": 52049
+        },
+        "es": {
+          "path": "data/lang-3ba60c74ee3fa1049b64b2b66f6d80aea2e75091b26b31a28ebda19c935c4750.json",
+          "sha256": "sha256:3ba60c74ee3fa1049b64b2b66f6d80aea2e75091b26b31a28ebda19c935c4750",
+          "bytes": 50618
+        },
+        "it": {
+          "path": "data/lang-d31c2880751f9339c4b1936c16f4f0082d9427b78e4f23bf6582274930b8036e.json",
+          "sha256": "sha256:d31c2880751f9339c4b1936c16f4f0082d9427b78e4f23bf6582274930b8036e",
+          "bytes": 44111
+        },
+        "fi": {
+          "path": "data/lang-0241027bc13363a4ca724b853696a542d7a98103368d364e40ca17cef45aea5d.json",
+          "sha256": "sha256:0241027bc13363a4ca724b853696a542d7a98103368d364e40ca17cef45aea5d",
+          "bytes": 38420
+        },
+        "de": {
+          "path": "data/lang-b5d3419387e363c804a660a62f5a8663840946561413e820e1bf8caa0d416f9d.json",
+          "sha256": "sha256:b5d3419387e363c804a660a62f5a8663840946561413e820e1bf8caa0d416f9d",
+          "bytes": 50696
+        }
+      }
+    },
+    {
+      "slug": "homecare",
+      "title": "HomeCare",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:homecare",
+      "surface_digest": "sha256:75b6eb6ced09969f6de3279a92b6d573b5ff90614696717230a2883605c45ce8",
+      "path": "data/pack-6429c9e67e712250ea63ca5fb31a68c04ec71e562ef600f348e5bf9678feab9b.json",
+      "sha256": "sha256:6429c9e67e712250ea63ca5fb31a68c04ec71e562ef600f348e5bf9678feab9b",
+      "bytes": 39872,
+      "members": 2,
+      "files": 30
+    },
+    {
+      "slug": "hospital-ops",
+      "title": "Kristal Hospital Ops",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:hospital-ops",
+      "surface_digest": "sha256:8f30b0fd314284f5f0941413683bf8f519d8bf8d7afab9774aef9e3b79c2338c",
+      "path": "data/pack-897ca9edceff28473bd9d243b71b4d276363d0d62bc7df3f293e632eec1ccc9e.json",
+      "sha256": "sha256:897ca9edceff28473bd9d243b71b4d276363d0d62bc7df3f293e632eec1ccc9e",
+      "bytes": 31514,
+      "members": 1,
+      "files": 29
+    },
+    {
+      "slug": "humanbody",
+      "title": "HumanBody",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:humanbody",
+      "surface_digest": "sha256:0173fc339a4082ac83417a2748641e61b723c1739716e58e9b8e0a139a6e86ae",
+      "path": "data/pack-8a8bde97eef01d7140b30a33fa1e9d129d79e1e6a01f1acb16ddb05d819ecac0.json",
+      "sha256": "sha256:8a8bde97eef01d7140b30a33fa1e9d129d79e1e6a01f1acb16ddb05d819ecac0",
+      "bytes": 746469,
+      "members": 14,
+      "files": 97
+    },
+    {
+      "slug": "hydrology",
+      "title": "Hydrology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:hydrology",
+      "surface_digest": "sha256:01355613e0dc56e6512861fcc2940a1ecfb5fc8aa114551de57ca963d50a2c33",
+      "path": "data/pack-ffb2701efc9ebb5416ae664b9e5447900c90a3992f986edc1b808183dc305e34.json",
+      "sha256": "sha256:ffb2701efc9ebb5416ae664b9e5447900c90a3992f986edc1b808183dc305e34",
+      "bytes": 164845,
+      "members": 14,
+      "files": 93
+    },
+    {
+      "slug": "infrastructure",
+      "title": "Infrastructure",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:infrastructure",
+      "surface_digest": "sha256:1c23daec6036d63abf6abb065f1768f82cc61894e8b8f25076d9721c3b18e36e",
+      "path": "data/pack-4c06da5f8426de26c9b5be81cb22b2fae9e9f97badf685f52d8143a0340ca123.json",
+      "sha256": "sha256:4c06da5f8426de26c9b5be81cb22b2fae9e9f97badf685f52d8143a0340ca123",
+      "bytes": 140066,
+      "members": 14,
+      "files": 93
+    },
+    {
+      "slug": "internet",
+      "title": "Internet",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:internet",
+      "surface_digest": "sha256:72e0bdfa0094b4fd3c27ddc09eedcd832ddbbf249514326345b4690c198430fb",
+      "path": "data/pack-40072648f511d7475cf52c5b852de6d11be20a045e699524fe85788eed030d43.json",
+      "sha256": "sha256:40072648f511d7475cf52c5b852de6d11be20a045e699524fe85788eed030d43",
+      "bytes": 190942,
+      "members": 10,
+      "files": 74
+    },
+    {
+      "slug": "k-monetary-system",
+      "title": "K Monetary System — Socio-Monetary Transition Model",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:k-monetary-system",
+      "surface_digest": "sha256:1b0b26e4710188b302e81fc1d514e9d9bb93d8971b21d7ac91cfba1323d7c543",
+      "path": "data/pack-bc6207fbbd90c84c3f10dfd12742e71d18f86e4bd5d0edc8225bf26e33d9df52.json",
+      "sha256": "sha256:bc6207fbbd90c84c3f10dfd12742e71d18f86e4bd5d0edc8225bf26e33d9df52",
+      "bytes": 89669,
+      "members": 36,
+      "files": 108
+    },
+    {
+      "slug": "king-klown-media",
+      "title": "King Klown 4.2.0 MEDIA",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:king-klown-media",
+      "surface_digest": "sha256:46d76d64b3bc12e1fe8e7b4187aec184a06a578d4d86f68b2d9472a1d5a8748a",
+      "path": "data/pack-b2b838b3c46e411366efae7be2233b5d6b2ffe2f83145a77f776dfd1804ec38e.json",
+      "sha256": "sha256:b2b838b3c46e411366efae7be2233b5d6b2ffe2f83145a77f776dfd1804ec38e",
+      "bytes": 56799,
+      "members": 9,
+      "files": 45
+    },
+    {
+      "slug": "koa-ecosystem",
+      "title": "kOA Ecosystem",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:koa-ecosystem:state",
+      "surface_digest": "sha256:e6635724b81068b28ae4273a8304b05651a935aabc35ebf7dd2365aba410b26f",
+      "path": "data/pack-6eb96d03d0c972c7211699038e7c8c23f861a729970481be8a3c24e1b3598874.json",
+      "sha256": "sha256:6eb96d03d0c972c7211699038e7c8c23f861a729970481be8a3c24e1b3598874",
+      "bytes": 48418,
+      "members": 1,
+      "files": 29
+    },
+    {
+      "slug": "koa-sales-pitch",
+      "title": "kOA / Koali Sales Pitch",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:koa-sales-pitch",
+      "surface_digest": "sha256:371d4473e39c0eff7af39aa63d448349f0754d6897d0acddd0dddecb492e55cc",
+      "path": "data/pack-042714ef63aafb0262aad66db3f33cd90f9a35d91406143afc492fbf4a875701.json",
+      "sha256": "sha256:042714ef63aafb0262aad66db3f33cd90f9a35d91406143afc492fbf4a875701",
+      "bytes": 48723,
+      "members": 1,
+      "files": 28
+    },
+    {
+      "slug": "law",
+      "title": "Law",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:law",
+      "surface_digest": "sha256:dcb35657474b52ac01f9d6010ec14092b2f8face40fcb93e9ef3f5c2b3075b8b",
+      "path": "data/pack-6c805e031c6d84da749fc79803d316d41865e20cc65bb87f234eca7aebb68102.json",
+      "sha256": "sha256:6c805e031c6d84da749fc79803d316d41865e20cc65bb87f234eca7aebb68102",
+      "bytes": 297195,
+      "members": 14,
+      "files": 96
+    },
+    {
+      "slug": "linguistics",
+      "title": "Linguistics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:linguistics",
+      "surface_digest": "sha256:5b7b89a9072f41f64ce4c0dfa55baee937f3a5e6a0a2f5e871cf54b988bb971b",
+      "path": "data/pack-0b49f4839e5a7087220dd8687843ca5a3681876b330d7c4811c83c7033943226.json",
+      "sha256": "sha256:0b49f4839e5a7087220dd8687843ca5a3681876b330d7c4811c83c7033943226",
+      "bytes": 255253,
+      "members": 13,
+      "files": 91
+    },
+    {
+      "slug": "literature",
+      "title": "Literature",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:literature",
+      "surface_digest": "sha256:8651b1b20db54a5750a646b0c83d3030da529f1af74dabf90d32ae77c2e3b7ca",
+      "path": "data/pack-a5bb706a0372289091eb3d75c301c3aa496d77f53fdfaaecce7039a3678b1fc2.json",
+      "sha256": "sha256:a5bb706a0372289091eb3d75c301c3aa496d77f53fdfaaecce7039a3678b1fc2",
+      "bytes": 2053956,
+      "members": 12,
+      "files": 51,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-0211f464ff0792a394cc0486320c89b3648a9fccafd53324e3b80200e58313e5.json",
+          "sha256": "sha256:0211f464ff0792a394cc0486320c89b3648a9fccafd53324e3b80200e58313e5",
+          "bytes": 32616
+        },
+        "en": {
+          "path": "data/lang-aedefffa36cd2cc09d02d0933fdf70f12f1d8ee6463a9ef89171f06148a42c08.json",
+          "sha256": "sha256:aedefffa36cd2cc09d02d0933fdf70f12f1d8ee6463a9ef89171f06148a42c08",
+          "bytes": 35800
+        },
+        "es": {
+          "path": "data/lang-219ffa1fb11488a8afdd1ac44b53639a5dfc17b35b919c5569781524f4ba81a5.json",
+          "sha256": "sha256:219ffa1fb11488a8afdd1ac44b53639a5dfc17b35b919c5569781524f4ba81a5",
+          "bytes": 31063
+        },
+        "it": {
+          "path": "data/lang-782d2fc1f4debe9f4b9afa4f040ed1c9ab523e48a1e3fad15c129e7be969e00b.json",
+          "sha256": "sha256:782d2fc1f4debe9f4b9afa4f040ed1c9ab523e48a1e3fad15c129e7be969e00b",
+          "bytes": 27679
+        },
+        "fi": {
+          "path": "data/lang-0d50a89f98c87b27a4c54acd8b76482689d07cc036b9328e3f94b8f9f3b584ec.json",
+          "sha256": "sha256:0d50a89f98c87b27a4c54acd8b76482689d07cc036b9328e3f94b8f9f3b584ec",
+          "bytes": 20717
+        },
+        "de": {
+          "path": "data/lang-5ccd8f23fe1d04dba4aceae72dd3c2ea21ad1572515cd00c2f838f3746137cd2.json",
+          "sha256": "sha256:5ccd8f23fe1d04dba4aceae72dd3c2ea21ad1572515cd00c2f838f3746137cd2",
+          "bytes": 33779
+        }
+      }
+    },
+    {
+      "slug": "logic",
+      "title": "Logic",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:logic",
+      "surface_digest": "sha256:ad90c3fdd7eb5e80604879861438fa303738ea59f3ad797685a59fe1533e6301",
+      "path": "data/pack-6da3d6537e56cbdc023d2950e3085e2dd8e51dc81e8eb68efd236b88e824f3bc.json",
+      "sha256": "sha256:6da3d6537e56cbdc023d2950e3085e2dd8e51dc81e8eb68efd236b88e824f3bc",
+      "bytes": 37953,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "logistics",
+      "title": "Logistics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:logistics",
+      "surface_digest": "sha256:eff68489eb72acaabc1c9baee219b94f2026a3d4a811d0464363111beb73d536",
+      "path": "data/pack-0da13b828c84e91353bca54bbb78722e7bfe987957fe8aefdbd80836ff4b97bc.json",
+      "sha256": "sha256:0da13b828c84e91353bca54bbb78722e7bfe987957fe8aefdbd80836ff4b97bc",
+      "bytes": 34744,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "manufacturing",
+      "title": "Manufacturing",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:manufacturing",
+      "surface_digest": "sha256:d74c606f8554e81d6fea5851c70ddcff5ed15703a06543d5f98004e9f86a7eba",
+      "path": "data/pack-fea19f769918745aea60e6f56dbf0964429cf5a1da214a86792a61f743a246a2.json",
+      "sha256": "sha256:fea19f769918745aea60e6f56dbf0964429cf5a1da214a86792a61f743a246a2",
+      "bytes": 37045,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "maritime",
+      "title": "Maritime",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:maritime",
+      "surface_digest": "sha256:eb80bca01f20ca7ac6c218f7a6751496ac169534655d6c7bab78f161b788315d",
+      "path": "data/pack-0b26a111b672f4a567d9897e5b29564be771141b362210d53404acdc89f50497.json",
+      "sha256": "sha256:0b26a111b672f4a567d9897e5b29564be771141b362210d53404acdc89f50497",
+      "bytes": 322386,
+      "members": 13,
+      "files": 91
+    },
+    {
+      "slug": "materials",
+      "title": "Materials",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:materials",
+      "surface_digest": "sha256:7517f88ca2b6fd513cf3e31d21b5704d1c11465417323b5ade5a4182607ed9c1",
+      "path": "data/pack-eec281a9dd46eac00b7203d65a7656f84b34a6beb317a59999a7576d7a64fd84.json",
+      "sha256": "sha256:eec281a9dd46eac00b7203d65a7656f84b34a6beb317a59999a7576d7a64fd84",
+      "bytes": 235428,
+      "members": 9,
+      "files": 76
+    },
+    {
+      "slug": "mechanicalengineering",
+      "title": "MechanicalEngineering",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:mechanical-engineering",
+      "surface_digest": "sha256:396f1ba9be82740699269468f7a437db78610a171f7b20b23e440a31e87a768e",
+      "path": "data/pack-34256a24a4b25a993a525a6c76956b61d0334e39255570460a2f7492829a9756.json",
+      "sha256": "sha256:34256a24a4b25a993a525a6c76956b61d0334e39255570460a2f7492829a9756",
+      "bytes": 39155,
+      "members": 1,
+      "files": 29
+    },
+    {
+      "slug": "media",
+      "title": "Media",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:media",
+      "surface_digest": "sha256:c063192ce751f4e63c82b1f9ecf7d004368d499351894a2cf73a0fe925b4ac79",
+      "path": "data/pack-ca6e1e5aeda73936ce471398611a06ac8c36a7609df60a9f806584b3b3e46673.json",
+      "sha256": "sha256:ca6e1e5aeda73936ce471398611a06ac8c36a7609df60a9f806584b3b3e46673",
+      "bytes": 349433,
+      "members": 5,
+      "files": 34
+    },
+    {
+      "slug": "medicine",
+      "title": "Medicine",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:medicine",
+      "surface_digest": "sha256:c545712bdace9026754423e4ae4b9642258d6b0ec6d8109b58fcf64bbe249a4d",
+      "path": "data/pack-e5eda2c4935387c7eef99f6bd83d6b07965bcafdccb6e4d21347fe91ad475732.json",
+      "sha256": "sha256:e5eda2c4935387c7eef99f6bd83d6b07965bcafdccb6e4d21347fe91ad475732",
+      "bytes": 121799,
+      "members": 13,
+      "files": 91
+    },
+    {
+      "slug": "metrology",
+      "title": "Metrology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:metrology:state",
+      "surface_digest": "sha256:84a4d1f00b40c4556ad0a5184a8f705c91dcdeb8d756d657d74febab07458cb5",
+      "path": "data/pack-5ef28bea84c6a1e1d2384a00f00b07b8e9c8ecd615c6a29766f887aa70ca6dec.json",
+      "sha256": "sha256:5ef28bea84c6a1e1d2384a00f00b07b8e9c8ecd615c6a29766f887aa70ca6dec",
+      "bytes": 523180,
+      "members": 9,
+      "files": 74
+    },
+    {
+      "slug": "microbiology",
+      "title": "Microbiology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:microbiology:state",
+      "surface_digest": "sha256:ed0d885b00e02ccc4854a1986d32f0e9c63b5ffcb0957e4f0149d0c719b737c6",
+      "path": "data/pack-b1e7f23272362af22b9fca3285fed8855ff995779399398fbe55d4f3990efb92.json",
+      "sha256": "sha256:b1e7f23272362af22b9fca3285fed8855ff995779399398fbe55d4f3990efb92",
+      "bytes": 240914,
+      "members": 10,
+      "files": 79
+    },
+    {
+      "slug": "mind",
+      "title": "Mind",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:mind:state",
+      "surface_digest": "sha256:01f8e8f938edbfaea1909e1297331af8b58830b6e3ff9262c650c413ddca675d",
+      "path": "data/pack-cc40176ad69565a403916a0ccb063e34657978e838cb6d9c650ee5fd8743d40f.json",
+      "sha256": "sha256:cc40176ad69565a403916a0ccb063e34657978e838cb6d9c650ee5fd8743d40f",
+      "bytes": 43035,
+      "members": 1,
+      "files": 29
+    },
+    {
+      "slug": "mineralogy",
+      "title": "Mineralogy",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:mineralogy:state",
+      "surface_digest": "sha256:00c734e4197e7ffdb61feac837cb255e6c8f422a0f1058dcfaf8a321ee06115b",
+      "path": "data/pack-17f393411db2cbf8f336325bec6be62222060234f804e9aec27d51201182b0fb.json",
+      "sha256": "sha256:17f393411db2cbf8f336325bec6be62222060234f804e9aec27d51201182b0fb",
+      "bytes": 2004366,
+      "members": 12,
+      "files": 51,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-36eae59b09453025a4d5078c548a59717ea20edb61207857e9e37616891e8f7d.json",
+          "sha256": "sha256:36eae59b09453025a4d5078c548a59717ea20edb61207857e9e37616891e8f7d",
+          "bytes": 38023
+        },
+        "en": {
+          "path": "data/lang-d269243e7ecf45a60ab3c952057491f20b1111ff02c9afcc819349cefea01ebd.json",
+          "sha256": "sha256:d269243e7ecf45a60ab3c952057491f20b1111ff02c9afcc819349cefea01ebd",
+          "bytes": 35650
+        },
+        "es": {
+          "path": "data/lang-709e04f21a5ca34ae84f5c07e54510e204d3e18bb41f73c6ed29b9ef1c6ba23a.json",
+          "sha256": "sha256:709e04f21a5ca34ae84f5c07e54510e204d3e18bb41f73c6ed29b9ef1c6ba23a",
+          "bytes": 32337
+        },
+        "it": {
+          "path": "data/lang-69fedeed4ba3c239b4bb9b1ba53ef6cc5c45608cd73de2a47e700d0c0fd808a9.json",
+          "sha256": "sha256:69fedeed4ba3c239b4bb9b1ba53ef6cc5c45608cd73de2a47e700d0c0fd808a9",
+          "bytes": 30681
+        },
+        "fi": {
+          "path": "data/lang-b840cf4fd8a8c1bb7fc94bceba93315f11b83ff6926e117a3eb01ae37c8f5422.json",
+          "sha256": "sha256:b840cf4fd8a8c1bb7fc94bceba93315f11b83ff6926e117a3eb01ae37c8f5422",
+          "bytes": 24210
+        },
+        "de": {
+          "path": "data/lang-2f598f01288c4b3a66687981634c527f32a3ed1d1888f6dea829ca3388a2ddf4.json",
+          "sha256": "sha256:2f598f01288c4b3a66687981634c527f32a3ed1d1888f6dea829ca3388a2ddf4",
+          "bytes": 34621
+        }
+      }
+    },
+    {
+      "slug": "music",
+      "title": "Music",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:music:state",
+      "surface_digest": "sha256:23bc87564f022c79da272d022cda9dfbfc9562b76d6b02a0567f7ddd56b5077f",
+      "path": "data/pack-f7912150af1d2fda96bfbbb116148e63b000dfd4084b146e8fffa1f583c82729.json",
+      "sha256": "sha256:f7912150af1d2fda96bfbbb116148e63b000dfd4084b146e8fffa1f583c82729",
+      "bytes": 228762,
+      "members": 9,
+      "files": 76
+    },
+    {
+      "slug": "mythology",
+      "title": "Mythology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:mythology:state",
+      "surface_digest": "sha256:f61bee1a4c80b52f853344e94bb671567fe735b611d85496f8d6660ebfff7ac2",
+      "path": "data/pack-ab2e8a4c183ddbcea60c705162209cf634948e4df74278798343b9431d1ac252.json",
+      "sha256": "sha256:ab2e8a4c183ddbcea60c705162209cf634948e4df74278798343b9431d1ac252",
+      "bytes": 692297,
+      "members": 12,
+      "files": 51,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-e674c7120f0480118d442437cd15e4b4f49472157c509da9069fea07b0332340.json",
+          "sha256": "sha256:e674c7120f0480118d442437cd15e4b4f49472157c509da9069fea07b0332340",
+          "bytes": 5743
+        },
+        "en": {
+          "path": "data/lang-b859cadd6a61e809706dc26211f4442de15db45002a92be0be75eff5d039f525.json",
+          "sha256": "sha256:b859cadd6a61e809706dc26211f4442de15db45002a92be0be75eff5d039f525",
+          "bytes": 5726
+        },
+        "es": {
+          "path": "data/lang-d45edf997aa3fdca8b83418f81d880a546d95a86d6603456a31871109819b872.json",
+          "sha256": "sha256:d45edf997aa3fdca8b83418f81d880a546d95a86d6603456a31871109819b872",
+          "bytes": 5967
+        },
+        "it": {
+          "path": "data/lang-3ac8b235222c66df1d33c0a9b5de861c645e00d14903435a17240a0b44d1a9cc.json",
+          "sha256": "sha256:3ac8b235222c66df1d33c0a9b5de861c645e00d14903435a17240a0b44d1a9cc",
+          "bytes": 5626
+        },
+        "fi": {
+          "path": "data/lang-0895b02814ae6bfb2bf273091359c21d195291cb810ea8ec28b6eba5e9cacb7d.json",
+          "sha256": "sha256:0895b02814ae6bfb2bf273091359c21d195291cb810ea8ec28b6eba5e9cacb7d",
+          "bytes": 4022
+        },
+        "de": {
+          "path": "data/lang-339fe57ddd00997fa3af7f9bb545a3a89e138d9fd1b2d24901fa3966e76506bc.json",
+          "sha256": "sha256:339fe57ddd00997fa3af7f9bb545a3a89e138d9fd1b2d24901fa3966e76506bc",
+          "bytes": 5898
+        }
+      }
+    },
+    {
+      "slug": "naturalhazards",
+      "title": "NaturalHazards",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:naturalhazards:state",
+      "surface_digest": "sha256:225b9b29827b8fa36c45a825d28b0334500b070d81eedd54eb4dd900fad50bec",
+      "path": "data/pack-ca2d12285c04282e906acb4ad34da815a5b8d428c83c9c4634b125e797c43d1c.json",
+      "sha256": "sha256:ca2d12285c04282e906acb4ad34da815a5b8d428c83c9c4634b125e797c43d1c",
+      "bytes": 363116,
+      "members": 13,
+      "files": 93
+    },
+    {
+      "slug": "neuroscience",
+      "title": "Neuroscience",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:neuroscience:state",
+      "surface_digest": "sha256:df15b96253a9afe689a4bf52db5b950889750fcb913eab816f204969cc9595f4",
+      "path": "data/pack-0b76017ef8986a3d8375c4b56bf1ec3b4fe3c7b2d06e3785304d11d52a811a88.json",
+      "sha256": "sha256:0b76017ef8986a3d8375c4b56bf1ec3b4fe3c7b2d06e3785304d11d52a811a88",
+      "bytes": 406833,
+      "members": 13,
+      "files": 100
+    },
+    {
+      "slug": "nutrition",
+      "title": "Nutrition",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:nutrition:state",
+      "surface_digest": "sha256:7e424bf072e2066f3a5262cdfc148ef854a79f0e0e8a8422d6f5d528313f52ea",
+      "path": "data/pack-0ef5839cd8e7da2f33a793bb8c87780818de48b38e963a945b9d114b66c26d54.json",
+      "sha256": "sha256:0ef5839cd8e7da2f33a793bb8c87780818de48b38e963a945b9d114b66c26d54",
+      "bytes": 402247,
+      "members": 14,
+      "files": 110
+    },
+    {
+      "slug": "ocean",
+      "title": "Ocean",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:ocean:state",
+      "surface_digest": "sha256:796571504311c5aacff707cc8e1b96454bc26a82da6d8240d6f37a54bda55da0",
+      "path": "data/pack-86fa9a197f216e1993ee9a64a791ec71ebc5437a255fa87d0c1fa288bd5fa4bb.json",
+      "sha256": "sha256:86fa9a197f216e1993ee9a64a791ec71ebc5437a255fa87d0c1fa288bd5fa4bb",
+      "bytes": 203129,
+      "members": 13,
+      "files": 93
+    },
+    {
+      "slug": "organizations",
+      "title": "Organizations",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:organizations",
+      "surface_digest": "sha256:636b583995f16db06d99c7fcd0f84ecae0a39fcb9f1699c3ec02820f7292b510",
+      "path": "data/pack-7eed544084cad8cf3244ae17612c69a8f4e88aa14a6e03961dba66afadd0a464.json",
+      "sha256": "sha256:7eed544084cad8cf3244ae17612c69a8f4e88aa14a6e03961dba66afadd0a464",
+      "bytes": 224214,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "paleontology",
+      "title": "Paleontology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:paleontology",
+      "surface_digest": "sha256:b9676c8cbd86f0317b4f789b0d7457dfa39c22b6cbf22142d654cebb532e0388",
+      "path": "data/pack-dfa90705e99c781820246b7c7d9d1b0ae99feaeba6c743e1c72456e2c8cc9628.json",
+      "sha256": "sha256:dfa90705e99c781820246b7c7d9d1b0ae99feaeba6c743e1c72456e2c8cc9628",
+      "bytes": 777363,
+      "members": 12,
+      "files": 48,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-f76c9ac87f71df67e0d8103aad27028424ac5979be491232a39887890d74fad9.json",
+          "sha256": "sha256:f76c9ac87f71df67e0d8103aad27028424ac5979be491232a39887890d74fad9",
+          "bytes": 19665
+        },
+        "en": {
+          "path": "data/lang-23779fa2f807525239ccd6b1933a475f31e99ad2d07ee991e83642858a1d5573.json",
+          "sha256": "sha256:23779fa2f807525239ccd6b1933a475f31e99ad2d07ee991e83642858a1d5573",
+          "bytes": 20743
+        },
+        "es": {
+          "path": "data/lang-7e3387d227f652674875deb5861ce5cf44358fe4bf9f49731ed50d811d5a61b2.json",
+          "sha256": "sha256:7e3387d227f652674875deb5861ce5cf44358fe4bf9f49731ed50d811d5a61b2",
+          "bytes": 21234
+        },
+        "it": {
+          "path": "data/lang-d2383df35743e4f9c886abd65d228af9e903bdf5717995e4475f5b4bdc5c1e04.json",
+          "sha256": "sha256:d2383df35743e4f9c886abd65d228af9e903bdf5717995e4475f5b4bdc5c1e04",
+          "bytes": 16372
+        },
+        "fi": {
+          "path": "data/lang-0f99b249301eb245f40263d9f5c0da06ad813736728498111ca7f2fc38600c1e.json",
+          "sha256": "sha256:0f99b249301eb245f40263d9f5c0da06ad813736728498111ca7f2fc38600c1e",
+          "bytes": 9948
+        },
+        "de": {
+          "path": "data/lang-418a1f72a9e1d813ff00c013c066dbe5ad93ea97e022f849133716293234362f.json",
+          "sha256": "sha256:418a1f72a9e1d813ff00c013c066dbe5ad93ea97e022f849133716293234362f",
+          "bytes": 16901
+        }
+      }
+    },
+    {
+      "slug": "pharmacology",
+      "title": "Pharmacology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pharmacology",
+      "surface_digest": "sha256:870d9bf5a22b56aa1851758d292fb49b7f0d811b49e01b5676fc8e69a9f4ea1d",
+      "path": "data/pack-970a18d38b11a6a50fc355870cc8e5da6a2aeb59305499ce7bdb640fd629a36d.json",
+      "sha256": "sha256:970a18d38b11a6a50fc355870cc8e5da6a2aeb59305499ce7bdb640fd629a36d",
+      "bytes": 161585,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "philosophy",
+      "title": "Philosophy",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:philosophy",
+      "surface_digest": "sha256:bde3edd81b1b1a03d8dc7baaecd331a34c70c4172de1e604a86d0f5fd170ddc2",
+      "path": "data/pack-15d54e1a8d6c468f1353dbe0ddf609e2fa64d08732cff6278251522c7cd027cc.json",
+      "sha256": "sha256:15d54e1a8d6c468f1353dbe0ddf609e2fa64d08732cff6278251522c7cd027cc",
+      "bytes": 201271,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "physics",
+      "title": "Physics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:physics",
+      "surface_digest": "sha256:d4c1847b283cf81e489e7c7880d897d56dad8885605ce163ded9e830858343dc",
+      "path": "data/pack-517763295fefa29184ca4fc2206abe411dd90dd866d77df4fb597b6e03d32735.json",
+      "sha256": "sha256:517763295fefa29184ca4fc2206abe411dd90dd866d77df4fb597b6e03d32735",
+      "bytes": 1509542,
+      "members": 13,
+      "files": 93
+    },
+    {
+      "slug": "pi-theory",
+      "title": "PiTheory",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pi-theory",
+      "surface_digest": "sha256:daef1e20b1c19095915dff57b29e676030275732d7b6ddfa89fd21d0352ab708",
+      "path": "data/pack-220dc83f88fea057d18add108361080e4f72e7b49d90d2e69b36be817f5be190.json",
+      "sha256": "sha256:220dc83f88fea057d18add108361080e4f72e7b49d90d2e69b36be817f5be190",
+      "bytes": 34676,
+      "members": 2,
+      "files": 29
+    },
+    {
+      "slug": "policeops",
+      "title": "PoliceOps",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:policeops",
+      "surface_digest": "sha256:8db7b84ed167f0acd246612d78bcdd53fded7e914e7318dd869c88087f186c0b",
+      "path": "data/pack-7e52bc1b0730a9eb122327bd081b5ed4354eab8f4485adbda46d8d7ab70f89ef.json",
+      "sha256": "sha256:7e52bc1b0730a9eb122327bd081b5ed4354eab8f4485adbda46d8d7ab70f89ef",
+      "bytes": 46818,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "pouvoirs-australie",
+      "title": "Pouvoirs-Australie",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pouvoirs-australie",
+      "surface_digest": "sha256:005d4806fe899891ee04683a8bfe4c92c59f18e7a1b40c9aa50a75c9eeb84c1f",
+      "path": "data/pack-5dec5c6ee88b9ce881831a2584f15346b1f45078ac86a57419f8cbbff571e0f0.json",
+      "sha256": "sha256:5dec5c6ee88b9ce881831a2584f15346b1f45078ac86a57419f8cbbff571e0f0",
+      "bytes": 34120,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "pouvoirs-canada-quebec",
+      "title": "Pouvoirs-Canada-Quebec",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pouvoirs-canada-quebec",
+      "surface_digest": "sha256:4e72207302bdce3818942b33702ae57f0cb7e16178c7a1e15070f502d11662f9",
+      "path": "data/pack-9c19ca613980cc8490aeb9df32cdc0b42b94fb9cb985ca9ddf90a6a0823bf7ea.json",
+      "sha256": "sha256:9c19ca613980cc8490aeb9df32cdc0b42b94fb9cb985ca9ddf90a6a0823bf7ea",
+      "bytes": 34812,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "pouvoirs-coree-du-sud",
+      "title": "Pouvoirs-Coree-du-Sud",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pouvoirs-coree-du-sud",
+      "surface_digest": "sha256:5b566e685367070d53a17cba7442fbdb177afe440d84f1fb11514539c085c4db",
+      "path": "data/pack-6e019c4cf49afb48f2cea52481c3d92c60604bf5444018d4e23d6511ee0e9c02.json",
+      "sha256": "sha256:6e019c4cf49afb48f2cea52481c3d92c60604bf5444018d4e23d6511ee0e9c02",
+      "bytes": 34826,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "pouvoirs-finlande",
+      "title": "Pouvoirs-Finlande",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pouvoirs-finlande",
+      "surface_digest": "sha256:3083956eec5fd1a9d3c849c0206a15b0643aaaa8ccd18180abebfa90a3dd3411",
+      "path": "data/pack-1c10cbc46101257815614b9282c3496b4699824886395fd34bd8ed04eec78923.json",
+      "sha256": "sha256:1c10cbc46101257815614b9282c3496b4699824886395fd34bd8ed04eec78923",
+      "bytes": 32363,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "pouvoirs-france",
+      "title": "Pouvoirs-France",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pouvoirs-france",
+      "surface_digest": "sha256:4613cf5386f4b7c43aea73b5064755350cebdc4369f8a41e5b171a064dfb72c3",
+      "path": "data/pack-61da28dd35a2513534929159c750b80c7255733cbb01502e148522544db60c95.json",
+      "sha256": "sha256:61da28dd35a2513534929159c750b80c7255733cbb01502e148522544db60c95",
+      "bytes": 29931,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "pouvoirs-japon",
+      "title": "Pouvoirs-Japon",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pouvoirs-japon",
+      "surface_digest": "sha256:ea39a71c6e1b20a1851962ec32771816afe9fa16851c0a804f69a8ae816839dd",
+      "path": "data/pack-f36fa890bf7b65d297303021692d81c5365ad571701ab403878bdca41857a03f.json",
+      "sha256": "sha256:f36fa890bf7b65d297303021692d81c5365ad571701ab403878bdca41857a03f",
+      "bytes": 32255,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "pouvoirs-pays-bas",
+      "title": "Pouvoirs-Pays-Bas",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:pouvoirs-pays-bas",
+      "surface_digest": "sha256:8029d6bd8f02b03052283cacdc92b1bf7a218817b64b13dfc8d6b6a7abaff1f8",
+      "path": "data/pack-20342b13ffdf4671576f9ee2525960b13dec65d5239677381715a2d44f2c8921.json",
+      "sha256": "sha256:20342b13ffdf4671576f9ee2525960b13dec65d5239677381715a2d44f2c8921",
+      "bytes": 30102,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "power-dynamics",
+      "title": "Power — Topologie du pouvoir / Power Dynamics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:power",
+      "surface_digest": "sha256:03278bed1108969ee963fba2ce26de5223a437fc8a7a87855cd172ccedd3d648",
+      "path": "data/pack-446eb32e9d1db936b5537f10dd12e4062b305b63e8f3fb37e32e9ede2389a39a.json",
+      "sha256": "sha256:446eb32e9d1db936b5537f10dd12e4062b305b63e8f3fb37e32e9ede2389a39a",
+      "bytes": 42082,
+      "members": 1,
+      "files": 28
+    },
+    {
+      "slug": "prime-numbers",
+      "title": "prime-numbers",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:prime-numbers",
+      "surface_digest": "sha256:887d15e345834d89c0d9557018a45d5d01314d220667eec45d99a5cb1397c7b9",
+      "path": "data/pack-3781e09b4c60a5fcbc813addb4be844a4462b40f595d9e803d414ede353f38d4.json",
+      "sha256": "sha256:3781e09b4c60a5fcbc813addb4be844a4462b40f595d9e803d414ede353f38d4",
+      "bytes": 39947,
+      "members": 1,
+      "files": 41
+    },
+    {
+      "slug": "publichealth",
+      "title": "PublicHealth",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:public-health",
+      "surface_digest": "sha256:52bd7275cecb07b63f8bc5ddda80e6b7c47863b5747eaad1729e691b6328e15d",
+      "path": "data/pack-133c19d01bd42f16eced666dc845ab242a44c1c18be63212fe23ed6d2203cb6f.json",
+      "sha256": "sha256:133c19d01bd42f16eced666dc845ab242a44c1c18be63212fe23ed6d2203cb6f",
+      "bytes": 147159,
+      "members": 13,
+      "files": 90
+    },
+    {
+      "slug": "recipes",
+      "title": "Recipes",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:recipes",
+      "surface_digest": "sha256:102bec562a1a918d2b4a8f1bcde591851c2152c6d080cb43485d5da10ce0a817",
+      "path": "data/pack-271671f837475e1299f469ef6fc7c195c086df2bcfe62625b75865af7f87a05e.json",
+      "sha256": "sha256:271671f837475e1299f469ef6fc7c195c086df2bcfe62625b75865af7f87a05e",
+      "bytes": 36548,
+      "members": 1,
+      "files": 41
+    },
+    {
+      "slug": "religion",
+      "title": "Religion",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:religion",
+      "surface_digest": "sha256:8978e2506975708feadcbde0796f7fb01ea40ff2d907829d08049d638c36c75a",
+      "path": "data/pack-0ba256c7528b8b01c7b44bfd384bc483fb2adadf0df1cc9a4475fcd6c7bc7016.json",
+      "sha256": "sha256:0ba256c7528b8b01c7b44bfd384bc483fb2adadf0df1cc9a4475fcd6c7bc7016",
+      "bytes": 485889,
+      "members": 13,
+      "files": 90
+    },
+    {
+      "slug": "robotics",
+      "title": "Robotics",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:robotics",
+      "surface_digest": "sha256:7d116ef5eeac70583f143fb83b45b461abd360e03800853b25aeda0a1463d4d0",
+      "path": "data/pack-3ec2434013afcc4739282edf5648c6c81794007678ae929bdc12552a9d1509b5.json",
+      "sha256": "sha256:3ec2434013afcc4739282edf5648c6c81794007678ae929bdc12552a9d1509b5",
+      "bytes": 34265,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "scolqc",
+      "title": "ScolQc — Éducation Québec",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:education-quebec",
+      "surface_digest": "sha256:f4938b5b4be9b014cf1eb5b8f625b115baf907b5312d66f9d1afdbd7ec0b64f3",
+      "path": "data/pack-bde0ab26aacf773cd38430d5f1f581631ce135798e8cf435f31ee3e15c45f681.json",
+      "sha256": "sha256:bde0ab26aacf773cd38430d5f1f581631ce135798e8cf435f31ee3e15c45f681",
+      "bytes": 39929,
+      "members": 4,
+      "files": 33
+    },
+    {
+      "slug": "sociology",
+      "title": "Sociology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:sociology",
+      "surface_digest": "sha256:d47719349f553bbcf769cc149028fb446e0d4a91fb1415e6e1ce75d6ae095cae",
+      "path": "data/pack-fa7614181bd8418a2714da9f57ef2bcccd41be829a7179915b61d0e0867772b7.json",
+      "sha256": "sha256:fa7614181bd8418a2714da9f57ef2bcccd41be829a7179915b61d0e0867772b7",
+      "bytes": 128098,
+      "members": 9,
+      "files": 73
+    },
+    {
+      "slug": "software",
+      "title": "Software",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:software",
+      "surface_digest": "sha256:e57962a221114d270524e043f65700241612e3e428d2f2ba22eca7311789507c",
+      "path": "data/pack-50d839dc800bb06a05f31272adf34dbdd3e82a6ddbba14775034cd6f45698580.json",
+      "sha256": "sha256:50d839dc800bb06a05f31272adf34dbdd3e82a6ddbba14775034cd6f45698580",
+      "bytes": 35436,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "soil",
+      "title": "Soil",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:soil",
+      "surface_digest": "sha256:11c9eade6f1d169a50623a3774d9e9c98a93253cb9a8452e9225b18dd2b4322b",
+      "path": "data/pack-c3016c60023f428f5f25cd3ce42439af9be41b8b639347fdc10efd5a0e46ae88.json",
+      "sha256": "sha256:c3016c60023f428f5f25cd3ce42439af9be41b8b639347fdc10efd5a0e46ae88",
+      "bytes": 34600,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "solarsystem",
+      "title": "SolarSystem",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:solar-system",
+      "surface_digest": "sha256:34a60ea67839a45833c4de5244fa47ff3d14af39dd98d34f0fbe870d00a51ffc",
+      "path": "data/pack-16389b12c484704c695d4dc8a6f4df09b679c3fd12e743b068398ae8e6c7063b.json",
+      "sha256": "sha256:16389b12c484704c695d4dc8a6f4df09b679c3fd12e743b068398ae8e6c7063b",
+      "bytes": 5107328,
+      "members": 12,
+      "files": 48,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-cef062499cf559be34e718fbdff44ad0af48dfe09567a666935c5f066d04dd5f.json",
+          "sha256": "sha256:cef062499cf559be34e718fbdff44ad0af48dfe09567a666935c5f066d04dd5f",
+          "bytes": 46242
+        },
+        "en": {
+          "path": "data/lang-2e4047d2a96e6033cea3e111207e2107579eff3fe90823c94261ead3cddf18d8.json",
+          "sha256": "sha256:2e4047d2a96e6033cea3e111207e2107579eff3fe90823c94261ead3cddf18d8",
+          "bytes": 49091
+        },
+        "es": {
+          "path": "data/lang-c72f76be64d4fa6952eded04e8637e1b1cfccdbcce3f95921acf7714e40a8799.json",
+          "sha256": "sha256:c72f76be64d4fa6952eded04e8637e1b1cfccdbcce3f95921acf7714e40a8799",
+          "bytes": 45973
+        },
+        "it": {
+          "path": "data/lang-950a95b910ac657565fb68aca40fb0e94845d0fef95fc79bbc03621182435142.json",
+          "sha256": "sha256:950a95b910ac657565fb68aca40fb0e94845d0fef95fc79bbc03621182435142",
+          "bytes": 40006
+        },
+        "fi": {
+          "path": "data/lang-64f6417382cdc29deab0a24fb79213fc87e08085e252c71437aec96231395121.json",
+          "sha256": "sha256:64f6417382cdc29deab0a24fb79213fc87e08085e252c71437aec96231395121",
+          "bytes": 40416
+        },
+        "de": {
+          "path": "data/lang-20a43c945d8437d4187881e748cc8c1e5555d97503c0c5feaf0616f178283ce9.json",
+          "sha256": "sha256:20a43c945d8437d4187881e748cc8c1e5555d97503c0c5feaf0616f178283ce9",
+          "bytes": 44963
+        }
+      }
+    },
+    {
+      "slug": "sports",
+      "title": "Sports",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:sports",
+      "surface_digest": "sha256:e7c659f54009703be90987ab85b230788b4e3627973d16a3912292ecf40e5a1f",
+      "path": "data/pack-67f1326b4be559b42fee52ffd6875013674730f3c262e250100d1aee7ea6885d.json",
+      "sha256": "sha256:67f1326b4be559b42fee52ffd6875013674730f3c262e250100d1aee7ea6885d",
+      "bytes": 1022987,
+      "members": 12,
+      "files": 48,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-8dda76bacffaf3e8b8690d4f7829252d37a60e87810d164600e740512fbe655c.json",
+          "sha256": "sha256:8dda76bacffaf3e8b8690d4f7829252d37a60e87810d164600e740512fbe655c",
+          "bytes": 11944
+        },
+        "en": {
+          "path": "data/lang-8f0855c47a59d4612b6039ea22455458f387cd51ab23880dcee0a5422cd30c67.json",
+          "sha256": "sha256:8f0855c47a59d4612b6039ea22455458f387cd51ab23880dcee0a5422cd30c67",
+          "bytes": 12955
+        },
+        "es": {
+          "path": "data/lang-442edb4879a85aa367d30631ed626ab8dc1c9121f6ebb218f7e0a91b793b72a2.json",
+          "sha256": "sha256:442edb4879a85aa367d30631ed626ab8dc1c9121f6ebb218f7e0a91b793b72a2",
+          "bytes": 11060
+        },
+        "it": {
+          "path": "data/lang-d7c27a5a6b5310ab9ecb4f0771b73654cad89b6fb39190b34644b9a6414b35df.json",
+          "sha256": "sha256:d7c27a5a6b5310ab9ecb4f0771b73654cad89b6fb39190b34644b9a6414b35df",
+          "bytes": 9596
+        },
+        "fi": {
+          "path": "data/lang-03280054819535cee8d96fca5a37d6663c4722569d55fbe21c187f78e32ce778.json",
+          "sha256": "sha256:03280054819535cee8d96fca5a37d6663c4722569d55fbe21c187f78e32ce778",
+          "bytes": 7298
+        },
+        "de": {
+          "path": "data/lang-95669cc18983bd2df1b931bac30d90da809d0d5d78d445f43eda3643d901e329.json",
+          "sha256": "sha256:95669cc18983bd2df1b931bac30d90da809d0d5d78d445f43eda3643d901e329",
+          "bytes": 11480
+        }
+      }
+    },
+    {
+      "slug": "standards",
+      "title": "Standards",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:standards",
+      "surface_digest": "sha256:c9040d5acb8a5de12182869e2d853f9cd2510d735f162b031f226c539cdc0bd8",
+      "path": "data/pack-c47fcc53cbe2709a677ce1d666b746c57f9288e6d9881df4c1ba1445b2c9d91c.json",
+      "sha256": "sha256:c47fcc53cbe2709a677ce1d666b746c57f9288e6d9881df4c1ba1445b2c9d91c",
+      "bytes": 36306,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "technology",
+      "title": "Technology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:technology",
+      "surface_digest": "sha256:cab5ef4dfe8792bbaf177715f37677b1ee6307ed462abbffb9d453ac96e7794d",
+      "path": "data/pack-453bef92ad404ffafe8a7a49bd1f0b1cce07c0933ae28c2dea9d586aaffde5f6.json",
+      "sha256": "sha256:453bef92ad404ffafe8a7a49bd1f0b1cce07c0933ae28c2dea9d586aaffde5f6",
+      "bytes": 409761,
+      "members": 13,
+      "files": 91
+    },
+    {
+      "slug": "telecommunications",
+      "title": "Telecommunications",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:telecommunications",
+      "surface_digest": "sha256:20149a6a87b48ff3d27b14eddb762a39e1be6af028ea72a4b12f6fb38d6eecfd",
+      "path": "data/pack-2390004806e1d15171cf6f72990ed360484e59981faca8b614eb8d57ad810128.json",
+      "sha256": "sha256:2390004806e1d15171cf6f72990ed360484e59981faca8b614eb8d57ad810128",
+      "bytes": 235092,
+      "members": 5,
+      "files": 33
+    },
+    {
+      "slug": "textiles",
+      "title": "Textiles",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:textiles",
+      "surface_digest": "sha256:51046869d482a24ad78161972bf6fe9457a57e1b02db95f0a2ff048b41ddf968",
+      "path": "data/pack-1f2209e0692ef4a0546f9d2f45ccac31dfe515cc41b31942081c8476ad2f3da8.json",
+      "sha256": "sha256:1f2209e0692ef4a0546f9d2f45ccac31dfe515cc41b31942081c8476ad2f3da8",
+      "bytes": 221489,
+      "members": 13,
+      "files": 90
+    },
+    {
+      "slug": "theatre",
+      "title": "Theatre",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:theatre",
+      "surface_digest": "sha256:aca204001e3203ecf93284a4e1616dcf4235ecff1d1cd2b62c5467153a5bbc11",
+      "path": "data/pack-0d05346c0503bf8dfceb056b046a0d84160cd9843e7d1fa94734b7ff6e041829.json",
+      "sha256": "sha256:0d05346c0503bf8dfceb056b046a0d84160cd9843e7d1fa94734b7ff6e041829",
+      "bytes": 1583996,
+      "members": 12,
+      "files": 50,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-4debc951e7a762200baa3aa7710aedf73b838f074b4304c2b5547c593dcc7c14.json",
+          "sha256": "sha256:4debc951e7a762200baa3aa7710aedf73b838f074b4304c2b5547c593dcc7c14",
+          "bytes": 22267
+        },
+        "en": {
+          "path": "data/lang-c9ac8e9c4977b5b2c8b4325e7f9eb0d59148f4c417748fc887b50c354dd4936c.json",
+          "sha256": "sha256:c9ac8e9c4977b5b2c8b4325e7f9eb0d59148f4c417748fc887b50c354dd4936c",
+          "bytes": 28443
+        },
+        "es": {
+          "path": "data/lang-cbc4f85e51b03a3c5b7eb7841fc444f549047cfd7b662a7b0b636bb4ea2dd292.json",
+          "sha256": "sha256:cbc4f85e51b03a3c5b7eb7841fc444f549047cfd7b662a7b0b636bb4ea2dd292",
+          "bytes": 22893
+        },
+        "it": {
+          "path": "data/lang-6bfe2712ae52f45640c5a9c6c86d637b145980c86e246f004d5a280b41ce4564.json",
+          "sha256": "sha256:6bfe2712ae52f45640c5a9c6c86d637b145980c86e246f004d5a280b41ce4564",
+          "bytes": 17410
+        },
+        "fi": {
+          "path": "data/lang-722d9d789f68ac67648f244d049bc69259a7a617e69fd5a5bbb62b11764ecb9d.json",
+          "sha256": "sha256:722d9d789f68ac67648f244d049bc69259a7a617e69fd5a5bbb62b11764ecb9d",
+          "bytes": 12311
+        },
+        "de": {
+          "path": "data/lang-97575e73347fb6b0ed18cc022e1c95f6e1b4aec99c0edb5044616ac2eee35b4e.json",
+          "sha256": "sha256:97575e73347fb6b0ed18cc022e1c95f6e1b4aec99c0edb5044616ac2eee35b4e",
+          "bytes": 22451
+        }
+      }
+    },
+    {
+      "slug": "time",
+      "title": "Time",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-time",
+      "surface_digest": "sha256:fb2a36843ae9d1e4c488f45cebdf1f5ad9bbdd8df06072b0af08c211eb597f76",
+      "path": "data/pack-b8ac96110830a541064a4fc3a16b97c5bca9f3f41a32ab6511db1f40335c5e61.json",
+      "sha256": "sha256:b8ac96110830a541064a4fc3a16b97c5bca9f3f41a32ab6511db1f40335c5e61",
+      "bytes": 37147,
+      "members": 1,
+      "files": 27
+    },
+    {
+      "slug": "transportation",
+      "title": "Transportation",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-transportation",
+      "surface_digest": "sha256:620cc10d6eb3282fd7631005ee1dddc13088bab188e130c2a4a369c858b54f19",
+      "path": "data/pack-f8d1159a3bb8b0bc71d6a08806739ff0c76817ef7256207681180027520b750d.json",
+      "sha256": "sha256:f8d1159a3bb8b0bc71d6a08806739ff0c76817ef7256207681180027520b750d",
+      "bytes": 365249,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "urbanism",
+      "title": "Urbanism",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-urbanism",
+      "surface_digest": "sha256:a9594c73d4aec9d3279649c229f02819dfd00b39baadc92b0eea45424a5081cf",
+      "path": "data/pack-dd325752dffbe94021e453052a86badd20e4760bc385e7c0be861a99884daf24.json",
+      "sha256": "sha256:dd325752dffbe94021e453052a86badd20e4760bc385e7c0be861a99884daf24",
+      "bytes": 232708,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "vaticanops",
+      "title": "VaticanOps",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:vaticanops",
+      "surface_digest": "sha256:c118711d529592a1578e3f579dfce16444c705a61ce5390ad1bc3e789723009e",
+      "path": "data/pack-624c9baff5d02ecc72dcda25d31bd3dfe60c513b380cbeb6e1d736eb82d512f3.json",
+      "sha256": "sha256:624c9baff5d02ecc72dcda25d31bd3dfe60c513b380cbeb6e1d736eb82d512f3",
+      "bytes": 167519,
+      "members": 22,
+      "files": 580
+    },
+    {
+      "slug": "vehiclediag",
+      "title": "VehiculeDiag",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:vehiclediag:state:reference",
+      "surface_digest": "sha256:5bbddb863f9f813e080221a408783f4cbd9482a09d425c6773da145bfbbea220",
+      "path": "data/pack-e8b6df44432ee59576af9cf186c9d94ccfb8c374c9ff6ce5a64f71df2208ead3.json",
+      "sha256": "sha256:e8b6df44432ee59576af9cf186c9d94ccfb8c374c9ff6ce5a64f71df2208ead3",
+      "bytes": 42846,
+      "members": 2,
+      "files": 30
+    },
+    {
+      "slug": "veterinary",
+      "title": "Veterinary",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-veterinary",
+      "surface_digest": "sha256:7945916e6f7f4af014bb7930f56838969312b50e7e0e58930d8407e78bb6e4fe",
+      "path": "data/pack-ae3b70be6f732789469f5d14ef8261b4cf0e47e1b5c5f6f21f74aa5b725fd2ec.json",
+      "sha256": "sha256:ae3b70be6f732789469f5d14ef8261b4cf0e47e1b5c5f6f21f74aa5b725fd2ec",
+      "bytes": 409822,
+      "members": 13,
+      "files": 90
+    },
+    {
+      "slug": "virology",
+      "title": "Virology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-virology",
+      "surface_digest": "sha256:c4f245d9b8a6877609be502ea764cf4b9eb939ccb8a6dfb36885905e15e78631",
+      "path": "data/pack-a4e219a14bf096a6ed09a352e2e784e82a80748469f0a9839d93152ca35296e5.json",
+      "sha256": "sha256:a4e219a14bf096a6ed09a352e2e784e82a80748469f0a9839d93152ca35296e5",
+      "bytes": 190146,
+      "members": 10,
+      "files": 76
+    },
+    {
+      "slug": "visualarts",
+      "title": "VisualArts",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-visualarts",
+      "surface_digest": "sha256:96d7886fb793fe42c5cd0180a390d28dcd5a33e4415d6a94bf268a413a91c914",
+      "path": "data/pack-1aac54a27ba46355a0a3544d48fbf103ed15ba2b4b90161eb5a1e2dc8af959c9.json",
+      "sha256": "sha256:1aac54a27ba46355a0a3544d48fbf103ed15ba2b4b90161eb5a1e2dc8af959c9",
+      "bytes": 1143468,
+      "members": 12,
+      "files": 48,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-82bb0922ce633e8c39774eed013c3c1eefb540dcc0980495283ab77131991513.json",
+          "sha256": "sha256:82bb0922ce633e8c39774eed013c3c1eefb540dcc0980495283ab77131991513",
+          "bytes": 18085
+        },
+        "en": {
+          "path": "data/lang-2570f43a5ede0fa66af58bd9bf957d2884bd526de4ad3aae14ede0b0ff940221.json",
+          "sha256": "sha256:2570f43a5ede0fa66af58bd9bf957d2884bd526de4ad3aae14ede0b0ff940221",
+          "bytes": 20706
+        },
+        "es": {
+          "path": "data/lang-bfcbd26b7401ef740ebf7fde82db3cef330dca7c2c7a072340ef8dc17bc43fe2.json",
+          "sha256": "sha256:bfcbd26b7401ef740ebf7fde82db3cef330dca7c2c7a072340ef8dc17bc43fe2",
+          "bytes": 19846
+        },
+        "it": {
+          "path": "data/lang-426393bcb77051c897dc03925b73ca309b568e2f6d616cf746af90ed17d6d021.json",
+          "sha256": "sha256:426393bcb77051c897dc03925b73ca309b568e2f6d616cf746af90ed17d6d021",
+          "bytes": 15746
+        },
+        "fi": {
+          "path": "data/lang-9db18867176c5c5266eff7d8c1c58886912449c786251d64f7767e055c71ee82.json",
+          "sha256": "sha256:9db18867176c5c5266eff7d8c1c58886912449c786251d64f7767e055c71ee82",
+          "bytes": 12942
+        },
+        "de": {
+          "path": "data/lang-e5018defc40b3c75f1cc0ddc8c63daa444b0287f0975dff9322b4c5c7b9e92f5.json",
+          "sha256": "sha256:e5018defc40b3c75f1cc0ddc8c63daa444b0287f0975dff9322b4c5c7b9e92f5",
+          "bytes": 19237
+        }
+      }
+    },
+    {
+      "slug": "weather",
+      "title": "Weather",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-weather",
+      "surface_digest": "sha256:edb795256d4e555afb5dbed21dd2e10f12f428eb59edbfe247a8bb6206df4da0",
+      "path": "data/pack-0a0efa6453cb9997d24cb45ab41d2050fe6aac9f94e1f4fa47127978e6b1a162.json",
+      "sha256": "sha256:0a0efa6453cb9997d24cb45ab41d2050fe6aac9f94e1f4fa47127978e6b1a162",
+      "bytes": 30890,
+      "members": 1,
+      "files": 26
+    },
+    {
+      "slug": "work",
+      "title": "Work",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-work",
+      "surface_digest": "sha256:7932ffc0d83f239a4c954a5b453a1a6808a05e9bff52a188c61da339b1394178",
+      "path": "data/pack-99cbb03a480d36f64ec52cc9270ec926585c3fe25b4ade2a958d2da6991c1880.json",
+      "sha256": "sha256:99cbb03a480d36f64ec52cc9270ec926585c3fe25b4ade2a958d2da6991c1880",
+      "bytes": 1123327,
+      "members": 9,
+      "files": 71
+    },
+    {
+      "slug": "zoology",
+      "title": "Zoology",
+      "revision": "e1ff7897d6db591e0bde1a3311ad34a5fd91d4d5",
+      "state_ref": "urn:kristal:state:kristal-zoology",
+      "surface_digest": "sha256:b276127b83a146de503bedcae9827cc3966a9e932ede900317904b62ba3747e3",
+      "path": "data/pack-26ee892c4c27b469a03e1ac64adf13db280194cb74a197de9d4aadbd2ff2efc5.json",
+      "sha256": "sha256:26ee892c4c27b469a03e1ac64adf13db280194cb74a197de9d4aadbd2ff2efc5",
+      "bytes": 3639769,
+      "members": 12,
+      "files": 48,
+      "localizations": {
+        "fr": {
+          "path": "data/lang-56cb151de017569434d66662d5c0675f9e5e0f46b6d755166e5b894a81416439.json",
+          "sha256": "sha256:56cb151de017569434d66662d5c0675f9e5e0f46b6d755166e5b894a81416439",
+          "bytes": 46530
+        },
+        "en": {
+          "path": "data/lang-a59ad4183fa07a2b23685eaae4ab8d613195c52981caf198734486935b17d998.json",
+          "sha256": "sha256:a59ad4183fa07a2b23685eaae4ab8d613195c52981caf198734486935b17d998",
+          "bytes": 51736
+        },
+        "es": {
+          "path": "data/lang-fdee079a4ef8df4875e1c5546cfd9fdb227e3303dad6abdc73992a62c0ff43e6.json",
+          "sha256": "sha256:fdee079a4ef8df4875e1c5546cfd9fdb227e3303dad6abdc73992a62c0ff43e6",
+          "bytes": 45173
+        },
+        "it": {
+          "path": "data/lang-c035a0955b832d64fe372335d483962127c2abed836a0d10208eec0d63c5fce0.json",
+          "sha256": "sha256:c035a0955b832d64fe372335d483962127c2abed836a0d10208eec0d63c5fce0",
+          "bytes": 42408
+        },
+        "fi": {
+          "path": "data/lang-cc1b8f89cf0b6e42dcccb5e7726b25d062e9012e2725baffe5c3ae7f4da7296d.json",
+          "sha256": "sha256:cc1b8f89cf0b6e42dcccb5e7726b25d062e9012e2725baffe5c3ae7f4da7296d",
+          "bytes": 37331
+        },
+        "de": {
+          "path": "data/lang-31cd59e7321dd8f8da51512886eedc60cb6faa5a5e76aa768b6265268f567d18.json",
+          "sha256": "sha256:31cd59e7321dd8f8da51512886eedc60cb6faa5a5e76aa768b6265268f567d18",
+          "bytes": 50389
+        }
+      }
+    }
+  ],
+  "lexical_source": "wikidata-public-cc0-v1"
+}

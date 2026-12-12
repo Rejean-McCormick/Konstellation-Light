@@ -1,0 +1,288 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "sports",
+  "state_ref": "urn:kristal:state:sports",
+  "surface_digest": "sha256:e7c659f54009703be90987ab85b230788b4e3627973d16a3912292ecf40e5a1f",
+  "locale": "es",
+  "entries": [
+    {
+      "node_id": "KQ130253990491173126685093153425214141348",
+      "label": "duración",
+      "aliases": [
+        "tiempo"
+      ],
+      "definition": "cantidad física para describir la distancia temporal entre eventos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2199864@2580579028",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ164916154197415473061671076542008775186",
+      "label": "árbitro",
+      "aliases": [
+        "referí",
+        "equipo arbitral",
+        "referee",
+        "arbitro",
+        "árbitro deportivo",
+        "referi",
+        "árbitra"
+      ],
+      "definition": "persona responsable de hacer que se cumplan las reglas en una competencia deportiva",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q202648@2563156661",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ17425255265671374724346297213321531073",
+      "label": "fútbol",
+      "aliases": [
+        "balompié",
+        "futbol",
+        "balompie",
+        "pelota de pie"
+      ],
+      "definition": "deporte que se practica entre dos equipos de once jugadores",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2736@2581434230",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ183548067733518651947565362086479361378",
+      "label": "promoción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q868291@2579457779",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ207826622257526129484528383026125230686",
+      "label": "Batter",
+      "definition": "página de desambiguación de Wikimedia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1247545@2539174978",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ21784385524241722801136157574333902564",
+      "label": "escalador",
+      "definition": "uso de la bicicleta en la carretera con fines de ocio, de competición o de transporte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7339484@2535063896",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ243229751029124378057867918555000485148",
+      "label": "no terminó",
+      "aliases": [
+        "did not finish",
+        "DNF",
+        "no termino",
+        "abandono"
+      ],
+      "definition": "abandono de una competencia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1210380@2507055306",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253318756975606577018525972679933624373",
+      "label": "fase de grupos",
+      "aliases": [
+        "grupo",
+        "etapa de grupos"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2089242@2527100405",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ262819599465046993063846146393528593874",
+      "label": "natación",
+      "aliases": [
+        "natacion",
+        "natación competitiva"
+      ],
+      "definition": "deporte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q31920@2580666477",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ288965792143609003065243772035185765506",
+      "label": "campeonato",
+      "definition": "varios tipos de competencias en la cual el objetivo es resolver cual persona o grupo es el campeón",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1079023@2576459277",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290044742314008746406867950456144797523",
+      "label": "cronometrador",
+      "definition": "persona que se encarga de medir el tiempo con la ayuda de un reloj o un cronómetro",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28811600@2487558563",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ51897761895716492621853114290125434949",
+      "label": "carrera por etapas",
+      "definition": "carrera ciclista de varios días de duración",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1318941@2518905395",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ69489325620525227035666715709725244359",
+      "label": "pruebas deportivas combinadas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q31645@2575383612",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ92223731270167802775161921278533668965",
+      "label": "Competición contrarreloj",
+      "aliases": [
+        "Competicion contrarreloj"
+      ],
+      "definition": "carrera donde los atletas compiten para ser los más rápidos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q185948@2540704149",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ93097430801343990866399223691888484200",
+      "label": "calendario gregoriano proléptico",
+      "definition": "extensión del calendario gregoriano a antes de su introducción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ97948369759639386255919848333553853142",
+      "label": "hockey sobre hielo",
+      "aliases": [
+        "hockey hielo",
+        "ice hockey",
+        "jóquey sobre hielo",
+        "joquey sobre hielo"
+      ],
+      "definition": "deporte de equipos sobre una pista de hielo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41466@2578783116",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+          "sha256:99c2b34ab467e98dd0cab36d017215029e255109972441401018fc08f93f31b1"
+        ]
+      }
+    }
+  ]
+}

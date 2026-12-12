@@ -1,0 +1,1004 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "zoology",
+  "state_ref": "urn:kristal:state:kristal-zoology",
+  "surface_digest": "sha256:b276127b83a146de503bedcae9827cc3966a9e932ede900317904b62ba3747e3",
+  "locale": "fi",
+  "entries": [
+    {
+      "node_id": "KQ101417234516662942279558649757018298429",
+      "label": "loisinta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q186517@2577380425",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ111424437613932396021639738565320463525",
+      "label": "jyrsijät",
+      "definition": "nisäkkäiden lahko",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q10850@2581574669",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ111638055129265192311961436672684163315",
+      "label": "jouhimadot",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5186@2568003922",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ118485942205779626490565299947089387281",
+      "label": "ruumiinontelo",
+      "definition": "eräillä selkärangattomilla endodermin ja mesodermin välissä oleva tila",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q247830@2574483015",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ130699144336501923650239743774961113217",
+      "label": "meritursas",
+      "aliases": [
+        "Tursas",
+        "Octopus vulgaris"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q651361@2569544939",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ137130420156542650980563304849553692483",
+      "label": "amerikankampamaneetti",
+      "aliases": [
+        "Mnemiopsis leidyi"
+      ],
+      "definition": "liuskamaneettien lahkoon kuuluva kampamaneettilaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q133630@2581527413",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ142333267024381450699750418557733484415",
+      "label": "Arkosaurit",
+      "aliases": [
+        "Arkosauri"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q130910@2523213580",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ143344805902816423721595427121416922534",
+      "label": "Selkäjänne",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q243469@2581412601",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ152691532385292439133238430409046267147",
+      "label": "Lingula anatina",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13919752@2473070862",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ178267456416720236947493591039861762262",
+      "label": "atlantinsinisimpukka",
+      "aliases": [
+        "Mytilus edulis",
+        "sinisimpukka"
+      ],
+      "definition": "nilviäislaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q27855@2581436468",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ179431110390422993748793707094351589153",
+      "label": "Strongylocentrotus purpuratus",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1936405@2581369966",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ179450575928932857395025064777024805140",
+      "label": "krokotiilieläimet",
+      "aliases": [
+        "Crocodilia",
+        "krokotiilieläin",
+        "Crocodylia"
+      ],
+      "definition": "matelijoiden lahko",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25363@2577821079",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ18215173493534189248869323428233491984",
+      "label": "pussieläimet",
+      "aliases": [
+        "Metatheria",
+        "Marsupialia",
+        "istukaton nisäkäs",
+        "istukattomat nisäkkäät",
+        "pussieläin"
+      ],
+      "definition": "nisäkkäiden osaluokka",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25336@2581424887",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ184306972324286481482133172607559750195",
+      "label": "Brachionus plicatilis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2488359@2473100143",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ199351176163137326060572844687615335099",
+      "label": "lihaseväiset",
+      "aliases": [
+        "varsieväiset"
+      ],
+      "definition": "toinen luukalojen alaluokista",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q160830@2531543819",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ203940901735743700352464356563866658917",
+      "label": "Suikulaiset",
+      "aliases": [
+        "Acrania",
+        "Cephalochordata",
+        "Leptocardia",
+        "Suikulainen"
+      ],
+      "definition": "selkäjänteisten eläinten alajakso",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q123252@2581142544",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ205869265931856672146661201546614134771",
+      "label": "selkäjänteiset",
+      "aliases": [
+        "selkäjänteinen"
+      ],
+      "definition": "eläinten pääjakso",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q10915@2581100039",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ216897510577753265185337759551414052714",
+      "label": "kuukausi",
+      "aliases": [
+        "kalenterikuukausi",
+        "synodinen kuukausi",
+        "sideerinen kuukausi",
+        "kuu",
+        "kk"
+      ],
+      "definition": "ajanlaskun yksikkö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5151@2578748748",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ220017597580105549624225534820614737917",
+      "label": "vuorokausi",
+      "aliases": [
+        "päivä",
+        "vrk"
+      ],
+      "definition": "ajan yksikkö, 24 tuntia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q573@2578744375",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ224545052879735089447882059434511407728",
+      "label": "nokkaeläimet",
+      "definition": "nisäkkäiden lahko",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21790@2581402245",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ236175856097616005088580028603042462644",
+      "label": "molukkirapu",
+      "aliases": [
+        "Limulus polyphemus",
+        "Hevosenkenkärapu"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1133152@2561789661",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ242404805779985191385567848602440890624",
+      "label": "punaviidakkokana",
+      "aliases": [
+        "Viidakkokana",
+        "Punainen viidakkokana",
+        "Gallus gallus",
+        "Bankivakana"
+      ],
+      "definition": "lintulaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184774@2574048584",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ243923411456323958910933366522965828065",
+      "label": "kylkiviiva-aisti",
+      "aliases": [
+        "kylkiviiva"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q280969@2581438533",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ244841410299549208482512031813419360115",
+      "label": "rustokalat",
+      "definition": "kalojen luokka",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25371@2567629494",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ250667357625812677056946497631658952740",
+      "label": "kastemato",
+      "aliases": [
+        "Lumbricus terrestris",
+        "Kasteliero"
+      ],
+      "definition": "harvasukasmatolaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q30092@2569160144",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ251910961049552972076611532920137483081",
+      "label": "Euperipatoides kanangrensis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3601245@2459423293",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ254222270585188519310556146843360799108",
+      "label": "kaksikylkissymmetria",
+      "aliases": [
+        "bilateraalisymmetria"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13424754@2574530776",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ256704295027399346100603937558007514360",
+      "label": "Hypsibius exemplaris",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q109039195@2471025513",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ267074382959771820356067395103723716619",
+      "label": "Anolis carolinensis",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q930252@2553979015",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ267904273395113257004645435437620902145",
+      "label": "punameritähti",
+      "aliases": [
+        "Asterias rubens"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q21120@2569005110",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ276767840937470518376314150982104142859",
+      "label": "amerikanhummeri",
+      "aliases": [
+        "Homarus americanus"
+      ],
+      "definition": "hummereiden heimoon kuuluva äyriäislaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q37668@2549995610",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ278724138751783966764588368822276847114",
+      "label": "valkohai",
+      "aliases": [
+        "Carcharodon carcharias"
+      ],
+      "definition": "kalalaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q129026@2574585821",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ279184861348839828785195688134777978234",
+      "label": "kuoriäyriäiset",
+      "definition": "niveljalkaisten pääjaksoon kuuluva eläinten luokka",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182978@2568970799",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ281859741271297629100538724161973723931",
+      "label": "ristihämähäkki",
+      "aliases": [
+        "Araneus diadematus",
+        "aitoristihämähäkki",
+        "aitoristikki",
+        "ristilukki"
+      ],
+      "definition": "ristihämähäkkien heimoon kuuluva hämähäkkilaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q337509@2577175217",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ284633213521547250351683894119496139468",
+      "label": "Ciona robusta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q55607661@2470433506",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ285262673805772227913989567368841102248",
+      "label": "Branchiostoma lanceolatum",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2267046@2486994621",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ292054483939251370605418740415376551694",
+      "label": "Sauropsida",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q329457@2569151215",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ300807272312829150700320276513327761347",
+      "label": "vaippaeläimet",
+      "aliases": [
+        "Tunicata"
+      ],
+      "definition": "selkäjänteisten eläinten alajakso",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q165118@2555821043",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ307929218463264223520893669337043841086",
+      "label": "luukalat",
+      "aliases": [
+        "luukala"
+      ],
+      "definition": "selkärankaisiin kuuluva eläinten luokka",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q27207@2554054372",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ308919921622750271455517899929056208420",
+      "label": "kaksikylkiset",
+      "definition": "eläinlajien alakunta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5173@2574530055",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ313225216318919716727627562492662281389",
+      "label": "syvämeri",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1070117@2565490918",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ326118477499769522611626367572571123848",
+      "label": "niilinkrokotiili",
+      "aliases": [
+        "Crocodylus niloticus",
+        "Afrikankrokotiili"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q168745@2571311461",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ328727534638942319365047605975436732848",
+      "label": "Saccoglossus kowalevskii",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2808888@2459160080",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ337271336981368871036486558626605621325",
+      "label": "maaympäristö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q120273237@2423851433",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ35838687859640529467085877687020777227",
+      "label": "vuosi",
+      "definition": "ajanjakso",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q577@2580227394",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ44897072694724283332403785303914191014",
+      "label": "Schmidtea mediterranea",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2158498@2534218221",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ46384293503085357575908791515309329775",
+      "label": "millimetri",
+      "aliases": [
+        "milli"
+      ],
+      "definition": "metrin tuhannesosa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q174789@2573492548",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ47391717307912132296971365582074485523",
+      "label": "aridiset alueet",
+      "aliases": [
+        "kuivat alueet",
+        "kuivuusalueet"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5309708@2581552213",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ59582445093111104864214716924793477731",
+      "label": "vivipaarisuus",
+      "aliases": [
+        "vivipaarinen"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q120446@2581139811",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ63461633583766557989368539111026823446",
+      "label": "merinahkiainen",
+      "aliases": [
+        "Petromyzon marinus"
+      ],
+      "definition": "kalalaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q385764@2577182228",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ65367052384682477843335045432868257180",
+      "label": "pullokuonodelfiini",
+      "aliases": [
+        "Delphinus truncatus",
+        "Tursops truncatus",
+        "pullonokkadelfiini",
+        "delfiini"
+      ],
+      "definition": "delfiinien heimoon kuuluva nisäkäslaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q174199@2581321030",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ70227295153026828214693296539362147516",
+      "label": "nahanluonti",
+      "definition": "eläimen ulkokerroksen uusiutuminen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q381084@2581474228",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ7673615978083939372206589173390833298",
+      "label": "ovipaarisuus",
+      "aliases": [
+        "ovipaarinen"
+      ],
+      "definition": "eläimen lisääntyminen munimalla",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q212306@2581399448",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ77902348987779532335264942752947240578",
+      "label": "afrikankynsisammakko",
+      "aliases": [
+        "Xenopus laevis"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q654718@2581487110",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ81794385248407573085647327782138192048",
+      "label": "gramma",
+      "aliases": [
+        "g",
+        "gr"
+      ],
+      "definition": "kilogramman tuhannesosa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q41803@2581573166",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ81987471124455645309435043010886597129",
+      "label": "naula",
+      "aliases": [
+        "pauna"
+      ],
+      "definition": "massan ja painon mittayksikkö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q100995@2574864147",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ91478763647178712660162273591442270275",
+      "label": "lampipolyyppi",
+      "aliases": [
+        "Hydra vulgaris"
+      ],
+      "definition": "polttiaiseläinlaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2720227@2459151388",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ99349233141480390427513115660086303719",
+      "label": "varoitusväri",
+      "aliases": [
+        "aposematismi",
+        "varoitusväritys"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q619751@2563835172",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ99701387406797548856800207530263510412",
+      "label": "pesusieni",
+      "aliases": [
+        "Spongia officinalis"
+      ],
+      "definition": "sienieläinlaji",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q652237@2558107299",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+          "sha256:d72284067df89823921778429d2d561635466fa0dc6ff19050901051fbe7c086"
+        ]
+      }
+    }
+  ]
+}

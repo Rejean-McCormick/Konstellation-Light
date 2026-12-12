@@ -1,0 +1,1327 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "historytech",
+  "state_ref": "urn:kristal:state:historytech",
+  "surface_digest": "sha256:e4fcc113ce1738890c8d5d9a13143c7374d6b6b0ba559b1e93b8451461791436",
+  "locale": "es",
+  "entries": [
+    {
+      "node_id": "KQ103759670049344846896654811661901882348",
+      "label": "minuto",
+      "aliases": [
+        "min"
+      ],
+      "definition": "unidad de tiempo que equivale a la sexagésima parte de una hora",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7727@2576960359",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ106471338577616922341208978629954943160",
+      "label": "Navegación de recreo o deportiva",
+      "aliases": [
+        "Navegacion de recreo o deportiva"
+      ],
+      "definition": "tipo de navegación",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3337306@2506571736",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ111814226539897546115741218122764897673",
+      "label": "robot industrial",
+      "aliases": [
+        "Robótica industrial"
+      ],
+      "definition": "manipulador programable en tres o más ejes multipropósito, controlado automáticamente y reprogramable",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1128980@2580193340",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ112443110179172887582278628577834371337",
+      "label": "reloj atómico",
+      "definition": "tipo de reloj basado en la frecuencia de resonancia atómica normal",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q227467@2566536251",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ116602608097848219886561137718366914443",
+      "label": "calendario juliano proléptico",
+      "aliases": [
+        "calendario juliano proleptico"
+      ],
+      "definition": "calendario ideado para extender el calendario juliano a fechas anteriores al año 4 d.C.",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985786@2544588044",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ118710064742706811066981474609061839946",
+      "label": "disco duro",
+      "aliases": [
+        "HDD"
+      ],
+      "definition": "dispositivo de almacenamiento de datos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4439@2570323608",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ119014358592898343244978681622955718399",
+      "label": "vatio",
+      "aliases": [
+        "watt"
+      ],
+      "definition": "unidad de potencia del Sistema Internacional de Unidades",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25236@2580345892",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ119168119252815321917616740922716492551",
+      "label": "código de barras",
+      "definition": "representación óptica de datos legibles por máquina",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q856@2578314195",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ119793837946739993591369439938744910283",
+      "label": "fonógrafo",
+      "aliases": [
+        "fonografo"
+      ],
+      "definition": "dispositivo para registrar y reproducir sonidos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q116434@2573071806",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ120110362048148220165372295820188204512",
+      "label": "turbina de vapor",
+      "aliases": [
+        "turbinas de vapor"
+      ],
+      "definition": "tipo de dispositivo de turbina que utiliza vapor de una caldera para rotar las palas de la turbina.",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q189859@2567819802",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ120656450530026812639936176667266261865",
+      "label": "Explorer 1",
+      "definition": "primer satélite de los Estados Unidos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q49901@2516833874",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ121490164142933836200989148635357897322",
+      "label": "calendario gregoriano proléptico",
+      "definition": "extensión del calendario gregoriano a antes de su introducción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ136424591386025081145862137742611818821",
+      "label": "kilómetro",
+      "aliases": [
+        "km",
+        "quilómetro"
+      ],
+      "definition": "unidad de longitud",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q828224@2581390814",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ141740979559015069655766888365614700776",
+      "label": "Chicago Pile-1",
+      "aliases": [
+        "CP 1",
+        "Pila Chicago-1",
+        "Chicago Pile 1",
+        "CP-1"
+      ],
+      "definition": "reactor nuclear artificial",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q284681@2532491443",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ141875881908691663990150866529674621017",
+      "label": "metro",
+      "aliases": [
+        "metros"
+      ],
+      "definition": "unidad básica de medida de la longitud",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11573@2580496276",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ14693071111618147217819771159508088621",
+      "label": "radiocomunicación",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2697287@2579609933",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ150298934398389334042082337772480593807",
+      "label": "sistema de escritura",
+      "aliases": [
+        "escritura"
+      ],
+      "definition": "tipo de sistema simbólico usado para representar elementos o declaraciones expresables en el lenguaje",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q8192@2581553836",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ152364265022974038833985303709659266423",
+      "label": "SSEM",
+      "definition": "primera computadora capaz de ejecutar programas almacenados en memoria",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q514818@2572128985",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ158570787067653276228074344651091676955",
+      "label": "megavatio",
+      "aliases": [
+        "megawatt",
+        "MW"
+      ],
+      "definition": "unidad de potencia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6982035@2576374624",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ17130723029548095133886580122057189641",
+      "label": "metro cuadrado",
+      "aliases": [
+        "m²",
+        "metros cuadrados"
+      ],
+      "definition": "unidad básica de superficie en el Sistema Internacional de Unidades",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25343@2579934100",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ171556509447801102521558172486840217631",
+      "label": "segundo",
+      "aliases": [
+        "sd",
+        "s"
+      ],
+      "definition": "unidad básica de medida del tiempo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11574@2580348252",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173657542238616916248605562018003706590",
+      "label": "arco y flecha",
+      "definition": "figura heráldica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2083537@2521531628",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ18275611863080108382156566137601992428",
+      "label": "locomotora de vapor",
+      "aliases": [
+        "Locomotora a vapor",
+        "Tren de vapor"
+      ],
+      "definition": "medio de transporte",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q171043@2575620022",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ188899183197470693325852858102792950545",
+      "label": "molino hidráulico",
+      "aliases": [
+        "molino de agua"
+      ],
+      "definition": "estructura que usa una rueda hidráulica o turbina para producir energía mecánica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q185187@2581058748",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ205093120067849071603693731148785451934",
+      "label": "Locomotion No. 1",
+      "definition": "Primera locomotora de vapor en arrastrar un tren de viajeros en un ferrocarril abierto al público",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q738131@2509757174",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ208484251984399576139598334414839969433",
+      "label": "producción en masa",
+      "aliases": [
+        "producción en serie",
+        "fabricación en serie",
+        "producción en cadena",
+        "fabricación en cadena",
+        "produccion en masa",
+        "produccion en serie",
+        "fabricacion en serie",
+        "produccion en cadena",
+        "fabricacion en cadena"
+      ],
+      "definition": "producción de grandes",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q215768@2576155353",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ219511903062581720941022012600696474337",
+      "label": "interfaz gráfica de usuario",
+      "aliases": [
+        "graphical user interface",
+        "GUI",
+        "interfaz grafica de usuario"
+      ],
+      "definition": "interfaz de usuario que permite la interacción a través de iconos gráficos e indicadores visuales",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q782543@2575019063",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ224833007373492657149071530156598612739",
+      "label": "tonelada",
+      "aliases": [
+        "Ŧm",
+        "1 E3 kg",
+        "tonelada métrica",
+        "tonelada larga",
+        "tonelada corta",
+        "t"
+      ],
+      "definition": "unidad de medida de masa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q191118@2576960715",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ226854652359900908029282756449290322255",
+      "label": "aguja",
+      "aliases": [
+        "aguja de coser"
+      ],
+      "definition": "instrumento de costura",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q142690@2568911544",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ227639132718284982051907854729779073265",
+      "label": "dominio del fuego por los primeros humanos",
+      "aliases": [
+        "Control del fuego por los primeros humanos"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q912205@2536177453",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ231935294674244035881116934741147425269",
+      "label": "mecanismo de Anticitera",
+      "aliases": [
+        "Mecanismo de Antikytera",
+        "Máquina de Anticitera",
+        "Mecanismo de Antiquitera"
+      ],
+      "definition": "computadora analógica de la antigüedad",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182324@2531854340",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ234312322817444277223667852753035627624",
+      "label": "Computador de programa almacenado",
+      "aliases": [
+        "Programa almacenado",
+        "Arquitectura de programa almacenado",
+        "Ordenador de programa almacenado"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1134867@2573171619",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ24363317693726374955635761069538352056",
+      "label": "control numérico",
+      "aliases": [
+        "Control numérico por computadora",
+        "Control numerico",
+        "Control numerico por computadora"
+      ],
+      "definition": "sistema de automatización de máquinas herramienta que son operadas mediante comandos programados en un medio de almacenamiento, en comparación con el mando manual mediante volantes o palancas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q190247@2567810493",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ24379408399025923201620220693849865332",
+      "label": "satélite artificial",
+      "aliases": [
+        "satélites artificiales",
+        "satelite artificial",
+        "satelites artificiales"
+      ],
+      "definition": "objeto artificial que ha sido colocado intencionalmente en órbita",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q26540@2581139914",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ248358010581777584107912400618603812288",
+      "label": "fabricación de acero",
+      "aliases": [
+        "producción de acero"
+      ],
+      "definition": "proceso de producción del acero",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q482090@2571026118",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ249174410320255084684285376165806404210",
+      "label": "polea",
+      "aliases": [
+        "Poleas",
+        "Trócola",
+        "Trocola"
+      ],
+      "definition": "mecanismo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q48378@2576129196",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ250932111142773114270938680372510641369",
+      "label": "Reparierbarkeit",
+      "definition": "página de desambiguación de Wikimedia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q30748592@2542226097",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ253635025814610451688964064537508505287",
+      "label": "válvula termoiónica",
+      "aliases": [
+        "tubo de vacío"
+      ],
+      "definition": "dispositivo que controla la corriente eléctrica entre los electrodos en un contenedor evacuado",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3574371@2568847205",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ254406999186567145324798202394059992867",
+      "label": "computadora personal",
+      "aliases": [
+        "ordenador personal",
+        "personal computer",
+        "computador personal"
+      ],
+      "definition": "ordenador destinado a ser utilizado por una persona individual",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q16338@2571940806",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ258247490395192075225598544997821438776",
+      "label": "circuito integrado",
+      "aliases": [
+        "chip",
+        "microchip",
+        "CI"
+      ],
+      "definition": "circuito electrónico manufacturado por litografía",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q80831@2571552130",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ266140424991845599001054522018318107676",
+      "label": "repetibilidad de medida",
+      "aliases": [
+        "repetibilidad"
+      ],
+      "definition": "precisión de medida bajo condiciones de repetibilidad",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q520171@2494696988",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ271747477704283786603113538239880618736",
+      "label": "máquina de vapor",
+      "aliases": [
+        "maquina de vapor"
+      ],
+      "definition": "motor de combustión externa que transforma la energía térmica de una cantidad de agua en energía mecánica",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q12760@2577854922",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ289384176357950113763727883868653906092",
+      "label": "mouse",
+      "aliases": [
+        "ratón de ordenador",
+        "ratón"
+      ],
+      "definition": "dispositivo usado para mover el cursor en la pantalla del ordenador",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7987@2580396053",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ291242676597654090668642512940077401499",
+      "label": "batería de ion de litio",
+      "aliases": [
+        "bateria de ion de litio"
+      ],
+      "definition": "tipo de batería recargable",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2822895@2561301076",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ291370482684880694063188795065566761714",
+      "label": "máquina de coser",
+      "aliases": [
+        "maquina de coser"
+      ],
+      "definition": "máquina usada para coser",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q49013@2581465974",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ294102028769452453367724593930130940951",
+      "label": "motor eléctrico",
+      "aliases": [
+        "motores eléctricos"
+      ],
+      "definition": "dispositivo que convierte la energía eléctrica en energía mecánica por medio de los campos magnéticos generados en sus bobinas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q72313@2567796369",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ295447984830135221308650639207339287074",
+      "label": "motor diésel",
+      "aliases": [
+        "Motor de diesel",
+        "Energía diesel",
+        "Motor diesel",
+        "Motor de diésel",
+        "Energia diesel"
+      ],
+      "definition": "motor térmico que tiene combustión interna alternativo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q174174@2574607294",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ302107306967986481012151622309339467252",
+      "label": "kilómetro por hora",
+      "aliases": [
+        "kilómetros por hora",
+        "km/h.",
+        "kilometros por hora",
+        "km h.",
+        "kilometro por hora",
+        "km h"
+      ],
+      "definition": "unidad derivada del SI de velocidad",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q180154@2575206856",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ304039021367466418020299404787138246260",
+      "label": "nudo",
+      "aliases": [
+        "kn"
+      ],
+      "definition": "unidad de velocidad para navegación marítima y aérea",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q128822@2581365940",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ309586204846540389512488959554465714891",
+      "label": "pila de Volta",
+      "aliases": [
+        "pila voltaica"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q663273@2562606973",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ313639665687466078608224061198552381465",
+      "label": "reactor nuclear",
+      "aliases": [
+        "reactor atómico",
+        "reactores nucleares"
+      ],
+      "definition": "dispositivo en donde se produce una reacción nuclear en cadena controlada",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q80877@2567801463",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ322095299134738636003961248475402607646",
+      "label": "telescopio espacial Hubble",
+      "aliases": [
+        "Telescopio Hubble",
+        "Telescopio Espacial Hubble",
+        "Telescopio espacial Hubble",
+        "TEH",
+        "Hubble (telescopio)"
+      ],
+      "definition": "telescopio en órbita alrededor de la Tierra",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2513@2573951950",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ324751795220567248186305163808034189658",
+      "label": "Intel 4004",
+      "aliases": [
+        "4004",
+        "I4004"
+      ],
+      "definition": "primer microprocesador integrado en un único chip",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q205509@2572212533",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ334689803066508668287740353129092907995",
+      "label": "teléfono inteligente",
+      "aliases": [
+        "smart phone",
+        "teléfonos inteligentes",
+        "smartphone",
+        "teléfono táctil",
+        "telefono inteligente",
+        "telefonos inteligentes",
+        "telefono tactil"
+      ],
+      "definition": "teléfono móvil con capacidades similares a las de una computadora",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q22645@2532804358",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ37148590633536875118030987320367648514",
+      "label": "The Rocket",
+      "definition": "locomotora de vapor",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q777026@2561751883",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ41004187982871926814542075274592927939",
+      "label": "Acero crucible",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2823346@2535472160",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ41691074096065322462936768674045623105",
+      "label": "Ferrocarril de Liverpool y Mánchester",
+      "aliases": [
+        "L&MR"
+      ],
+      "definition": "primera línea ferroviaria del mundo abierta al público, construida en el Reino Unido",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1398696@2561415953",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ45304215555416643775478682151344774605",
+      "label": "pólvora",
+      "aliases": [
+        "polvora"
+      ],
+      "definition": "sustancia deflagrante",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q12861@2578683716",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ48110336847187372218297664046258995435",
+      "label": "Xerox Alto",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1140061@2511012916",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ55242331179266346670096240498830959882",
+      "label": "diodo emisor de luz",
+      "aliases": [
+        "diodo luminoso",
+        "diodo LED",
+        "luz LED"
+      ],
+      "definition": "fuente de luz de estado sólido y semiconductor",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25504@2573331218",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ55814767107229707950064198719211676820",
+      "label": "kilohercio",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2143992@2566704562",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ5961217874496636867470085438720956736",
+      "label": "Central nuclear de Shippingport",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q727399@2424295824",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ6930677924349985135874007308921517515",
+      "label": "motor de combustión interna",
+      "aliases": [
+        "motor de combustion interna"
+      ],
+      "definition": "máquina que obtiene energía mecánica de un combustible que arde dentro de la cámara de combustión",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q12757@2577159971",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ70341634314997596948755911938282913980",
+      "label": "telégrafo eléctrico",
+      "aliases": [
+        "telegrafo electrico"
+      ],
+      "definition": "dispositivo que utiliza señales eléctricas para la transmisión de mensajes de texto codificados",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6501061@2574523671",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ70373933115204496339050460801645881536",
+      "label": "kilogramo",
+      "aliases": [
+        "kg",
+        "kilo"
+      ],
+      "definition": "unidad básica de medida de la masa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11570@2580525447",
+          "wbgetentities-sha256-5c4bf36c128a9f81bbd9d271f644989031935c621bf3b759921e31fc7297ed7a",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ73078297677063509103507062376683234393",
+      "label": "Ford T",
+      "aliases": [
+        "Flivver",
+        "Tin Lizzie",
+        "Modelo T"
+      ],
+      "definition": "modelo de automóvil producido entre 1908 y 1927",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q182323@2567493416",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ74340940118015022558439340057564075273",
+      "label": "tornillo para metal",
+      "aliases": [
+        "tornillo cilindrado"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q107437313@1744027054",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ77546645548174550002721060282972703004",
+      "label": "tomografía axial computarizada",
+      "aliases": [
+        "tomografía computada",
+        "tomografia axial computarizada",
+        "tomografía computarizada",
+        "tomografia computarizada",
+        "tomografia computada",
+        "tomografía axial computerizada",
+        "tomografia axial computerizada",
+        "tomografia axial computacional"
+      ],
+      "definition": "técnica de imagen médica con fines diagnósticos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q32566@2581452899",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ8359201303072125087260095163880978706",
+      "label": "Telstar",
+      "aliases": [
+        "Telstar 2",
+        "Telstar 1"
+      ],
+      "definition": "satélite de comunicaciones lanzado por la NASA el 10 de julio de 1962",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q751132@2408714259",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ86302549067331317705565615515198360037",
+      "label": "Central de Pearl Street",
+      "definition": "primera central eléctrica en los Estados Unidos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3373852@1787845081",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ92495838734344553371986749084169769165",
+      "label": "grado sexagesimal",
+      "aliases": [
+        "grado",
+        "grado arco"
+      ],
+      "definition": "unidad angular",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q28390@2581573114",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ93381875013256250024705699386330270724",
+      "label": "turbomáquina",
+      "aliases": [
+        "Turbomaquinas",
+        "Turbomaquina",
+        "Turbomáquinas",
+        "Turbomaquinaria"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q63973@2567627521",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+          "sha256:24399fbbdd4fb89e1cb3401373cfeb6a01b8503414c6060d6570827a00374653"
+        ]
+      }
+    }
+  ]
+}

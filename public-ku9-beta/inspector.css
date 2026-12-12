@@ -1,0 +1,10 @@
+/* KU9 public adaptation A: no CSP relaxation or inline styles. */
+.ku9-public-summary{margin:0.65rem 0;padding:0.5rem;border:1px solid currentColor;border-radius:0.55rem;min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+.ku9-public-tabs{display:flex;flex-wrap:wrap;gap:0.3rem;align-items:stretch;margin-bottom:0.5rem}
+.ku9-public-tabs button{min-height:36px;min-width:0;max-width:100%;padding:0.35rem 0.55rem;white-space:normal;overflow-wrap:anywhere;font:inherit;cursor:pointer}
+.ku9-public-tabs button[aria-selected="true"]{font-weight:700;text-decoration:underline;text-underline-offset:0.18em}
+.ku9-public-tabs button:focus-visible,.ku9-public-panel:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.ku9-public-panel[hidden]{display:none!important}
+.ku9-public-panel{min-width:0;overflow-wrap:anywhere}
+.ku9-public-panel h4{margin:0.4rem 0 0.2rem;font-size:0.85rem}
+.ku9-public-panel p{margin:0.2rem 0 0.5rem;white-space:normal;overflow-wrap:anywhere}

@@ -1,0 +1,533 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "astronomy",
+  "state_ref": "urn:kristal:astronomy:state",
+  "surface_digest": "sha256:be2d1d22d57ceee374db2a11610c903ccd3eda409b326011f25d7774fd60826d",
+  "locale": "fi",
+  "entries": [
+    {
+      "node_id": "KQ104363343319711587239738097476135987669",
+      "label": "ruskea kääpiö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q101600@2577940946",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ115142883960732827656222779764109811063",
+      "label": "kompakti tähti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q368442@2540118083",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ119343401914101831058734900394127221690",
+      "label": "planetaarinen sumu",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13632@2532676995",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ124333696462720394903301043465600018350",
+      "label": "supernovajäänne",
+      "aliases": [
+        "supernovajäännös"
+      ],
+      "definition": "supernovan jättämä tähtisumu",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q207436@2561751993",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ130522208611033198894377551592997711188",
+      "label": "molekyylipilvi",
+      "aliases": [
+        "jättiläismolekyylipilvi",
+        "molekulaarinen pilvi",
+        "jättiläismäinen molekyylipilvi",
+        "molekylaarinen pilvi"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q272447@2503492437",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ143378121832969218731411692824061017883",
+      "label": "tähtijärjestelmä",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q595871@2569849633",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ150428044803137743620425757211450473653",
+      "label": "kierteisgalaksi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2488@2576857856",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ158936058540695944997749385696733410890",
+      "label": "avoin tähtijoukko",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11387@2532031553",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ196422173629895681928583935614560605119",
+      "label": "galaksijoukko",
+      "definition": "galaksien ryhmä, jossa on kymmeniä kirkkaita galakseja",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q204107@2533221163",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ200833883577815927397781324963707677462",
+      "label": "pallomainen tähtijoukko",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11276@2565932244",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ202191276600800710264662264283735170091",
+      "label": "eksoplaneetta",
+      "aliases": [
+        "eksolaarinen planeetta",
+        "eksoplaneetat"
+      ],
+      "definition": "Aurinkokunnan ulkopuolella sijaitseva planeetta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q44559@2560962497",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ20316123998803899201629828970147698675",
+      "label": "Substellaarinen kappale",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3132741@2576497383",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ207310084227606486023151201125654122506",
+      "label": "kääpiöplaneetta",
+      "definition": "taivaankappale, jonka massa on planeetan suuruusluokkaa, mutta joka ei ole planeetta eikä satelliitti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2199@2559562235",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ220510956052603884123919325965155018406",
+      "label": "epäsäännöllinen galaksi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q190397@2547774597",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ231161610784213639574056746794291346595",
+      "label": "Elliptinen galaksi",
+      "aliases": [
+        "Pallogalaksi",
+        "Ellipsigalaksi"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184348@2547774535",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ23131844429204498804508096166022579564",
+      "label": "sauvaspiraaligalaksi",
+      "definition": "galaksityyppi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2490@2576864814",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ255135649024193623456041485960594861251",
+      "label": "tähtijoukko",
+      "aliases": [
+        "tähtisikermä",
+        "tähtiparvi"
+      ],
+      "definition": "tähtien ryhmittymä",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q168845@2574116099",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ258531482373017540471880900970342751503",
+      "label": "ominaisliike",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193223@2578982771",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ265665926569958935171118603250201518861",
+      "label": "neutronitähti",
+      "definition": "tähden oman painovoiman vaikutuksesta pieneen kokoon luhistunut tähti, joka koostuu pääosin neutroneista",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4202@2577941928",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ270845684631673186409934176110952301297",
+      "label": "valkoinen kääpiö",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5871@2569848876",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ27151873350321515025167129095785795767",
+      "label": "prototähti",
+      "definition": "syntyvä tähti",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q204903@2557847536",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290345253095083417443516191684165641513",
+      "label": "asteroidi",
+      "definition": "taivaankappale",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3863@2577943297",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ299237696831749011983207566745268775232",
+      "label": "meteoroidi",
+      "definition": "asteroidin kaltainen Aurinkokunnan pienkappale",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7012@2556707248",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ308527851796642808929618739735113749162",
+      "label": "Astrometria",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q181505@2581556681",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ309363541964216327414080315228732300105",
+      "label": "Interferometri",
+      "aliases": [
+        "Fabry-Perot interferometri",
+        "Michelsonin interferometri",
+        "Fabry-Perot",
+        "Interferometria",
+        "Michelsonin-Morleyn interferometri",
+        "Fabryn-Perot'n interferometri",
+        "Fabryn-Pérot'n interferometri"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q850283@2574019639",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ313291207738876866183261793750787465077",
+      "label": "kuu",
+      "aliases": [
+        "luonnollinen satelliitti"
+      ],
+      "definition": "yleisnimenä planeetan, kääpiöplaneetan tai pienkappaleen luonnollinen kiertolainen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2537@2581140386",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ331464737359384536447350186527166609900",
+      "label": "ylijättiläinen",
+      "aliases": [
+        "Ylijättiläistähti"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193599@2515850352",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ57206346530406773633414367082137285896",
+      "label": "spektroskopia",
+      "aliases": [
+        "spektrometria",
+        "kirjoanalyysi",
+        "kirjo-oppi",
+        "spektrimittaus",
+        "spektraalianalyysi",
+        "spektrografia"
+      ],
+      "definition": "menetelmä, jolla analysoidaan tutkittavasta kohteesta vastaanotettua säteilyä, esimerkiksi valoa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q483666@2581575456",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ60169962276871102058277666416970208771",
+      "label": "aktiivinen galaksi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q130640765@2486191967",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ69466127723255092431890053591131057619",
+      "label": "galaksiryhmä",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1491746@2544079691",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ77151402542194679760463601638095407163",
+      "label": "linssimäinen galaksi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q192078@2533840473",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ82472836537079753248786527006998294712",
+      "label": "transneptuninen kohde",
+      "aliases": [
+        "Neptunuksen takainen kohde"
+      ],
+      "definition": "etäinen kappale Aurinkokunnassa",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6592@2580745138",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ95214752780371423447798139493734677959",
+      "label": "jättiläistähti",
+      "definition": "tähtityyppi",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5875@2556379183",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    }
+  ]
+}

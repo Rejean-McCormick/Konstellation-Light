@@ -1,0 +1,250 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "geographyspace",
+  "state_ref": "urn:kristal:state:geographyspace",
+  "surface_digest": "sha256:aa7a5793e8cc39b444c4e17305e9b558278e7416ae27a025d2612e50a71d168b",
+  "locale": "de",
+  "entries": [
+    {
+      "node_id": "KQ156506812031647630840642947575815416547",
+      "label": "Koordinatenbezugsystem",
+      "aliases": [
+        "Koordinatenreferenzsystem"
+      ],
+      "definition": "geoinformatisches System",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q161779@2542991729",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ157239694977291113351031362429768971222",
+      "label": "geographischer Identifikator",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q36214810@2561932604",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ165658614698284526066269705721217850951",
+      "label": "gerichtete Kante",
+      "aliases": [
+        "Bogen",
+        "Pfeil",
+        "orientierte Kante"
+      ],
+      "definition": "Verbindung zwischen zwei Knoten in einem gerichteten Graph",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q105225030@2523810507",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173101946045935180579348854320710270216",
+      "label": "Proleptischer Gregorianischer Kalender",
+      "definition": "Erweiterung des Gregorianischen Kalenders auf die Zeit vor seiner Einführung",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ173395436451848457302942472415733786550",
+      "label": "Barrierefreiheit",
+      "aliases": [
+        "Accessibility",
+        "Zugänglichkeit",
+        "barrierefrei",
+        "Behindertengerechtheit",
+        "Behindertengerecht",
+        "Barrierearmut",
+        "barrierefreie Mobilität"
+      ],
+      "definition": "Gestaltung der Umwelt in der Form, dass sie auch von Menschen mit Beeinträchtigungen ohne zusätzliche Hilfen genutzt und wahrgenommen werden können",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q555097@2572526432",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ181531134247086287322749817746717275721",
+      "label": "Flussdichte",
+      "aliases": [
+        "Flußdichte",
+        "Kraftflussdichte"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q51720768@2199443005",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ218489148624960793711629675554484685132",
+      "label": "Abstandsfunktion",
+      "aliases": [
+        "Metrik"
+      ],
+      "definition": "mathematische Funktion",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q865746@2564926739",
+          "wbgetentities-sha256-19559d3998150a0cb585ed29669b29776e31c2891ead1162293d4693722f872f",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ228248033970066182987460979694353753157",
+      "label": "Rechtsgebiet",
+      "aliases": [
+        "Jurisdiktion",
+        "Ratione Loci"
+      ],
+      "definition": "räumlicher Geltungsbereich von bestimmten Rechtsquellen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5982983@2580389832",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ234855337616279871770549922546769619387",
+      "label": "Zeitintervall",
+      "aliases": [
+        "Zeitabstand",
+        "Zeitabschnitt",
+        "Zeitspanne",
+        "Zeitraum",
+        "Zeitphase",
+        "Zeitperiode",
+        "zeitliches Intervall"
+      ],
+      "definition": "mehr oder weniger ausgedehnter Teil der Zeit als Dauer",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q186081@2581555008",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ24062032502022944234360422049807221782",
+      "label": "Geo-Objekt",
+      "aliases": [
+        "räumliche Entität"
+      ],
+      "definition": "etwas, das etwas Raum einnimmt, eine Entität, die in einem Raumbereich enthalten sein kann",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q25404640@2579336758",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ241630423830637919953675236605604868625",
+      "label": "räumliche Relation",
+      "aliases": [
+        "Raumverhältnisse"
+      ],
+      "definition": "gibt an, an welcher Position sich ein Objekt bezüglich eines Referenzobjektes im Raum befindet",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2178623@2573711176",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ261253146322044278157456881344083481527",
+      "label": "Chevauché",
+      "definition": "Familienname",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q42309138@2416975594",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ32927905025346587831956329433479855428",
+      "label": "Auflösungsvermögen",
+      "aliases": [
+        "Beugungsgrenze",
+        "Beugungsbegrenzung"
+      ],
+      "definition": "Unterscheidbarkeit feiner Strukturen",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q740898@2551113811",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+          "sha256:451172affabacd3a83399166638f21066e1aa980dd1b0ff39576b3bcdc5545f5"
+        ]
+      }
+    }
+  ]
+}

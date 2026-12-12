@@ -1,0 +1,667 @@
+{
+  "format": "konstellation.multilingual-read/1.0",
+  "authority": "derived_non_authoritative",
+  "slug": "astronomy",
+  "state_ref": "urn:kristal:astronomy:state",
+  "surface_digest": "sha256:be2d1d22d57ceee374db2a11610c903ccd3eda409b326011f25d7774fd60826d",
+  "locale": "es",
+  "entries": [
+    {
+      "node_id": "KQ104363343319711587239738097476135987669",
+      "label": "enana marrón",
+      "aliases": [
+        "enana cafe",
+        "enana marron",
+        "enanas marrones",
+        "enana café"
+      ],
+      "definition": "objetos subestelares no lo suficientemente masivos, incapaces de mantener reacciones nucleares",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q101600@2577940946",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ115142883960732827656222779764109811063",
+      "label": "estrella compacta",
+      "aliases": [
+        "objeto compacto",
+        "estrella degenerada",
+        "remanente estelar"
+      ],
+      "definition": "refiérese colectivamente a las enanas blancas, estrellas de neutrones, estrellas-Q, estrella de quarks y a las estrellas de preones",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q368442@2540118083",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ119343401914101831058734900394127221690",
+      "label": "nebulosa planetaria",
+      "definition": "nebulosa de emisión consistente en una envoltura brillante en expansión de plasma y gas ionizado",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q13632@2532676995",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ124333696462720394903301043465600018350",
+      "label": "resto de supernova",
+      "aliases": [
+        "remanente de supernova",
+        "SNR",
+        "remanentes de supernova",
+        "supernova remnant",
+        "remanentes de supernovas"
+      ],
+      "definition": "estructura nebulosa que resulta de la gigantesca explosión de una estrella como supernova",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q207436@2561751993",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ130522208611033198894377551592997711188",
+      "label": "nube molecular",
+      "aliases": [
+        "Nubes moleculares"
+      ],
+      "definition": "tipo de nube interestelar",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q272447@2503492437",
+          "wbgetentities-sha256-d861cb6e19261677c7f8405fb9075a7d3d375f2723d389979906d10a6edbf8c2",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ143378121832969218731411692824061017883",
+      "label": "sistema estelar",
+      "definition": "tipo de objeto astronómico de dos o más estrellas que orbitan en torno a un centro de gravedad común",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q595871@2569849633",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ150428044803137743620425757211450473653",
+      "label": "galaxia espiral",
+      "definition": "tipo de galaxia de la secuencia de Hubble",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2488@2576857856",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ158936058540695944997749385696733410890",
+      "label": "cúmulo abierto",
+      "aliases": [
+        "cumulo abierto",
+        "cúmulos abiertos"
+      ],
+      "definition": "grupos de estrellas formados a partir de una misma nube molecular, sin estructura y en general asimétricos",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11387@2532031553",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ196422173629895681928583935614560605119",
+      "label": "agrupación galáctica",
+      "aliases": [
+        "agrupación de las galaxias",
+        "grupo galáctico",
+        "nube de galaxias",
+        "agrupaciones galácticas",
+        "agrupaciones de galaxias",
+        "cúmulo galáctico",
+        "cluster de galaxias",
+        "cúmulo de galaxias",
+        "aglomerado de galaxias",
+        "grupo de galaxias",
+        "agrupacion galactica",
+        "agrupacion de las galaxias",
+        "grupo galactico",
+        "agrupaciones galacticas",
+        "cumulo galactico",
+        "cumulo de galaxias"
+      ],
+      "definition": "superestructura cósmica formada por miles de galaxias",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q204107@2533221163",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ200833883577815927397781324963707677462",
+      "label": "cúmulo globular",
+      "aliases": [
+        "cumulo globular",
+        "cúmulos globulares",
+        "cumulos globulares"
+      ],
+      "definition": "tipo de cúmulo estelar que consiste en una agrupación de cien mil a un millón de estrellas viejas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q11276@2565932244",
+          "wbgetentities-sha256-bf07392cf193cf67f7e37576c70dc4f02b552b12b6101fd3c85585dac8268c48",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ202191276600800710264662264283735170091",
+      "label": "planeta extrasolar",
+      "aliases": [
+        "exoplaneta",
+        "planeta extraterrestre",
+        "planetas extrasolares",
+        "exoplanetas"
+      ],
+      "definition": "planeta que orbita una estrella diferente al sol",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q44559@2560962497",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ20316123998803899201629828970147698675",
+      "label": "objeto subestelar",
+      "definition": "objeto astronómico cuya masa es más pequeña que la masa más pequeña en la que una estrella puede sostener la fusión de hidrógeno",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3132741@2576497383",
+          "wbgetentities-sha256-79e03aa5adee258efac7c1c7be30e296f5733d83db045de2db30d7b7cfd0c46b",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ207310084227606486023151201125654122506",
+      "label": "planeta enano",
+      "aliases": [
+        "planetas enanos"
+      ],
+      "definition": "clase de cuerpos celestes",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2199@2559562235",
+          "wbgetentities-sha256-6e7a41f068a232692501871de687e5e0702605d3453c69b3d30dfef946f5ba41",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ220510956052603884123919325965155018406",
+      "label": "Galaxia irregular",
+      "aliases": [
+        "Irr I",
+        "Irr II"
+      ],
+      "definition": "tipo de galaxia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q190397@2547774597",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ231161610784213639574056746794291346595",
+      "label": "galaxia elíptica",
+      "aliases": [
+        "galaxia eliptica"
+      ],
+      "definition": "tipo de galaxia caracterizada por tener una forma elipsoidal",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q184348@2547774535",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ23131844429204498804508096166022579564",
+      "label": "galaxia espiral barrada",
+      "definition": "tipo de galaxia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2490@2576864814",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ255135649024193623456041485960594861251",
+      "label": "cúmulo estelar",
+      "aliases": [
+        "cúmulo de estrellas",
+        "conglomerado estelar",
+        "cumulo estelar",
+        "cumulo de estrellas"
+      ],
+      "definition": "concentración de estrellas",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q168845@2574116099",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ258531482373017540471880900970342751503",
+      "label": "movimiento propio",
+      "definition": "medida del cambio de la posición de una estrella en el cielo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193223@2578982771",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ265665926569958935171118603250201518861",
+      "label": "estrella de neutrones",
+      "definition": "remanente estelar de estrella supergigante",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q4202@2577941928",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ270845684631673186409934176110952301297",
+      "label": "enana blanca",
+      "definition": "estrella compacta sostenida por presión electrónica de origen cuántico",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5871@2569848876",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ27151873350321515025167129095785795767",
+      "label": "protoestrella",
+      "aliases": [
+        "protoestrellas"
+      ],
+      "definition": "etapa temprana (nube molecular) en el proceso de formación estelar",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q204903@2557847536",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ290345253095083417443516191684165641513",
+      "label": "asteroide",
+      "aliases": [
+        "asteroides"
+      ],
+      "definition": "cuerpo rocoso, carbonáceo o metálico más pequeño que un planeta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q3863@2577943297",
+          "wbgetentities-sha256-20badb83090ff4ba4a6b134edc4435ef5decf8df8b33faf0fe19fdf40a052f7a",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ299237696831749011983207566745268775232",
+      "label": "meteoroide",
+      "definition": "cuerpo menor del Sistema Solar de, aproximadamente, entre 100 µm hasta 50 m de diámetro máximo",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q7012@2556707248",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ308176077627939988558119781360783347646",
+      "label": "astronomía de neutrinos",
+      "aliases": [
+        "Astronomia de neutrinos"
+      ],
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1801478@2555720710",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ308527851796642808929618739735113749162",
+      "label": "astrometría",
+      "aliases": [
+        "Astrometria",
+        "Astrometricas",
+        "Astrométricas"
+      ],
+      "definition": "rama de la astronomía",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q181505@2581556681",
+          "wbgetentities-sha256-36d3c1f0cdc81354d28affab0bfd672e417be9056b156175b1183160d5a52325",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ309363541964216327414080315228732300105",
+      "label": "interferometría",
+      "aliases": [
+        "Interferometria"
+      ],
+      "definition": "técnica que combina luz de diferentes fuentes para obtener una imagen de mayor resolución",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q850283@2574019639",
+          "wbgetentities-sha256-d606052bb71ead634d7b32efd22b10de859112eddf8097abfce3adedc85da47c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ313291207738876866183261793750787465077",
+      "label": "satélite natural",
+      "aliases": [
+        "satélite",
+        "luna",
+        "planeta secundario",
+        "lunas",
+        "satélites naturales",
+        "satelite natural",
+        "satelites naturales"
+      ],
+      "definition": "cuerpo astronómico que orbita alrededor de un planeta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q2537@2581140386",
+          "wbgetentities-sha256-9cb7e59f133c52f1b8d9f3e157def94923313df285f8e252970dd16da0d17036",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ331464737359384536447350186527166609900",
+      "label": "supergigante",
+      "aliases": [
+        "estrella supergigante"
+      ],
+      "definition": "estrella con masa comprendida entre 10 y 50 masas solares y enormes dimensiones",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q193599@2515850352",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ57206346530406773633414367082137285896",
+      "label": "espectroscopia",
+      "aliases": [
+        "Espectroscopía"
+      ],
+      "definition": "estudio de la interacción entre la radiación electromagnética y la materia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q483666@2581575456",
+          "wbgetentities-sha256-9c9c5d9d5d05ae416669dc76d040f7e56e9258b2ba96becdae756361c6467961",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ60169962276871102058277666416970208771",
+      "label": "galaxia activa",
+      "aliases": [
+        "galaxia de nucleo activo",
+        "galaxia de núcleo activo"
+      ],
+      "definition": "región dentro de una galaxia",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q130640765@2486191967",
+          "wbgetentities-sha256-b350677545105a1dad54cecc3c0f957c30197a5cf18c5d73f48f5232432dd9ee",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ66377940590888972273470445034953780737",
+      "label": "calendario gregoriano proléptico",
+      "definition": "extensión del calendario gregoriano a antes de su introducción",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1985727@2539480701",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ69466127723255092431890053591131057619",
+      "label": "grupo de galaxias",
+      "aliases": [
+        "grupo galáctico"
+      ],
+      "definition": "Es una agregación de galaxias que comprende aproximadamente 50 o menos miembros unidos gravitacionalmente.",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q1491746@2544079691",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ77151402542194679760463601638095407163",
+      "label": "galaxia lenticular",
+      "definition": "tipo de galaxia intermedia entre una galaxia elíptica y una galaxia espiral",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q192078@2533840473",
+          "wbgetentities-sha256-45e901282409b1ed12141ff2ef9647331aa6521d94c6e04441b99f58cd57799f",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ82472836537079753248786527006998294712",
+      "label": "objeto transneptuniano",
+      "aliases": [
+        "objeto transneptúnico"
+      ],
+      "definition": "cualquier objeto del Sistema Solar cuya órbita se ubica parcial o totalmente más allá de la órbita del planeta Neptuno",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q6592@2580745138",
+          "wbgetentities-sha256-d70124685b644f5ada567e43e923d37fcef5c78ae32c4d171c8831efb9646486",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ88529032135785296616520893886876412578",
+      "label": "cuerpo planetario",
+      "aliases": [
+        "objeto planetario"
+      ],
+      "definition": "cuerpo secundario en el Sistema Solar que está geológicamente diferenciado o en equilibrio hidrostático y, por lo tanto, tiene una geología similar a un planeta",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q16873378@2544881428",
+          "wbgetentities-sha256-a9a24c109c53536541a726891a33fa53ad58477b83cd0013223410cc75992be0",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    },
+    {
+      "node_id": "KQ95214752780371423447798139493734677959",
+      "label": "estrella gigante",
+      "aliases": [
+        "gigante"
+      ],
+      "definition": "tipo de estrella",
+      "provenance": {
+        "provider": "wikidata",
+        "review_status": "public_source",
+        "source_refs": [
+          "wikidata:Q5875@2556379183",
+          "wbgetentities-sha256-c3a43ed3fcea061e4fc7f0b0de6e5d2ea7a16f890f0c8fea3a314b6e05c3ef4c",
+          "sha256:5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+          "sha256:f14300f3b6722fb7baf6a8da60e90c210046808c1c69cd78e3fe535fb6dd8d79"
+        ]
+      }
+    }
+  ]
+}
