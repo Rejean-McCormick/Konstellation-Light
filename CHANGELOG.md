@@ -49,6 +49,13 @@
 
 # Konstellation Light Standalone — 0.1.0-standalone.1
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+## 2026-12-11 — KU9 private qualification (documentation)
+
+- Private KU1–KU9 reader qualification; 77 semantic and 50 document-only Kristals, ML6 inspector and document search. Documentation of private evidence, not a new software release. [Reference](docs/KU9_PRIVATE_KNOWLEDGE_2026-12-11.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 - Standalone distribution targeted at `C:\mycode\Konstellation\Konstellation-Light`.
 - Reuses sources and bundles from the previously qualified Light prototype (v10 reader and derived navigation builds).
 - Added five Windows `.pyw` entry points, a Python standard-library GUI without pip dependencies.
