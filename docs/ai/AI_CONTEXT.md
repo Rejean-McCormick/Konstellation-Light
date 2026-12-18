@@ -56,3 +56,8 @@ La description ci-dessous est rattachée au `README.md` du snapshot; vérifier l
 ## Compatibilité Framework
 
 S’il y a une dépendance Kristal, lire la révision du Framework et le profil **effectivement adoptés** par ce dépôt. Les nouvelles conventions v11 (identités sémantiques, dictionnaires séparés, provenance) servent de référence lorsque compatibles; **ne pas bloquer** la navigation IA ni imposer la migration de données historiques pour cette seule raison.
+
+
+## Fédération privée — candidate 2026-12-18
+
+[Lecture native fédérée](../FEDERATED_PRIVATE_READ.md) : connecteur en lecture seule des 45 clones Manager/Bootstrap vers une nouvelle génération privée. Le lanceur KU9 qualifié, les sources publiques et les gates C4 restent inchangés. Pas de publication ni d’enrichissement diK implicite.

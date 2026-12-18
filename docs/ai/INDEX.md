@@ -53,3 +53,13 @@
 
 - [`AI_CONTEXT.md`](AI_CONTEXT.md) — workflow et frontières de confiance propres au dépôt.
 - `PROFIL_INGENIERIE.md` — facultatif, mesuré par RepoSurveyor sur le checkout local avec confirmation.
+
+
+## Fédération privée — candidate 2026-12-18
+
+[Lecture native fédérée](../FEDERATED_PRIVATE_READ.md) : connecteur en lecture seule des 45 clones Manager/Bootstrap vers une nouvelle génération privée. Le lanceur KU9 qualifié, les sources publiques et les gates C4 restent inchangés. Pas de publication ni d’enrichissement diK implicite.
+
+
+## Raccordement ML6 / KU9 — candidat
+
+Voir [le parcours de réutilisation exacte](../FEDERATED_ML6_KU9.md). Le Gateway KU9 demeure lié à sa génération scellée; aucune qualification transférée.

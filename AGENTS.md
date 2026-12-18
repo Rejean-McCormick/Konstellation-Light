@@ -25,3 +25,13 @@ Ce fichier est une **proposition de navigation** issue du snapshot du 20 novembr
 <!-- koa-knowledge-update-ku9-20261211:begin -->
 > **KU9 private qualification — 2026-12-11:** Private KU1–KU9 reader qualification; 77 semantic and 50 document-only Kristals, ML6 inspector and document search. [Read the dated qualification record](docs/KU9_PRIVATE_KNOWLEDGE_2026-12-11.md). Reuse qualified generations; do not rebuild or publish automatically. Owner contracts and existing normative instructions retain precedence.
 <!-- koa-knowledge-update-ku9-20261211:end -->
+
+
+## Fédération privée — candidate 2026-12-18
+
+[Lecture native fédérée](docs/FEDERATED_PRIVATE_READ.md) : connecteur en lecture seule des 45 clones Manager/Bootstrap vers une nouvelle génération privée. Le lanceur KU9 qualifié, les sources publiques et les gates C4 restent inchangés. Pas de publication ni d’enrichissement diK implicite.
+
+
+## Raccordement ML6 / KU9 — candidat
+
+Voir [le parcours de réutilisation exacte](docs/FEDERATED_ML6_KU9.md). Le Gateway KU9 demeure lié à sa génération scellée; aucune qualification transférée.

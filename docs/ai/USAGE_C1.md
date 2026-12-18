@@ -55,3 +55,8 @@ Lire le catalogue et le bundle de la révision choisie ; vérifier leurs emprein
 - [docs/REBUILD_LIGHT_ML6.md](../REBUILD_LIGHT_ML6.md)
 - [docs/ARCHITECTURE_CIBLE_DIK_ML6.md](../ARCHITECTURE_CIBLE_DIK_ML6.md)
 - [docs/C4_PUBLICATION_INTAKE.md](../C4_PUBLICATION_INTAKE.md)
+
+
+## Fédération privée — candidate 2026-12-18
+
+[Lecture native fédérée](../FEDERATED_PRIVATE_READ.md) : connecteur en lecture seule des 45 clones Manager/Bootstrap vers une nouvelle génération privée. Le lanceur KU9 qualifié, les sources publiques et les gates C4 restent inchangés. Pas de publication ni d’enrichissement diK implicite.

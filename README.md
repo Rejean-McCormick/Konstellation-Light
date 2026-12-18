@@ -121,3 +121,13 @@ Read **[README_KONSTELLATION_LIGHT_EKOLE_NEXT.md](docs/archive/2026/README_KONST
 
 [Facet integration profile](docs/facet-integration.md) · [Central Facet Design Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition). Documentation Pages is pending approval and deployment; the existing application is unchanged.
 <!-- koa-facet-consumer:end -->
+
+
+## Fédération privée — candidate 2026-12-18
+
+[Lecture native fédérée](docs/FEDERATED_PRIVATE_READ.md) : connecteur en lecture seule des 45 clones Manager/Bootstrap vers une nouvelle génération privée. Le lanceur KU9 qualifié, les sources publiques et les gates C4 restent inchangés. Pas de publication ni d’enrichissement diK implicite.
+
+
+## Raccordement ML6 / KU9 — candidat
+
+Voir [le parcours de réutilisation exacte](docs/FEDERATED_ML6_KU9.md). Le Gateway KU9 demeure lié à sa génération scellée; aucune qualification transférée.
