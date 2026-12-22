@@ -1,3 +1,7 @@
+<!-- current-federation-r9 -->
+> **2026-12-21 — Fédération courante R9 (candidat privé).** Kristal Manager coordonne les 45 dépôts; aucune traduction de documents; aucune publication. [Contrat et procédure R9](docs/FEDERATION_CURRENT_R9.md). Les qualifications et procédures historiques restent circonscrites à leurs générations.
+<!-- /current-federation-r9 -->
+
 <!-- koa-c1-docs-20261207:begin -->
 > **Actualisation opérationnelle — 7 décembre 2026 :** Lecteur statique : aperçu privé ML6 V5/V6/R7, index transversal vérifié, globe + Language.  
 > **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](docs/ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
