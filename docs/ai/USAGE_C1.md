@@ -1,5 +1,9 @@
 # Konstellation-Light — Guide d’utilisation pour les humains et les IA
 
+> **20 décembre 2026 — parcours R7 documentaire privé.** Voir [R7 : présentations ML6](../LIGHT_R7_ML6_PRESENTATIONS.md) et [contrat handoff](../LIGHT_R7_DOCUMENT_HANDOFF.md). La présentation suit la langue de l’interface ; les originaux restent accessibles sur demande. Le lexique prouvé R6 reste indépendant ; les traductions manquantes ne sont pas remplacées silencieusement.
+
+> **20 décembre 2026 — parcours R6 privé (candidat local, non publié).** Voir [R6 : lecture privée, provenance et représentations](../LIGHT_R6_DIK_ML6_LECTURE_PROUVEE.md) avant de reconstruire. Les variantes documentaires, libellés et données typées restent distincts ; la décision de publication relève séparément de C4/KU9.
+
 **État opérationnel local au 7 décembre 2026.** 0.5.2-semantic-presentation-preview (version du snapshot ; vérifier VERSION actif).
 
 Lecteur statique : aperçu privé ML6 V5/V6/R7, index transversal vérifié, globe + Language.
