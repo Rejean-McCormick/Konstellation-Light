@@ -64,3 +64,7 @@ Lire le catalogue et le bundle de la révision choisie ; vérifier leurs emprein
 ## Fédération privée — candidate 2026-12-18
 
 [Lecture native fédérée](../FEDERATED_PRIVATE_READ.md) : connecteur en lecture seule des 45 clones Manager/Bootstrap vers une nouvelle génération privée. Le lanceur KU9 qualifié, les sources publiques et les gates C4 restent inchangés. Pas de publication ni d’enrichissement diK implicite.
+
+## Aperçu local Ekole après R3
+
+La clé de cache inclut chaque script et feuille de style utilisés par le constructeur, ainsi que les ressources optionnelles présentes. Une modification de la source, des modules de langue, des logos ou des styles génère une nouvelle clé. Les anciens dossiers restent en place. La réutilisation vérifie les empreintes du site et de la curation. Déplacer une copie modifiée avant de relancer la génération si nécessaire. Les deux logos facultatifs doivent correspondre aux fichiers locaux fournis et rester sous la limite de 8 Kio chacun. Le contrôle de la démonstration publique C4 reste indépendant de cet aperçu.

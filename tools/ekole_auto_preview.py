@@ -26,7 +26,12 @@ ASSETS = (
     'scripts/build-semantic-preview.mjs',
     'light/src/app.js', 'light/src/graph-core.mjs', 'light/src/profile.mjs', 'light/src/semantic-display.mjs',
     'light/src/index.html', 'light/src/style.css', 'light/src/sw.js',
+    'light/src/exploration-v19.mjs', 'light/src/ui-languages.mjs',
+    'light/src/visual-v17.css', 'light/src/visual-v19.css',
+    'light/src/visual-v20.css', 'light/src/visual-v21.css',
 )
+OPTIONAL_ASSETS = ('light/src/multilingual-read.mjs', 'light/src/assets/logo_k.svg',
+                   'light/src/assets/uckk-logo.svg')
 
 
 def kristal_file(ekole: Path) -> Path:
@@ -185,12 +190,20 @@ def preview_plan(ekole: Path, *, project: Path = ROOT) -> dict:
         raise LightError(ekole_diagnosis(ekole)['message'])
     if source.stat().st_size > 6*1024*1024:
         raise LightError('Kristal trop volumineux (> 6 Mo).')
-    for asset in ASSETS:
-        if not (project / asset).is_file():
+    assets = []
+    for asset in (*ASSETS, *OPTIONAL_ASSETS):
+        path = project / asset
+        if path.is_symlink() or not path.resolve().is_relative_to(project):
+            raise LightError('Ressource non locale : ' + asset)
+        if asset in OPTIONAL_ASSETS and not path.exists():
+            continue
+        assets.append(asset)
+        if not path.is_file():
             raise LightError('Konstellation Light v0.2 incomplet : ' + asset)
     source_hash = _sha(source.read_bytes())
     version = hashlib.sha256(bytes.fromhex(source_hash))
-    for asset in ASSETS:
+    for asset in assets:
+        version.update(asset.encode('utf8')+b'\x00')
         version.update(bytes.fromhex(_sha((project / asset).read_bytes())))
     signature = version.hexdigest()
     root = project / LOCAL_DIR / signature[:24]
@@ -199,7 +212,16 @@ def preview_plan(ekole: Path, *, project: Path = ROOT) -> dict:
             'site':root/'site', 'meta':root/'meta.json'}
 
 
+def _site_snapshot(site: Path) -> dict:
+    if site.is_symlink() or validated_site(site)['revisions'] != 1:
+        raise LightError('Site local incomplet ou non unique')
+    return {file.relative_to(site).as_posix(): _sha(file.read_bytes())
+            for file in site.rglob('*') if file.is_file()}
+
+
 def _check_reuse(plan: dict) -> bool:
+    if any(plan[k].is_symlink() for k in ('root','meta','curation','site')):
+        return False
     if not plan['meta'].is_file() or not plan['curation'].is_file() or not plan['site'].is_dir():
         return False
     try:
@@ -208,7 +230,7 @@ def _check_reuse(plan: dict) -> bool:
                 meta.get('source_sha256')==plan['source_sha256'] and
                 meta.get('curation_sha256')==_sha(plan['curation'].read_bytes()) and
                 meta.get('catalog_sha256')==_sha((plan['site']/'data/catalog.json').read_bytes()) and
-                validated_site(plan['site'])['revisions']==1)
+                meta.get('site_files')==_site_snapshot(plan['site']))
     except (ValueError, OSError, KeyError, TypeError):
         return False
 
@@ -232,8 +254,11 @@ def build_local_preview(ekole: Path, *, project: Path = ROOT, node: str | None =
         _run_node('scripts/build-semantic-preview.mjs',
                   ['--input',str(plan['curation']),'--out',str(plan['site']),'--local','YES'],
                   project=project,node=node)
+        if preview_plan(ekole,project=project)['signature'] != plan['signature']:
+            raise LightError('Sources modifiées pendant la génération, aperçu non réutilisable')
         stats=_stats(plan['site'])
         plan['meta'].write_text(json.dumps({
+            'site_files':_site_snapshot(plan['site']),
             'signature':plan['signature'],'source_sha256':plan['source_sha256'],
             'curation_sha256':_sha(plan['curation'].read_bytes()),
             'catalog_sha256':_sha((plan['site']/'data/catalog.json').read_bytes()),

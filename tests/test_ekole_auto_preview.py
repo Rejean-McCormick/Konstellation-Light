@@ -39,7 +39,9 @@ class OneClickTests(unittest.TestCase):
         self.project.mkdir(parents=True)
         for asset in ('scripts/project-ekole-encyclopedia.mjs','scripts/build-semantic-preview.mjs',
                       'light/src/app.js','light/src/graph-core.mjs', 'light/src/profile.mjs','light/src/semantic-display.mjs','light/src/index.html',
-                      'light/src/style.css','light/src/sw.js'):
+                      'light/src/style.css','light/src/sw.js','light/src/exploration-v19.mjs',
+                      'light/src/ui-languages.mjs','light/src/visual-v17.css','light/src/visual-v19.css',
+                      'light/src/visual-v20.css','light/src/visual-v21.css'):
             dest=self.project/asset
             dest.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(ROOT/asset,dest)
@@ -139,6 +141,30 @@ class OneClickTests(unittest.TestCase):
         self.assertNotEqual(third['site'],p['site'])
         self.assertTrue(p['site'].exists())
         self.assertFalse(third['cached'])
+
+    def test_ui_and_optional_inputs_invalidate_cache(self):
+        signature = lambda: preview_plan(self.ekole,project=self.project)['signature']
+        first = signature()
+        css = self.project/'light/src/visual-v21.css'
+        css.write_bytes(css.read_bytes()+b'/* test */')
+        second = signature()
+        self.assertNotEqual(first,second)
+        language = self.project/'light/src/multilingual-read.mjs'
+        language.write_bytes(b'// local')
+        self.assertNotEqual(second,signature())
+        language.unlink()
+        self.assertEqual(second,signature())
+        css.unlink()
+        with self.assertRaisesRegex(LightError,'visual-v21'):
+            signature()
+
+    def test_modified_reader_is_never_reused(self):
+        result=build_local_preview(self.ekole,project=self.project)
+        reader=result['site']/'app.js'
+        reader.write_bytes(b'// manual edit')
+        with self.assertRaisesRegex(LightError,'modifiée'):
+            build_local_preview(self.ekole,project=self.project)
+        self.assertEqual(reader.read_bytes(),b'// manual edit')
 
     def test_modified_curation_is_never_overwritten(self):
         p=build_local_preview(self.ekole,project=self.project)
