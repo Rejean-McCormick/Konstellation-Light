@@ -13,3 +13,17 @@ Critères d'arrêt : 127/45 exact, six locales, zéro perte de données R9, preu
 
 ## R2 — lecture des exports GitHub
 Les 31 profils absents ne sont pas recréés. Le lecteur passe au Project diK lié au quartet enregistré du graphe R9 si la sélection est non ambiguë; le résolveur valide les schémas et preuves. Le run rapporte séparément les sélections et les refus. Les 46 erreurs de découverte Kristalizer sont traitées en appelant son audit_project sur le quartet validé sans workspace. Candidats hors des ressources HTTP; aucun gain automatique de couverture. Les fichiers R1 exacts sont sauvegardés avant mise à jour.
+
+
+## R3 — sélection des quartets v11 enregistrés
+Les refus R2 sont distingués de l’absence réelle d’une ressource.
+La sélection R2 non ambiguë reste inchangée. Un profil local exact ou
+un quartet complet unique dans la révision du graphe R9 départage
+une sélection seulement quand les quatre contrats sont enregistrés.
+Le Reader ne crée pas de profil et ne choisit pas le dernier
+registre par date. Le résolveur diK reste l’autorité de validation.
+La nouvelle API explicite de Kristalizer reçoit les quatre chemins
+et les identités non résolues; les propositions restent locales,
+non admises et séparées des libellés affichés. Les 50 vues natives,
+les ressources R6 et le lecteur R9 ne sont pas modifiés par ce
+correctif de raccordement. Voir README pour les refus et les tests.

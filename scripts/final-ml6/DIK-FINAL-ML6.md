@@ -7,3 +7,13 @@ Les preuves complètes de la résolution restent dans le run privé de Light. Au
 
 ## R2 — absence de profil authoring dans les exports
 La référence Project est construite en mémoire à partir des quatre Logical Artifacts v11 enregistrés (graphe R9 exact, registre, crosswalk, catalogue). Si un profil commité existe, load_authoring_project conserve la priorité. Le ProjectResolver garde les validations propriétaires et l’ouverture R7 de R1. Aucun contrat ou contrôle diK n’est modifié; aucun profil local ni migration de canon.
+
+
+## R3 — ambiguïtés de sélection
+Les 10 refus de catalogue et 16 refus de registre R2 sont traités
+par la sélection documentée dans Light, avant l'appel à ProjectResolver.
+Le quartet explicite est toujours validé par inspect avec
+LegacyWikidataReader; aucun contrôle de namespace, schéma, identité,
+preuve ou couche n'est désactivé. Le mode Project explicite ne vaut
+ni profil actif, ni qualification, ni admission. diK n'est pas
+modifié. Les générations V5/V6/R7 existantes sont réutilisées.

@@ -22,3 +22,13 @@ Les documents de rôles et de contrats natifs Framework / Authoring Kit V5.21.4�
 - Konstellation-Light/shared/public-knowledge.mjs : sélection du graphe enregistré R9.
 - diK/src/dik/_framework/dictionaries.py : cec0e5181832ce5a1fed9970a6005f847eb88964.
 - diK/src/dik/_framework/schemas/v11 : schémas réellement testés avec ProjectResolver.
+
+
+## R3
+Inspection directe des 77 entrées du rapport réel FINAL-R2-REFUS-DETAILS.json :
+26 refus diK et 51 refus de découverte Kristalizer. Les chemins
+et SHA-256 explicites du rapport montrent les répertoires imbriqués
+de révision, et non une absence générale de fichiers v11.
+Le correctif est vérifié sur le même blob core.py de Kristalizer
+et les mêmes sources diK déjà identifiées plus haut; aucune
+nouvelle source de connaissances ni copie EncyK n'est ajoutée.

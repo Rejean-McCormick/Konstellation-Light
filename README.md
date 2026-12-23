@@ -135,3 +135,41 @@ Read **[README_KONSTELLATION_LIGHT_EKOLE_NEXT.md](docs/archive/2026/README_KONST
 ## Raccordement ML6 / KU9 — candidat
 
 Voir [le parcours de réutilisation exacte](docs/FEDERATED_ML6_KU9.md). Le Gateway KU9 demeure lié à sa génération scellée; aucune qualification transférée.
+
+<!-- current-local-launchers-20261222:begin -->
+
+## Etat operationnel courant - 22 decembre 2026
+
+La federation courante est coordonnee par Kristal Manager.
+45 depots GitHub et 127 Kristals sont raccordes.
+L'audit local des 762 perimetres ML6 est reussi.
+88 558 assertions de graphes sont preservees, sans omission.
+180 artefacts natifs ont ete verifies.
+
+### Demarrage quotidien
+
+- Full : Konstellation.cmd, a la racine du depot.
+- Light : LANCER_LIGHT_LOCAL.cmd, a la racine du depot.
+- Les deux : scripts/DEMARRER-LECTURE-LOCALE.ps1 dans Full.
+
+Full : http://127.0.0.1:4321/
+Light : http://127.0.0.1:65356/
+
+Les lanceurs utilisent la generation locale selectionnee et verifiee.
+Aucune reconstruction ou acquisition automatique au demarrage.
+Les anciens lanceurs de construction et profils C1 restent historiques.
+
+### Limites
+
+La couverture des six langues ne signifie pas que tous les
+libelles semantiques existent dans chacune des langues.
+Les projections reutilisent les ressources diK existantes.
+Aucune traduction automatique de documents.
+
+Trois Kristals restent sans artefact raccorde par le lecteur natif :
+koa-ecosystem, policeops et power-dynamics.
+
+La qualification semantique independante et la publication ne sont
+pas impliquees par le succes de l'audit local.
+
+<!-- current-local-launchers-20261222:end -->

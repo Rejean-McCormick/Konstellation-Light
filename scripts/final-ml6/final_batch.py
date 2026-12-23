@@ -140,7 +140,7 @@ V11_CONTRACTS={'graph':'kristal.v11.semantic-graph','registry':'kristal.v11.iden
                'crosswalk':'kristal.v11.external-crosswalk','catalog':'kristal.v11.dictionary-catalog'}
 V11_TYPES={'graph':'kristal_semantic_graph','registry':'kristal_identity_registry',
            'crosswalk':'kristal_external_crosswalk','catalog':'kristal_dictionary_catalog'}
-def select_project(project,graph_path):
+def select_project(project,graph_path,locals_root=None,slug=None):
     """Bind the actual committed graph and registered v11 companion artifacts.
     A read-only diK Project is not an enabled Kit authoring profile.
     No synthetic files, no selection by strings/labels, no revision merging.
@@ -168,7 +168,7 @@ def select_project(project,graph_path):
         proj=load_authoring_project(project)
         mode='COMMITTED_AUTHORING_PROFILE'
     else:
-        picked={'graph':project/graph_path}
+        eligible_by_role={}
         for role in ('registry','crosswalk','catalog'):
             eligible=[]
             for rel in candidates[role]:
@@ -177,27 +177,57 @@ def select_project(project,graph_path):
                 obj=read(path)
                 if obj.get('schema_version')!='11.0' or obj.get('artifact_type')!=V11_TYPES[role]:continue
                 if role!='crosswalk' and obj.get('namespace_id')!=ns:continue
-                # Crosswalk has no top-level namespace in the owner schema.
-                # Its mappings and KS evidence are validated by diK inspect().
                 if role=='crosswalk' and obj.get('mappings') and not any(
                   (m.get('local_ref') or {}).get('namespace_id')==ns for m in obj['mappings']):continue
                 eligible.append(path)
             need(eligible,'REGISTERED_V11_MISSING_'+role.upper())
-            # Match the graph's registered canonical layout, never silently
-            # select a different variant when more than one is available.
-            sibling=graph_path.rsplit('/',1)[0]+'/'
-            name={'registry':'identity-registry.json','crosswalk':'external-crosswalk.json','catalog':'dictionaries/catalog.json'}[role]
-            exact=project/(sibling+name)
-            if len(eligible)>1:
-                # Standard co-located quartet is the exact documented
-                # Kristalizer fallback. Reject a competing alternative rather
-                # than pick by spelling or registration order elsewhere.
-                if exact not in eligible or role=='catalog' and exact!=eligible[-1]:
-                    raise RuntimeError('REGISTERED_V11_AMBIGUOUS_'+role.upper())
-                picked[role]=exact
-            else:picked[role]=eligible[0]
-        proj=Project(manifest=index,**picked)
+            eligible_by_role[role]=eligible
+        # Preserve the R2 selection where it succeeded.
+        sibling=(project/graph_path).parent
+        names={'registry':'identity-registry.json','crosswalk':'external-crosswalk.json','catalog':'dictionaries/catalog.json'}
+        picked={'graph':project/graph_path}
+        ambiguous=[]
+        for role,eligible in eligible_by_role.items():
+            exact=sibling/names[role]
+            if len(eligible)==1:picked[role]=eligible[0]
+            elif exact in eligible and (role!='catalog' or exact==eligible[-1]):picked[role]=exact
+            else:ambiguous.append(role)
         mode='REGISTERED_V11_QUARTET'
+        if ambiguous:
+            # Recover only an actual local Kit profile whose four named artifacts
+            # match the committed blobs byte for byte. Never create a profile.
+            hits=[]
+            if locals_root and slug:
+                root=checked_path(locals_root)
+                if root.is_dir():
+                    for folder in root.iterdir():
+                        if not folder.is_dir() or folder.name.casefold() not in (slug.casefold(),('Kristal-'+slug).casefold()):continue
+                        try:
+                            local=load_authoring_project(checked_path(folder))
+                            refs={k:checked_path(getattr(local,k)).relative_to(folder).as_posix() for k in V11_CONTRACTS}
+                            if refs['graph']!=graph_path:continue
+                            found={k:checked_path(project/relpath(r)) for k,r in refs.items()}
+                            if not all(found[k].is_file() and refs[k] in candidates[k] and rawhash(found[k])==rawhash(checked_path(getattr(local,k))) for k in V11_CONTRACTS):continue
+                            if not all(found[k] in eligible_by_role[k] for k in eligible_by_role):continue
+                            hits.append(found)
+                        except (OSError,RuntimeError,ValueError,KeyError,TypeError):continue
+            if hits:
+                need(all(x==hits[0] for x in hits),'REGISTERED_V11_AMBIGUOUS_LOCAL_PROFILE')
+                picked=hits[0]
+                mode='EXACT_LOCAL_PROFILE'
+            else:
+                # The graph is pinned by R9. A complete, unique registered
+                # companion set in that *same graph directory* is a coherent
+                # historical revision; a newer/older sibling elsewhere is not.
+                # Catalogue is allowed at the documented dictionaries/ subdir.
+                same_revision={}
+                for role,eligible in eligible_by_role.items():
+                    allowed={sibling,sibling/'dictionaries'} if role=='catalog' else {sibling}
+                    same_revision[role]=[p for p in eligible if p.parent in allowed]
+                need(all(len(v)==1 for v in same_revision.values()),'REGISTERED_V11_AMBIGUOUS_'+ambiguous[0].upper())
+                picked={'graph':project/graph_path,**{k:v[0] for k,v in same_revision.items()}}
+                mode='REGISTERED_GRAPH_REVISION_QUARTET'
+        proj=Project(manifest=index,**picked)
     need(proj.graph==project/graph_path,'Selected graph differs from R9')
     for role in V11_CONTRACTS:
         path=checked_path(getattr(proj,role))
@@ -224,7 +254,7 @@ def coverage(bundle,prior,additions=None):
             result[l][k+'_not_in_direct_or_en_sidecars']+=len(universe-direct-fallback)
     return result
 
-def candidate_cells(report,bundle,prior,graph_digest,catalog_digest):
+def candidate_cells(report,bundle,prior,graph_digest,catalog_digest,proposal_ids=None):
     need(report.get('publication_authorized') is False and report.get('locales')==list(LANGS),'Invalid owner batch')
     need(report['graph_sha256'].removeprefix('sha256:')==graph_digest and report['catalog_sha256'].removeprefix('sha256:')==catalog_digest,'Resolver graph/catalog digest mismatch')
     n={x['id'] for x in bundle['nodes'] if x.get('kind')=='notion' and not x.get('technical_identifier') and KID.fullmatch(x['id'])}
@@ -243,7 +273,9 @@ def candidate_cells(report,bundle,prior,graph_digest,catalog_digest):
             stats[l]['representation_not_name']+=1;continue
         if r.get('status') not in ('resolved','OBSERVED_LABEL') or r.get('effective_locale')!=l or r.get('fallback') is True:
             stats[l]['no_new_exact']+=1
-            if not r.get('mapping_id'):stats[l]['no_accepted_mapping']+=1
+            if not r.get('mapping_id'):
+                stats[l]['no_accepted_mapping']+=1
+                if proposal_ids is not None:proposal_ids.add(sid)
             continue
         if not valid_term(r.get('term')):stats[l]['unsafe_or_technical']+=1;continue
         if r.get('source_kind') not in ('KRISTAL_CATALOG','DIK_OPERATIONAL_V5','WIKIDATA_V6_MIRROR','DIK_R7_INTERNAL_ATTESTED'):
@@ -336,7 +368,7 @@ def build(a):
     for rel in original:
         dst=site/rel;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(site0/rel,dst);claim(dst,original[rel])
     index={'format':'light.final-additive/1','publication_authorized':False,'members':{}}
-    summary={'format':'light.final-batch-report/1','publication_authorized':False,'semantic_authority':False,'qualification':'NOT_EVALUATED','r9_inventory_sha256':'sha256:'+AUDITED,'repositories':45,'kristals':127,'scopes':762,'document_translation':'DISABLED','scopes_checked':0,'native':{},'by_locale':{l:collections.Counter() for l in LANGS},'native_counts':collections.Counter(),'lexical_refused':{},'source_resources':{},'browser_review_required':True,'sidecar_coverage_before':{l:collections.Counter() for l in LANGS},'sidecar_coverage_after':{l:collections.Counter() for l in LANGS},'coverage_note':'Sidecar records only; excludes R6 display decisions, not a count of unnamed concepts.','project_selection':{},'kristalizer_proposals':{},'kristalizer_counts':{}}
+    summary={'format':'light.final-batch-report/1','publication_authorized':False,'semantic_authority':False,'qualification':'NOT_EVALUATED','r9_inventory_sha256':'sha256:'+AUDITED,'repositories':45,'kristals':127,'scopes':762,'document_translation':'DISABLED','scopes_checked':0,'native':{},'by_locale':{l:collections.Counter() for l in LANGS},'native_counts':collections.Counter(),'lexical_refused':{},'source_resources':{},'browser_review_required':True,'sidecar_coverage_before':{l:collections.Counter() for l in LANGS},'sidecar_coverage_after':{l:collections.Counter() for l in LANGS},'coverage_note':'Sidecar records only; excludes R6 display decisions, not a count of unnamed concepts.','project_selection':{},'selection_refused_codes':{},'kristalizer_proposals':{},'kristalizer_counts':{}}
     count_sem=count_other=0
     with contextlib.ExitStack() as stack:
         coll=stack.enter_context(Collection(checked_path(a.v6))) if a.v6 else None
@@ -368,8 +400,9 @@ def build(a):
                     for l in LANGS:summary['sidecar_coverage_before'][l].update(baseline[l])
                     final_coverage=baseline
                     try:
-                        proj,selection=select_project(project,bundle['knowledge']['graph_path'])
+                        proj,selection=select_project(project,bundle['knowledge']['graph_path'],a.locals_root,s)
                         summary['project_selection'][s]=selection
+                        write(private/(s+'-selected-quartet.json'),{**proposal_binding(proj,project,bound),'selection':selection})
                         need(proj.graph.relative_to(project).as_posix()==bundle['knowledge']['graph_path'],'Selected authoring graph differs from R9')
                         graph=read(proj.graph)
                         need({x['id'] for x in bundle['nodes'] if x['kind']=='notion'}==set(graph['entities']),'Graph node set differs from audited projection')
@@ -381,7 +414,8 @@ def build(a):
                         resolver=ProjectResolver(proj,coll,list(LANGS),operational=v5)
                         report=resolver.batch()
                         if r7:report=r7(report,resolver)
-                        additions,counts=candidate_cells(report,bundle,prior,rawhash(proj.graph),rawhash(proj.catalog))
+                        proposal_ids=set()
+                        additions,counts=candidate_cells(report,bundle,prior,rawhash(proj.graph),rawhash(proj.catalog),proposal_ids)
                         if any(additions[l]['entries'] or additions[l]['relations'] for l in LANGS):
                             write(private/(s+'-resolution.json'),report)
                         locs={}
@@ -392,7 +426,7 @@ def build(a):
                                 locs[l]=put_resource(site,files,'final-lexical',{'format':'light.final-lexical/1',**bound,'locale':l,'base_sidecar_sha256':row['localizations'][l]['sha256'],**d})
                         if locs:index['members'][s]={'lexical':locs}
                         final_coverage=coverage(bundle,prior,additions)
-                        if a.propose_missing and any(counts[l]['no_accepted_mapping'] for l in LANGS):
+                        if a.propose_missing and proposal_ids:
                             # Separate optional forensic/proposal phase. No workspace
                             # discovery, no admission, no effect on completed diK status.
                             dest=private/'KRISTALIZER-PROPOSALS'/s
@@ -400,13 +434,13 @@ def build(a):
                             log=private/(s+'-kristalizer.log')
                             bind=private/(s+'-proposal-binding.json')
                             try:
-                                write(bind,proposal_binding(proj,project,bound))
+                                write(bind,{**proposal_binding(proj,project,bound),'target_ids':sorted(proposal_ids)})
                                 print(f'  KRISTALIZER {s}: bounded analysis ({a.proposal_timeout}s max)',flush=True)
                                 with log.open('xb') as f:
                                     try:
                                         code=subprocess.run([sys.executable,'-B',str(Path(__file__).parent/'proposal_worker.py'),
                                             '--project',str(project),'--binding',str(bind),'--output',str(dest),
-                                            '--index',a.compact,'--kristalizer',a.kristalizer],
+                                            '--index',a.compact,'--kristalizer',a.kristalizer,'--owner-core',a.owner_core],
                                             stdout=f,stderr=subprocess.STDOUT,timeout=a.proposal_timeout).returncode
                                     except subprocess.TimeoutExpired:code=-1
                                 if code==0:
@@ -422,7 +456,15 @@ def build(a):
                             print('  KRISTALIZER '+s+': '+summary['kristalizer_proposals'][s],flush=True)
                     except Exception as exc:
                         # Preserve the exact audited R9 representation; local detail is not shared.
-                        write(private/(s+'-refusal.json'),{'type':type(exc).__name__,'message':str(exc)})
+                        detail={'type':type(exc).__name__,'message':str(exc)}
+                        if re.fullmatch(r'REGISTERED_V11_[A-Z_]+',str(exc)):
+                            summary['selection_refused_codes'][s]=str(exc)
+                            detail['graph_path']=bundle['knowledge']['graph_path']
+                            rows=read(project/'canon/state.index.json')['canonical_artifacts']
+                            detail['registered_v11']=[{'role':role,'path':r['path'],'sha256':rawhash(project/relpath(r['path']))}
+                                for r in rows for role,cid in V11_CONTRACTS.items()
+                                if (r.get('logical_contract') or {}).get('id')==cid and (project/relpath(r['path'])).is_file()]
+                        write(private/(s+'-refusal.json'),detail)
                         summary['lexical_refused'][s]=type(exc).__name__
                     for l in LANGS:summary['sidecar_coverage_after'][l].update(final_coverage[l])
                 elif bundle['view_kind']=='derived-hosting-navigation':
@@ -462,6 +504,13 @@ def build(a):
     app=app.replace('async function fetchLocalization(','async function finalR9FetchLocalization(',1).replace('function render() {','function finalR9Render() {',1)
     extra=(Path(__file__).parent/'reader-hook.js').read_text('utf-8').replace('__FINAL_INDEX__',json.dumps(indexd,separators=(',',':')))
     app=app+'\n'+extra+'\n'
+    # Concept-first navigation: only presentation bytes are replaced.
+    from light_patch import patch_app, patch_helpers
+    helper=site/'exploration-v19.mjs'
+    helper.write_bytes(patch_helpers(helper.read_text('utf-8')).encode('utf-8'))
+    files['exploration-v19.mjs']={'bytes':helper.stat().st_size,'sha256':'sha256:'+rawhash(helper)}
+    subprocess.run([a.node,'--check',str(helper)],check=True)
+    app=patch_app(app,True)
     (site/'app.js').write_bytes(app.encode('utf-8'))
     files['app.js']={'bytes':(site/'app.js').stat().st_size,'sha256':'sha256:'+rawhash(site/'app.js')}
     subprocess.run([a.node,'--input-type=module','--check'],input=app.encode(),check=True)
@@ -485,12 +534,12 @@ def build(a):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('manager','light','dik','clones','r9','out','node'):p.add_argument('--'+k,required=True)
-    for k in ('v5','v6','r7','kristalizer','compact','locals-root'):p.add_argument('--'+k)
+    for k in ('v5','v6','r7','kristalizer','compact','locals-root','owner-core'):p.add_argument('--'+k)
     p.add_argument('--propose-missing',action='store_true')
     p.add_argument('--proposal-timeout',type=int,default=120)
     a=p.parse_args()
     if not 10<=a.proposal_timeout<=3600:p.error('proposal-timeout must be 10..3600 seconds')
-    if a.propose_missing and (not a.kristalizer or not a.compact or not (Path(a.kristalizer)/'kristalizer.py').is_file() or not Path(a.compact).is_file()):p.error('Provide the existing Kristalizer and compact index for proposals')
+    if a.propose_missing and (not a.kristalizer or not a.compact or not a.owner_core or not Path(a.owner_core).is_file() or not (Path(a.kristalizer)/'kristalizer.py').is_file() or not Path(a.compact).is_file()):p.error('Provide the existing Kristalizer and compact index for proposals')
     try:build(a)
     except Exception as exc:
         import traceback

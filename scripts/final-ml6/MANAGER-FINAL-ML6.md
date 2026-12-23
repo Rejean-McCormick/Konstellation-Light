@@ -9,3 +9,12 @@ Les éventuels candidats Kristalizer issus de l’analyse propriétaire restent 
 
 ## R2 — sources hébergées, pas des workspaces
 Les exports GitHub ne garantissent pas les deux manifestes de travail. Manager reste coordinateur des versions et des digests, sans créer d’enveloppe. Kristalizer utilise son audit_project et EncyIndex sur le quartet exact de l’export; les candidats du run Skope présent, s’il est commité, restent non admis. Les rapports natifs et leurs 50 vues restent indépendants.
+
+
+## R3
+Un profil de travail local existant peut uniquement servir à
+retrouver un ensemble exact de quatre références déjà enregistrées
+dans le commit et vérifiées par SHA-256. Aucune activation ni
+copie de manifeste; Manager ne devient pas producteur sémantique
+et n'a pas besoin d'un dépôt kristal-public. Les 45 clones et les
+127 membres restent inchangés.
