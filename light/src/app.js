@@ -282,7 +282,8 @@ async function loadPack(entry) {
     const safeString=(value,max)=>typeof value==='string'&&value.length<=max;
     const sourceDigest=s=>typeof s==='string'&&/^sha256:[a-f0-9]{64}$/.test(s);
     if (!r || r.format!=='konstellation.light-reading/1.0' ||
-        r.status!=='source-public-documents-unqualified'||r.semantic_assertions_created!==0||
+        !(r.status==='source-public-documents-unqualified'||(r.status==='source-private-documents-unqualified'&&
+          state.catalog?.federation_topology==='singleton-v2'&&state.catalog?.audience==='local-private'&&state.catalog?.publication_authorized===false&&location.hostname==='127.0.0.1'))||r.semantic_assertions_created!==0||
         !safeString(r.intro,420)||!Array.isArray(r.topics)||r.topics.length>10||
         !Array.isArray(r.documents)||r.documents.length>48||
         !Number.isSafeInteger(r.scanned_files)||r.scanned_files!==r.documents.length||

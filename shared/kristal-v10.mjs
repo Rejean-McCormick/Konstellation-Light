@@ -74,13 +74,13 @@ function sortedUniqueFiles(rows) {
   }
   return items;
 }
-export function verifyCollectionIndex(index) {
+export function verifyCollectionIndex(index, {allowPrivateLimited=false}={}) {
   requireValid(isObject(index) && index.format === FORMATS.index && Array.isArray(index.kristals), 'Index GitHub v10 invalide.');
   requireValid(index.count === index.kristals.length && DIGEST.test(index.index_digest), 'Compteurs/digest de l’index v10 invalides.');
   const seen = new Set(), refs = new Set(); let last = null;
   for (const row of index.kristals) {
     requireValid(isObject(row) && safeSlug(row.slug) && row.path === `kristals/${row.slug}` &&
-      row.entrypoint === `${row.path}/AI_START_HERE.md` && typeof row.title === 'string' && row.title.length > 0 &&
+      (row.entrypoint === `${row.path}/AI_START_HERE.md` || (allowPrivateLimited && row.entrypoint === `${row.path}/README.md`)) && typeof row.title === 'string' && row.title.length > 0 &&
       typeof row.state_ref === 'string' && row.state_ref.length > 0 && sameCommitment(row.state_logical_commitment, row.state_logical_commitment) &&
       DIGEST.test(row.surface_digest) && ['file_count', 'total_bytes', 'materialization_object_count'].every((k) => Number.isSafeInteger(row[k]) && row[k] >= 0),
       'Entrée d’index v10 invalide.');
@@ -94,15 +94,15 @@ export function verifyCollectionIndex(index) {
 }
 export function listGithubKristals(config, base) {
   const root = path.resolve(base, config.directory || '.');
-  const index = verifyCollectionIndex(jsonAt(root, 'kristals/index.json'));
+  const index = verifyCollectionIndex(jsonAt(root, 'kristals/index.json'), {allowPrivateLimited:config.allowPrivateLimited===true});
   return index.kristals.map((row) => ({
     id: row.slug, label: row.title, available: true, domainDirectory: row.path,
     stateRef: row.state_ref, stateCommitment: row.state_logical_commitment.digest,
   }));
 }
-function verifyManifest(sync, slug, expectedIndexEntry) {
+function verifyManifest(sync, slug, expectedIndexEntry, limited=false) {
   requireValid(isObject(sync) && sync.format === FORMATS.sync && sync.slug === slug &&
-    sync.target_root === `kristals/${slug}` && sync.entrypoint === 'AI_START_HERE.md' &&
+    sync.target_root === `kristals/${slug}` && sync.entrypoint === (limited?'README.md':'AI_START_HERE.md') &&
     typeof sync.state_ref === 'string' && sync.state_ref.length > 0 && commitmentOk(sync.state_logical_commitment) &&
     DIGEST.test(sync.surface_digest) && isObject(sync.policy) &&
     ['derived_read_surface', 'sync_is_not_publication', 'activation_is_separate', 'materialization_blobs_are_not_implicitly_copied'].every((k) => sync.policy[k] === true),
@@ -112,8 +112,13 @@ function verifyManifest(sync, slug, expectedIndexEntry) {
     Number.isSafeInteger(sync.materialization_object_count) && sync.materialization_object_count >= 0,
     'Statistiques des fichiers v10 incohérentes.');
   requireValid(!files.has('.kristal/sync-manifest.json'), 'Le manifeste de synchronisation ne peut pas être auto-référencé.');
-  for (const needed of ['AI_MANIFEST.json', 'AI_START_HERE.md', 'ai/INDEX.json', 'state/state-snapshot.json'])
-    requireValid(files.has(needed), `Ressource v10 requise absente du manifeste : ${needed}`);
+  if (limited) {
+    requireValid(sync.read_surface_format==='kristal.github-private-read-surface/1.0' && files.has('README.md') && [...files.values()].filter(x=>x.role==='state_snapshot').length===1 &&
+      ![...files.keys()].some(p=>p.startsWith('ai/')||p.startsWith('AI_')) && sync.materialization_object_count===0, 'Surface privée limitée invalide.');
+  } else {
+    for (const needed of ['AI_MANIFEST.json', 'AI_START_HERE.md', 'ai/INDEX.json', 'state/state-snapshot.json'])
+      requireValid(files.has(needed), `Ressource v10 requise absente du manifeste : ${needed}`);
+  }
   if (expectedIndexEntry) requireValid(expectedIndexEntry.state_ref === sync.state_ref &&
     sameCommitment(expectedIndexEntry.state_logical_commitment, sync.state_logical_commitment) &&
     expectedIndexEntry.surface_digest === sync.surface_digest && expectedIndexEntry.file_count === sync.file_count &&
@@ -158,9 +163,9 @@ function declaredAiReadTarget(name, entries, root, prefix) {
   safePath(root, `${prefix}/${dir}`, { file: false });
   return true;
 }
-function projectionDigest(sync, index) {
+function projectionDigest(sync, index, limited=false) {
   return hashJson({
-    format: 'kristal.github-read-surface/1.0', slug: sync.slug,
+    format: limited?'kristal.github-private-read-surface/1.0':'kristal.github-read-surface/1.0', slug: sync.slug,
     state_ref: sync.state_ref, state_logical_commitment: sync.state_logical_commitment,
     entrypoint: sync.entrypoint,
     files: sync.files.map((row) => ({ path: row.path, role: row.role, size: row.size, sha256: row.sha256 })),
@@ -171,17 +176,28 @@ export function inspectGithubKristal(config, base) {
   const root = path.resolve(base, config.directory || '.');
   const slug = config.kristal;
   requireValid(safeSlug(slug), 'Slug Kristal v10 requis.');
-  const collection = verifyCollectionIndex(jsonAt(root, 'kristals/index.json'));
+  const collection = verifyCollectionIndex(jsonAt(root, 'kristals/index.json'), {allowPrivateLimited:config.allowPrivateLimited===true});
   const row = collection.kristals.find((x) => x.slug === slug);
   requireValid(row, `Kristal absent de l'index : ${slug}`);
   const prefix = `kristals/${slug}`;
   const sync = jsonAt(root, `${prefix}/.kristal/sync-manifest.json`);
-  const files = verifyManifest(sync, slug, row);
+  const limited=row.entrypoint===`${prefix}/README.md`;
+  requireValid(!limited || config.allowPrivateLimited===true,'Lecture privée limitée non autorisée.');
+  const files = verifyManifest(sync, slug, row, limited);
   const maxFiles = config.maxFiles ?? 4096;
   const maxBytes = config.maxBytes ?? 128 * 1024 * 1024;
   requireValid(Number.isSafeInteger(maxFiles) && maxFiles > 0 && Number.isSafeInteger(maxBytes) && maxBytes > 0,
     'Budgets v10 invalides.');
   verifyFiles(root, prefix, files, maxFiles, maxBytes);
+  if (limited) {
+    const statePath=[...files.values()].find(x=>x.role==='state_snapshot').path;
+    const state=jsonAt(root,`${prefix}/${statePath}`);
+    requireValid(state.artifact_type==='kristal_state_snapshot' && state.schema_version==='9.0' && state.state_ref===sync.state_ref &&
+      sameCommitment(state.logical_commitment,sync.state_logical_commitment) && Array.isArray(state.members), 'État privé limité non lié au manifeste.');
+    requireValid(projectionDigest(sync,{},true)===sync.surface_digest,'Empreinte de surface privée incorrecte.');
+    return {slug,title:sync.title,sync,state,files:[...files.values()],privateLimited:true,
+      checks:{byteDigestsVerified:true,syncAndIndexConsistent:true,semanticCommitmentVerified:false,signaturesVerified:false,publicationVerified:false,activationVerified:false}};
+  }
   const aiManifest = jsonAt(root, `${prefix}/AI_MANIFEST.json`);
   const aiIndex = jsonAt(root, `${prefix}/ai/INDEX.json`);
   const state = jsonAt(root, `${prefix}/state/state-snapshot.json`);
