@@ -10,6 +10,8 @@ HEX=re.compile(r'(?:sha256:)?[a-f0-9]{64}\Z')
 KID=re.compile(r'K[QP][1-9][0-9]*\Z')
 TECH=re.compile(r'(?:K?[QPAS][0-9]+|urn:[^ ]+|https?://[^ ]+|[0-9]+|sha256:[0-9a-f]+)\Z',re.I)
 MAX_FILE=128*1024**2
+GRAPH_MODE='SEMANTIC_PROJECTION'
+NATIVE_MODE='DOCUMENT_INVENTORY_NO_SEMANTIC_PROJECTION'
 def need(ok,msg):
     if not ok: raise RuntimeError(msg)
 def sha(b): return 'sha256:'+hashlib.sha256(b).hexdigest()
@@ -69,11 +71,51 @@ def locate_candidate(run):
     site,files=next(iter(unique.values()))
     for k,d in files.items():claim(site/k,d)
     return site,files
+
+def sealed_json(path, digest):
+    path=checked_path(path)
+    need(path.is_file() and path.stat().st_size<=16*1024**2,'Invalid sealed JSON file: '+path.name)
+    raw=path.read_bytes()
+    need(sha(raw)==digest,'Seal mismatch: '+path.name)
+    return json.loads(raw)
+
+def locate_current_candidate(run, receipt_sha256, registry, registry_sha256):
+    receipt=sealed_json(run/'FINISH-RECEIPT.json',receipt_sha256)
+    need(receipt.get('format')=='light.finish-r9/1' and receipt.get('status')=='PRIVATE_CURRENT_CANDIDATE'
+         and all(receipt.get(k) is False for k in ('publication_authorized','semantic_authority','gateway_candidate'))
+         and receipt.get('registry_digest')==registry['registry_digest'] and receipt.get('r9_registry_sha256')==registry_sha256
+         and all(receipt.get(k)==v for k,v in {'repositories':45,'kristals':127,'scopes':762,'semantic':77,'documentary':50,'proofs':462}.items())
+         and receipt.get('document_translation')=='DISABLED' and receipt.get('prior_C4')=='REFUSED'
+         and receipt.get('C4')=='NOT_RUN_PRIVATE_ONLY','Current FINISH receipt does not match the verified registry or reader profile')
+    inventory=sealed_json(run/'SITE-INVENTORY.json',receipt.get('inventory_sha256'))
+    need(inventory.get('format')=='konstellation.light-private-site-inventory/1.0','Invalid current FINISH inventory')
+    files=normalized_inventory(inventory)
+    site=checked_path(run/'private-site')
+
+    coverage=sealed_json(run/'COVERAGE-762.json',receipt.get('coverage_sha256'))
+    members={slug for host in registry['repositories'].values() for slug in host['members']}
+    need(len(members)==127 and coverage.get('publication_authorized') is False and isinstance(coverage.get('rows'),list)
+         and len(coverage['rows'])==762,'Private FINISH coverage required')
+    scopes={}
+    for row in coverage['rows']:
+        key=(row['slug'],row['locale']);mode=row['mode'];source=row.get('scope_source')
+        need(key[0] in members and key[1] in LANGS and key not in scopes and mode in (GRAPH_MODE,NATIVE_MODE)
+             and (source is None or (source=='CURRENT_NATIVE_REBUILT' and mode==NATIVE_MODE)),'Unexpected FINISH coverage scope')
+        scopes[key]=(mode,source)
+    scope_modes={slug:scopes[slug,LANGS[0]] for slug in members}
+    need(all(scopes[slug,locale]==scope_modes[slug] for slug in members for locale in LANGS),
+         'FINISH coverage mode differs across locales')
+    need(sum(mode==GRAPH_MODE for mode,_ in scope_modes.values())==77
+         and sum(source=='CURRENT_NATIVE_REBUILT' for _,source in scope_modes.values())==receipt.get('documentary_scopes_refreshed'),
+         'FINISH coverage totals differ')
+    for rel,d in files.items():claim(site/rel,d)
+    return site,files,receipt,{slug:mode for slug,(mode,_) in scope_modes.items()}
+
 def descriptor(site,files,d,kind):
     rel=d['path'];need(re.fullmatch('data/'+kind+r'-[a-f0-9]{64}\.json',rel) and rel in files and files[rel]=={k:d[k] for k in ('sha256','bytes')} and rel.endswith(d['sha256'][7:]+'.json'),'Descriptor not in seal')
     return read(site/rel)
 def git_env():
-    env=dict(os.environ,GIT_OPTIONAL_LOCKS='0',GIT_TERMINAL_PROMPT='0')
+    env=dict(os.environ,GIT_OPTIONAL_LOCKS='0',GIT_TERMINAL_PROMPT='0',GIT_NO_LAZY_FETCH='1',GIT_NO_REPLACE_OBJECTS='1')
     for k in list(env):
         if k.startswith('GIT_CONFIG_') or k in ('GIT_DIR','GIT_WORK_TREE','GIT_COMMON_DIR','GIT_INDEX_FILE','GIT_OBJECT_DIRECTORY','GIT_ALTERNATE_OBJECT_DIRECTORIES','GIT_NAMESPACE'):env.pop(k,None)
     return env
@@ -345,18 +387,36 @@ def build(a):
     need(all(p.is_dir() for p in (manager,light,dik,clones,run)),'Tool or input absent')
     need(not out.exists() and all(not out.is_relative_to(p) and not p.is_relative_to(out) for p in (manager,light,dik,clones,run)),'New disjoint output required')
     need(not any((p/'.git').exists() for p in (out,*out.parents)),'Output inside Git refused')
-    site0,original=locate_candidate(run)
+    sys.path[:0]=[str(manager),str(dik/'src')]
+    from kristal_manager import github_federation as fed
+    registry_arg=getattr(a,'registry',None)
+    receipt_sha256=getattr(a,'r9_receipt_sha256',None)
+    need(bool(registry_arg)==bool(receipt_sha256),'Current FINISH requires --registry and --r9-receipt-sha256 together')
+    registry=None;receipt=None
+    if registry_arg:
+        from kristal_manager import current_federation as current
+        registry_path=checked_path(registry_arg)
+        need(not registry_path.is_relative_to(out),'Output overlaps registry')
+        registry_sha256='sha256:'+rawhash(registry_path)
+        os.environ['GIT_NO_LAZY_FETCH']='1'
+        os.environ['GIT_NO_REPLACE_OBJECTS']='1'
+        registry=current.verify(clones,registry_path)
+        site0,original,receipt,mode_by_slug=locate_current_candidate(run,receipt_sha256,registry,registry_sha256)
+    else:
+        site0,original=locate_candidate(run)
     catalog=read(site0/'data/catalog.json')
     need(catalog.get('format')=='konstellation.light-catalog/1.0' and catalog.get('publication_authorized') is False and len(catalog['entries'])==127,'Invalid R9 catalog')
     entries={r['slug']:r for r in catalog['entries']};need(len(entries)==127 and all(SLUG.fullmatch(s) for s in entries),'Invalid scope')
-    sys.path[:0]=[str(manager),str(dik/'src')]
-    from kristal_manager import github_federation as fed
     from kristal_manager.content_catalog import inspect_content
     from dik.wikidata_v6 import Collection,ProjectResolver
     from dik.operational_v5 import OperationalDictionary
     hosts={};members={}
-    for name in sorted(fed.REPOS):
+    for name in sorted(registry['repositories'] if registry else fed.REPOS):
         p,head=fed._checkout(clones,name);rows,trees=fed._committed(p,head);hosts[name]=(p,head)
+        if registry:
+            registered=registry['repositories'][name]
+            need(head==registered['commit'] and trees=={s:m['tree'] for s,m in registered['members'].items()},
+                 'Clone no longer matches verified registry: '+name)
         for s,r in rows.items():
             need(s not in members and s in entries,'Unexpected hosted member')
             e=entries[s]
@@ -369,6 +429,10 @@ def build(a):
         dst=site/rel;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(site0/rel,dst);claim(dst,original[rel])
     index={'format':'light.final-additive/1','publication_authorized':False,'members':{}}
     summary={'format':'light.final-batch-report/1','publication_authorized':False,'semantic_authority':False,'qualification':'NOT_EVALUATED','r9_inventory_sha256':'sha256:'+AUDITED,'repositories':45,'kristals':127,'scopes':762,'document_translation':'DISABLED','scopes_checked':0,'native':{},'by_locale':{l:collections.Counter() for l in LANGS},'native_counts':collections.Counter(),'lexical_refused':{},'source_resources':{},'browser_review_required':True,'sidecar_coverage_before':{l:collections.Counter() for l in LANGS},'sidecar_coverage_after':{l:collections.Counter() for l in LANGS},'coverage_note':'Sidecar records only; excludes R6 display decisions, not a count of unnamed concepts.','project_selection':{},'selection_refused_codes':{},'kristalizer_proposals':{},'kristalizer_counts':{}}
+    if receipt:
+        summary.update(registry_digest=registry['registry_digest'],registry_sha256=registry_sha256,
+                       r9_inventory_sha256=receipt['inventory_sha256'],r9_receipt_sha256=receipt_sha256,
+                       r9_coverage_sha256=receipt['coverage_sha256'],documentary_scopes_refreshed=receipt['documentary_scopes_refreshed'])
     count_sem=count_other=0
     with contextlib.ExitStack() as stack:
         coll=stack.enter_context(Collection(checked_path(a.v6))) if a.v6 else None
@@ -384,6 +448,12 @@ def build(a):
             p,head,host=members[s]
             bundle=descriptor(site0,original,row,'pack')
             need(bundle['slug']==s and bundle['revision']==head and bundle['state_ref']==row['state_ref'] and bundle['surface_digest']==row['surface_digest'] and bundle.get('semantic_authority') is False,'Pack identity mismatch')
+            if registry:
+                source=bundle.get('source') or {}
+                need(source.get('repository')=='https://github.com/'+registry['repositories'][host]['repository']
+                     and source.get('commit')==head,'Pack does not identify the verified source: '+s)
+                mode={'derived-public-knowledge':GRAPH_MODE,'derived-hosting-navigation':NATIVE_MODE}
+                need(mode.get(bundle['view_kind'])==mode_by_slug[s],'Pack differs from sealed FINISH coverage: '+s)
             bound={'slug':s,'revision':head,'state_ref':row['state_ref'],'surface_digest':row['surface_digest'],'pack_sha256':row['sha256'],'publication_authorized':False}
             print(f'FINAL {i}/127 {s}',flush=True)
             with tempfile.TemporaryDirectory(prefix='source-',dir=out) as tmp:
@@ -495,6 +565,8 @@ def build(a):
             summary['scopes_checked']+=6
     need((count_sem,count_other)==(77,50),'Unexpected audited source split')
     for name,(p,h) in hosts.items():need(git(p,'rev-parse','HEAD').decode().strip()==h,'Clone advanced during batch')
+    if registry:
+        need('sha256:'+rawhash(checked_path(registry_path))==registry_sha256,'Registry bytes changed during batch')
     for rel,rec in original.items():claim(site0/rel,rec);claim(site/rel,rec)
     # Only the new candidate app and HTML are adapted; every original data byte stays as audited.
     indexd=put_resource(site,files,'final-index',index)
@@ -535,9 +607,13 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('manager','light','dik','clones','r9','out','node'):p.add_argument('--'+k,required=True)
     for k in ('v5','v6','r7','kristalizer','compact','locals-root','owner-core'):p.add_argument('--'+k)
+    p.add_argument('--registry',help='Manager-verified registry for a new FINISH generation')
+    p.add_argument('--r9-receipt-sha256',help='sha256: digest of the new FINISH-RECEIPT.json')
     p.add_argument('--propose-missing',action='store_true')
     p.add_argument('--proposal-timeout',type=int,default=120)
     a=p.parse_args()
+    if bool(a.registry)!=bool(a.r9_receipt_sha256):p.error('--registry and --r9-receipt-sha256 must be used together')
+    if a.r9_receipt_sha256 and not re.fullmatch(r'sha256:[a-f0-9]{64}',a.r9_receipt_sha256):p.error('Invalid FINISH receipt digest')
     if not 10<=a.proposal_timeout<=3600:p.error('proposal-timeout must be 10..3600 seconds')
     if a.propose_missing and (not a.kristalizer or not a.compact or not a.owner_core or not Path(a.owner_core).is_file() or not (Path(a.kristalizer)/'kristalizer.py').is_file() or not Path(a.compact).is_file()):p.error('Provide the existing Kristalizer and compact index for proposals')
     try:build(a)

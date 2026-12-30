@@ -50,6 +50,48 @@ hook=(Path(__file__).parent/'reader-hook.js').read_text('utf-8').replace('__FINA
 subprocess.run([node,'--input-type=module','--check'],input=hook.encode(),check=True)
 print('PASS 762 synthetic scopes; actual Manager observer fixture; digest, scope, fallback, technical/typed refusal; additive JS syntax.')
 
+def test_current_finish_admission():
+    registry_sha256='sha256:'+'b'*64
+    slugs=[f'fixture-{i}' for i in range(127)]
+    registry={'registry_digest':'sha256:'+'a'*64,'repositories':{'fixture':{'members':dict.fromkeys(slugs)}}}
+    rows=[{'slug':slug,'locale':locale,'mode':GRAPH_MODE if i<77 else NATIVE_MODE}
+          for i,slug in enumerate(slugs) for locale in LANGS]
+    for row in rows[-6:]:row['scope_source']='CURRENT_NATIVE_REBUILT'
+    with tempfile.TemporaryDirectory() as t:
+        run=Path(t);site=run/'private-site';site.mkdir()
+        files={}
+        for i in range(1000):
+            file=f'fixture-{i}.json';raw=encoded({'fixture':i})
+            (site/file).write_bytes(raw);files[file]={'sha256':sha(raw),'bytes':len(raw)}
+        inventory=run/'SITE-INVENTORY.json';coverage=run/'COVERAGE-762.json';receipt=run/'FINISH-RECEIPT.json'
+        write(inventory,{'format':'konstellation.light-private-site-inventory/1.0','publication_authorized':False,'files':files})
+        write(coverage,{'publication_authorized':False,'rows':rows})
+        finish={'format':'light.finish-r9/1','status':'PRIVATE_CURRENT_CANDIDATE','publication_authorized':False,
+                'semantic_authority':False,'gateway_candidate':False,'registry_digest':registry['registry_digest'],
+                'r9_registry_sha256':registry_sha256,'repositories':45,'kristals':127,'scopes':762,'semantic':77,
+                'documentary':50,'proofs':462,'document_translation':'DISABLED','prior_C4':'REFUSED',
+                'C4':'NOT_RUN_PRIVATE_ONLY','inventory_sha256':'sha256:'+rawhash(inventory),
+                'coverage_sha256':'sha256:'+rawhash(coverage),'documentary_scopes_refreshed':1}
+        write(receipt,finish)
+        admit=lambda:locate_current_candidate(run,'sha256:'+rawhash(receipt),registry,registry_sha256)
+        checked_site,checked_files,checked_receipt,modes=admit()
+        assert checked_site==site and checked_files==files and checked_receipt==finish
+        assert modes[slugs[0]]==GRAPH_MODE and modes[slugs[-1]]==NATIVE_MODE
+        check_fail(lambda:locate_current_candidate(run,'sha256:'+'f'*64,registry,registry_sha256))
+        check_fail(lambda:locate_current_candidate(run,'sha256:'+rawhash(receipt),registry,'sha256:'+'f'*64))
+        stock_coverage=coverage.read_bytes()
+        rows[-1]=rows[-2]
+        coverage.write_bytes(encoded({'publication_authorized':False,'rows':rows}))
+        check_fail(admit)
+        receipt.write_bytes(encoded({**finish,'coverage_sha256':'sha256:'+rawhash(coverage)}))
+        check_fail(admit)
+        coverage.write_bytes(stock_coverage);receipt.write_bytes(encoded(finish))
+        (site/'fixture-0.json').write_bytes(encoded({'fixture':-1}))
+        check_fail(admit)
+    print('PASS current FINISH admission: receipt/registry binding, missing or duplicate coverage, and modified resource refusal.')
+
+test_current_finish_admission()
+
 # R1 regression: exercise the installed diK R7 open_book contract, not a
 # connection double. Only the generation receipts and lookup payload are fixtures.
 def test_r7_binding(dik_root):

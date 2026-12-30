@@ -48,7 +48,7 @@ def run(a):
         ext.write_json(stage/'FEDERATION-SOURCES.json',{'format':ext.FORMAT,'visibility':'private-local','publication_authorized':False,
           'qualification':'NOT_EVALUATED','registry_digest':doc['registry_digest'],'remote_verified':doc['remote_checked'],'repositories':hosts,'kristals':127,'git_bytes':budget['bytes'],'git_files':budget['files']})
         ext.write_json(stage/'NATIVE-CONTRACTS.json',{'format':'light.declared-native-contracts/1','publication_authorized':False,'members':contracts})
-        subprocess.run(['node',str(ROOT/'scripts/build-federated-light.mjs'),str(stage)],check=True)
+        subprocess.run([a.node,str(ROOT/'scripts/build-federated-light.mjs'),str(stage)],check=True)
         need(current.verify(a.clones,a.registry)==doc,'Registry changed during build')
         shutil.rmtree(sources)
         need(not out.exists(),'Output appeared')
@@ -58,6 +58,7 @@ def run(a):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('manager','clones','registry','out'):p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--node',default='node',help='Node.js executable (default: node from PATH)')
     a=p.parse_args()
     try:run(a);return 0
     except Exception as e:print('STOP: '+str(e),file=sys.stderr);return 2

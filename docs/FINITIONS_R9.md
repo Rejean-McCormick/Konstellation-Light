@@ -51,6 +51,24 @@ R7 du 20/21 décembre 2026) et lit les HEAD locaux de la fédération.
 Un changement d'état, de contenu, de provenance ou de commit demande une
 nouvelle capture R9 / une production sémantique appropriée, jamais un rebinding
 supposé. Les scripts sont installables dans `scripts/finish-r9`, sans commit.
+
+Pour une nouvelle génération privée XKore, transmettre le registre Manager
+vérifié et l'empreinte SHA-256 de ses octets à la finition. `R9_RUN` contient
+le dossier `CURRENT-LIGHT` produit par le [raccordement R9](FEDERATION_CURRENT_R9.md)
+avec `--refresh-documentary`.
+
+```powershell
+node scripts/finish-r9/finish.mjs $R9Run $R7Run $Clones $Output --current $Registry $RegistrySha256
+```
+
+`$RegistrySha256` est au format `sha256:<64 caractères hexadécimaux minuscules>`.
+La finition vérifie la provenance Manager des 127 packs, les HEAD locaux
+des 45 dépôts, les 462 preuves R6 et les cibles de l'index transversal.
+Le reçu `FINISH-RECEIPT.json` lie le registre, l'inventaire de site et les 762
+périmètres à leurs empreintes. Pour préparer la génération finale, employer
+`final_batch.py` avec ce nouveau run, le même registre et l'empreinte du reçu
+comme décrit dans le [guide ML6 final](../scripts/final-ml6/LIGHT-FINAL-ML6.md).
+Le run historique reste accessible par son invocation d'origine.
 La référence de lecteur R6 incluse est une entrée de reconstruction, pas le
 lecteur servi. Le lecteur produit est débarrassé du moteur documentaire R3/R7.
 Le port 0 sélectionne automatiquement un port libre. Le serveur est strictement

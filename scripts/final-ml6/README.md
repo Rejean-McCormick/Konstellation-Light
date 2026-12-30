@@ -18,6 +18,20 @@ Décompresser l'archive dans un nouveau dossier hors Git et lancer INSTALLER-FIN
 -Install met à jour les scripts et trois notes documentaires dans les dépôts Light, Manager, diK, et, avec -ProposeMissing, le petit correctif API et la note Kristalizer, avec sauvegardes des fichiers R1/R2 exacts et du core propriétaire, sans remplacement divergent ni commit.
 -ProposeMissing appelle uniquement le lecteur d’analyse propriétaire Kristalizer pour les seules identités KQ/KP effectivement dépourvues de correspondance acceptée dans les cellules de lecture, sans refaire les recherches des identités résolues. -ProposalTimeout borne chaque processus (120 s par défaut); la progression affiche le nom et le statut de chaque analyse. Cette option ne réduit pas automatiquement les manques. Aucun stage, build, publish, activate, ni changement des 45 dépôts. Pas de parcours complet du dump ni réindexation. Sans cette option la lecture diK reste indépendante.
 
+## Construire le candidat à partir de la fédération courante
+
+`final_batch.py` accepte une nouvelle génération privée issue de Finition R9. Utiliser le registre Manager de cette génération et l’empreinte du `FINISH-RECEIPT.json` émis par la construction courante. Fournir les chemins locaux vérifiés des ressources diK. L’exemple utilise les trois ressources existantes. V5 ou V6 suffit, et R7 requiert V6.
+
+```powershell
+$Receipt = Join-Path $FreshFinishRun 'FINISH-RECEIPT.json'
+$ReceiptSha = 'sha256:' + (Get-FileHash -LiteralPath $Receipt -Algorithm SHA256).Hash.ToLowerInvariant()
+python -B scripts/final-ml6/final_batch.py --manager $Manager --light $Light --dik $DiKRoot `
+    --clones $Clones --r9 $FreshFinishRun --out $NewFinalRun --node $Node `
+    --registry $Registry --r9-receipt-sha256 $ReceiptSha --v5 $V5Db --v6 $V6Collection --r7 $R7Db
+```
+
+Le lot vérifie la fédération locale via Manager, le registre et l’inventaire scellés par le reçu, puis les 762 combinaisons Kristal/langue et la liaison des packs aux commits. `SUMMARY.json` conserve les empreintes du registre, du reçu de finition, de son inventaire et de sa couverture, ainsi que le nombre de Kristals documentaires reconstruits. La génération finale reste privée. Le parcours de l’installateur historique continue d’exiger son inventaire R9 d’origine.
+
 ## Sorties
 - private-site/ : candidat séparé, base R9 conservée, ajout lecteur + ressources adressées par SHA-256.
 - FINAL-INVENTORY.json : reçu de transport local (pas une preuve C4).

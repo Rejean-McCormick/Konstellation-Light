@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {build,H,sameScope} from './finish.mjs';
+import {canRefreshDocumentary} from '../project-current-ml6.mjs';
 import {LANGS} from './reference/r6-policy.mjs';
 import {validateProof,composeLocale,formatRepresentation} from './reference/r6-reader.mjs';
 import {patchReader} from './patch-reader.mjs';
@@ -22,7 +23,7 @@ try{
  for(let i=0;i<127;i++){
   const slug=i===0?'governance':i===77?'accounting':'test-'+i,scope={slug,state_ref:'urn:test:'+slug,surface_digest:D},sem=i<77;
   const base={format:'konstellation.light-navigation/1.0',semantic_authority:false,...scope,title:slug,view_kind:sem?'derived-public-knowledge':'derived-hosting-navigation',nodes:sem?[{id:'KQ1',kind:'notion',label:'KQ1'},{id:'KQ2',kind:'notion',label:'KQ2'},{id:'KQ3',kind:'notion',label:'KQ3'}]:[],edges:sem?[{from:'KQ1',to:'KQ2',relation:'KP1'}]:[],reading:{documents:[]},relation_labels:{}};
-  const prev={...base,revision:'old',source:{commit:'old'}},next={...base,revision:'current',source:{commit:'current'}};
+  const prev={...base,revision:'old',source:{commit:'old'}},next={...base,revision:'current',source:{commit:'current',repository:'https://github.com/fixture/fixture'}};
   assert(sameScope(prev,next));assert(!sameScope(prev,{...next,edges:[{relation:'KP4'}]}));
   const a={...scope,revision:'old',...resource(s7,I6,'pack',prev),localizations:{},r6_proofs:{}},b={...scope,revision:'current',...resource(s9,I9,'pack',next),localizations:{}};
   if(sem)for(const l of LANGS){
@@ -36,9 +37,12 @@ try{
   oldRows.push(a);newRows.push(b);
  }
  // Synthetic reference targets are rebound to CURRENT pack digests and revisions.
- const idx={format:'light.private-shared-references/1',publication_authorized:false,semantic_authority:false,groups:[{reference:'Q1',targets:newRows.slice(0,2).map(r=>({slug:r.slug,revision:r.revision,pack_sha256:r.sha256,id:'KQ1',namespace:r.slug,graph_sha256:G,crosswalk_sha256:C}))}]};
+ const references=rows=>({format:'light.private-shared-references/1',publication_authorized:false,semantic_authority:false,index_digest:D,
+  groups:[{reference:'Q1',targets:rows.slice(0,2).map(r=>({slug:r.slug,revision:r.revision,pack_sha256:r.sha256,id:'KQ1',namespace:r.slug,graph_sha256:G,crosswalk_sha256:C}))}]});
+ const idx=references(newRows);
  const ncat=cat(newRows);ncat.lexical_source='fixture-current-r9';delete ncat.federated_private;ncat.c1_shared_references=resource(s9,I9,'c1-references',idx);
  const oc=cat(oldRows);oc.r6_typed_candidate=true;oc.r7_document_candidate=true;
+ oc.c1_shared_references=resource(s7,I6,'c1-references',references(oldRows));
  for(const f of fs.readdirSync(path.join(here,'reference')))file(s7,I6,f,fs.readFileSync(path.join(here,'reference',f)));
  file(s7,I6,'index.html',Buffer.from('<!doctype html><html><head><title>Fixture</title></head><body>HTTP fixture only</body></html>'));
  // Reference R6 original catalog and R7 catalogue differ; R7 translation source is never copied.
@@ -63,6 +67,35 @@ try{
  const app=patchReader(fs.readFileSync(path.join(here,'reference/app.js'),'utf8'));assert(!/projectCandidateReading|R3_DOCUMENTS|r7-doc/.test(app));assert(app.includes("details.addEventListener('toggle'"));
  for(const l of LANGS){for(const k of messageKeys())assert.equal(typeof uiText(l,k),'string',k+'/'+l);assert(localizedTitle(l,'accounting','Accounting','Comptabilité'))}
  const http=spawnSync(process.execPath,[path.join(here,'check-http.mjs'),out],{encoding:'utf8',timeout:120000,windowsHide:true});assert.equal(http.status,0,http.stderr);console.log(http.stdout);
- fs.appendFileSync(path.join(s9,newRows[0].path),'tampered');assert.throws(()=>build({...args,out:path.join(tmp,'bad')}),/Digest mismatch/);assert(!fs.existsSync(path.join(tmp,'bad')));
- console.log('PASS: 127 scopes / 762 languages (synthetic), R6 proof reuse with current revisions, exact sidecars, typed-not-name, no translation, tamper refusal.');
+
+ const documentary=newRows[77],priorDoc=JSON.parse(fs.readFileSync(path.join(s7,oldRows[77].path)));
+ const currentDoc={...JSON.parse(fs.readFileSync(path.join(s9,documentary.path))),surface_digest:G,reading:{documents:[{path:'current.md'}]}};
+ assert(canRefreshDocumentary(priorDoc,currentDoc,oldRows[77],documentary));
+ assert(!canRefreshDocumentary(priorDoc,{...currentDoc,view_kind:'derived-public-knowledge'},oldRows[77],documentary));
+ assert(!canRefreshDocumentary(priorDoc,currentDoc,{...oldRows[77],r6_proofs:{en:{}}},documentary));
+ assert(!canRefreshDocumentary(priorDoc,{...currentDoc,state_ref:'urn:other'},oldRows[77],documentary));
+ fs.unlinkSync(path.join(s9,documentary.path));
+ delete I9[documentary.path];
+ Object.assign(documentary,{surface_digest:G,...resource(s9,I9,'pack',currentDoc)});
+ file(s9,I9,'data/catalog.json',J(ncat));
+ write(path.join(cur,'SITE-INVENTORY.json'),inventory(I9));
+ const members=newRows.map(({slug,state_ref,surface_digest})=>({slug,state_ref,surface_digest,tree:'a'.repeat(40)}));
+ const host={repository:'fixture/fixture',commit:'current',index_digest:D};
+ const registry=path.join(tmp,'registry.json');
+ const registryPin=write(registry,{format:'koa.manager.current-federation/1',publication_authorized:false,registry_digest:G,repositories:{
+  fixture:{...host,members:Object.fromEntries(members.map(({slug,...member})=>[slug,member]))}}});
+ write(path.join(cur,'FEDERATION-SOURCES.json'),{format:'konstellation.light-private-federation-sources/1.0',visibility:'private-local',publication_authorized:false,registry_digest:G,kristals:127,repositories:[{name:'fixture',...host,members}]});
+ write(path.join(cur,'CURRENT-READING-REPORT.json'),{format:'light.current-reading-report/1',status:'PRIVATE_CURRENT_CANDIDATE',publication_authorized:false,
+  registry_digest:G,source_catalog_sha256:oldCatHash,exact_scope_count:126,documentary_scopes_refreshed:1,reference_status:'EXACT_GRAPH_REBOUND',C4:'REFUSED'});
+ const fresh={...args,out:path.join(tmp,'refreshed'),current:{file:registry,pin:registryPin},fixture:{...args.fixture,repos:1}};
+ assert.throws(()=>build({...fresh,current:{...fresh.current,pin:D}}),/Digest mismatch/);
+ const refreshed=build(fresh),coverage=fs.readFileSync(path.join(fresh.out,'COVERAGE-762.json'));
+ assert.equal(refreshed.r9_registry_sha256,registryPin);
+ assert.equal(refreshed.coverage_sha256,H(coverage));
+ assert.equal(refreshed.documentary_scopes_refreshed,1);
+ assert.equal(JSON.parse(coverage).rows.filter(row=>row.scope_source==='CURRENT_NATIVE_REBUILT'&&row.slug==='accounting').length,6);
+ assert.equal(JSON.parse(fs.readFileSync(path.join(fresh.out,'private-site',documentary.path))).reading.documents[0].path,'current.md');
+
+ fs.appendFileSync(path.join(s9,newRows[0].path),'tampered');assert.throws(()=>build({...fresh,out:path.join(tmp,'bad')}),/Digest mismatch/);assert(!fs.existsSync(path.join(tmp,'bad')));
+ console.log('PASS: 127 Kristals / 762 scopes (synthetic), exact R6 proof reuse, verified documentary refresh, preserved reference targets, tamper refusal.');
 }finally{fs.rmSync(tmp,{recursive:true,force:true});}

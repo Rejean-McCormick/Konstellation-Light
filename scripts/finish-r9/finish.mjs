@@ -8,6 +8,8 @@ import {LANGS,DIG} from './reference/r6-policy.mjs';
 import {validateProof,composeLocale,relationCellAllowed} from './reference/r6-reader.mjs';
 import {validateLocalization,localizationMap,relationLocalizationMap} from './reference/multilingual-read.mjs';
 import {patchReader} from './patch-reader.mjs';
+import {adaptRefs} from '../bind-federated-ml6.mjs';
+import {canRefreshDocumentary} from '../project-current-ml6.mjs';
 const HERE=path.dirname(fileURLToPath(import.meta.url));
 export const H=b=>'sha256:'+createHash('sha256').update(b).digest('hex');
 const JSONB=x=>Buffer.from(JSON.stringify(x,null,2)+'\n');
@@ -83,8 +85,28 @@ function indexCheck(index,rows,bundles){
   for(const t of g.targets){const r=rows.get(t.slug),b=bundles.get(t.slug);must(r&&r.revision===t.revision&&r.sha256===t.pack_sha256&&!slugs.has(t.slug)&&b.nodes.some(n=>n.id===t.id&&n.kind==='notion'&&!n.technical_identifier)&&DIG.test(t.graph_sha256)&&DIG.test(t.crosswalk_sha256)&&typeof t.namespace==='string'&&t.namespace,'Invalid reference target');slugs.add(t.slug)}
  }
 }
+function federationMembers(registry,source,exp){
+ must(registry.format==='koa.manager.current-federation/1'&&registry.publication_authorized===false&&DIG.test(registry.registry_digest),'Current Manager registry required');
+ const hosts=new Set(),members=new Map(),repos=registry.repositories;
+ must(source.format==='konstellation.light-private-federation-sources/1.0'&&source.visibility==='private-local'&&source.publication_authorized===false&&
+   source.registry_digest===registry.registry_digest&&source.kristals===exp.kristals&&
+   Object.keys(repos).length===exp.repos&&source.repositories.length===exp.repos,'R9 source does not match Manager registry');
+ for(const host of source.repositories){
+  const expected=repos[host.name];
+  must(expected&&!hosts.has(host.name)&&['repository','commit','index_digest'].every(k=>host[k]===expected[k])&&
+    host.members.length===Object.keys(expected.members).length,'R9 host differs from Manager registry');
+  hosts.add(host.name);
+  for(const member of host.members){
+   const registered=expected.members[member.slug];
+   must(registered&&!members.has(member.slug)&&['tree','state_ref','surface_digest'].every(k=>member[k]===registered[k]),'R9 member differs from Manager registry');
+   members.set(member.slug,{...registered,commit:host.commit,repository:'https://github.com/'+host.repository});
+  }
+ }
+ must(members.size===exp.kristals,'R9 registry membership differs');
+ return members;
+}
 const EXPECTED={oldCat:'sha256:822cd689c83185b8c2933a2796bfb5a41951bf5a394e5aeb409929e9053c0041',registry:'sha256:b65a7b7a390271820dee5ce5d490fd84935b8f987ab20555d9ddc7be02fa6f4b',kristals:127,semantic:77,exact:88216,exceptions:4112,proofs:462,repos:45};
-export function build({r9,r7,clones,out,fixture=null}){
+export function build({r9,r7,clones,out,current=null,fixture=null}){
  const exp=fixture||EXPECTED;
  [r9,r7,clones,out]=[r9,r7,clones,out].map(p=>path.resolve(p));
  must(!fs.existsSync(out)&&[r9,r7,clones,HERE].every(p=>!within(p,out)&&!within(out,p)),'Fresh isolated output required');
@@ -92,9 +114,14 @@ export function build({r9,r7,clones,out,fixture=null}){
  const cur=path.join(r9,'CURRENT-LIGHT'),old=path.join(r7,'PRIVATE-STATIC-CANDIDATE');
  const ccat=requireFile([path.join(cur,'private-site','data/catalog.json'),path.join(cur,'data/catalog.json')]),cs=path.dirname(path.dirname(ccat)),os=path.join(old,'private-site');
  const reportFile=requireFile([path.join(cur,'CURRENT-READING-REPORT.json'),path.join(r9,'CURRENT-READING-REPORT.json')]),report=read(reportFile);
- must(report.format==='light.current-reading-report/1'&&report.status==='PRIVATE_CURRENT_CANDIDATE'&&report.publication_authorized===false&&report.registry_digest===exp.registry&&report.source_catalog_sha256===exp.oldCat&&report.exact_scope_count===exp.kristals&&report.reference_status==='EXACT_REBOUND'&&report.C4==='REFUSED','R9 exact private report required');
- const registryFile=path.join(r9,'CURRENT-REGISTRY.json'),registry=read(registryFile);
- must(registry.registry_digest===exp.registry,'Current registry digest differs');
+ const registryFile=current?path.resolve(current.file):path.join(r9,'CURRENT-REGISTRY.json');
+ const registryBytes=current?sealed(registryFile,current.pin):raw(registryFile),registry=JSON.parse(registryBytes);
+ const registryDigest=current?registry.registry_digest:exp.registry;
+ must(registry.registry_digest===registryDigest,'Current registry digest differs');
+ must(report.format==='light.current-reading-report/1'&&report.status==='PRIVATE_CURRENT_CANDIDATE'&&report.publication_authorized===false&&
+   report.registry_digest===registryDigest&&report.source_catalog_sha256===exp.oldCat&&report.C4==='REFUSED','R9 exact private report required');
+ if(!current)must(report.exact_scope_count===exp.kristals&&report.reference_status==='EXACT_REBOUND','R9 exact private report required');
+ const registered=current?federationMembers(registry,read(path.join(cur,'FEDERATION-SOURCES.json')),exp):null;
  const ciFile=requireFile([path.join(cur,'SITE-INVENTORY.json'),path.join(r9,'SITE-INVENTORY.json')]),ci=read(ciFile);
  verify(cs,ci);
  const r7receipt=read(path.join(old,'R7-RECEIPT.json'));
@@ -110,14 +137,25 @@ export function build({r9,r7,clones,out,fixture=null}){
  const oldcat=JSON.parse(sealed(path.join(os,'data/catalog.json'),exp.oldCat)),cat=JSON.parse(sealed(ccat,ci.files['data/catalog.json'].sha256));
  const A=rowMap(oldcat),B=rowMap(cat);must(A.size===exp.kristals&&B.size===A.size&&[...A.keys()].every(k=>B.has(k)),'Fleet membership differs');
  must(oldcat.lexical_source==='dik-private-local-candidates-v1'&&oldcat.federated_private===true&&oldcat.r4_lexical_candidate===true&&oldcat.r6_typed_candidate===true&&cat.publication_authorized===false,'Historical private lexical mode required'); console.log('R9 catalogue metadata (view only): '+JSON.stringify({lexical_source:cat.lexical_source??null,federated_private:cat.federated_private??null,publication_authorized:cat.publication_authorized}));
- const staged=new Map(),bundles=new Map(),gitSource=fixture?null:sourceVerifier(clones),coverage=[];
+ const staged=new Map(),bundles=new Map(),exactBundles=new Map(),gitSource=fixture?null:sourceVerifier(clones),coverage=[];
+ let documentaryRefreshed=0;
  let counts={semantic:0,documentary:0,exact:0,exceptions:0,proofs:0,missingSourcePrefix:0};
  const add=(rel,bytes)=>{must(publicPattern.test(rel)&&!staged.has(rel),'Unsafe/duplicate final resource: '+rel);staged.set(rel,bytes)};
  const addRes=(site,inv,d,kind)=>{const x=res(site,inv,d,kind);if(!staged.has(d.path))add(d.path,sealed(path.join(site,d.path),d.sha256));return x};
  for(const [slug,row] of B){
   must(/^[a-z0-9][a-z0-9-]{0,99}$/.test(slug),'Invalid slug');
   const prior=A.get(slug),base=addRes(cs,ci,row,'pack'),prev=res(os,oi,prior,'pack');
-  must(sameScope(base,prev)&&['slug','revision','state_ref','surface_digest'].every(k=>row[k]===base[k]&&prior[k]===prev[k]),'Scope changed: '+slug);
+  must(['slug','revision','state_ref','surface_digest'].every(k=>row[k]===base[k]&&prior[k]===prev[k]),'Pack descriptor differs: '+slug);
+  const match=sameScope(base,prev);
+  const rebuilt=!match&&current&&canRefreshDocumentary(prev,base,prior,row);
+  must(match||rebuilt,'Scope changed: '+slug);
+  if(match)exactBundles.set(slug,base);
+  if(rebuilt)documentaryRefreshed++;
+  if(registered){
+   const member=registered.get(slug);
+   must(member&&row.revision===member.commit&&base.source?.commit===member.commit&&base.source?.repository===member.repository&&
+     ['state_ref','surface_digest'].every(k=>row[k]===member[k]),'Pack does not match Manager registry: '+slug);
+  }
   must(base.semantic_authority===false,'Non-derived pack refused');
   bundles.set(slug,base);must(eq(row.localizations||{},prior.localizations||{}),'Lexical descriptors changed: '+slug);
   row.finish_source_prefix=gitSource?gitSource.check(base):'kristals/'+slug+'/';
@@ -137,14 +175,22 @@ export function build({r9,r7,clones,out,fixture=null}){
     coverage.push({slug,locale:lang,mode:'SEMANTIC_PROJECTION',exact:h.exact,exceptions:h.exceptions,named:[...x.nodes.values()].filter(v=>v.label).length,relations:x.relations.size,typed:[...h.proof.rows.values()].filter(v=>v.mode==='STRUCTURED'||v.mode==='DISPLAY_ONLY'||v.mode==='AUTHORIZED_FALLBACK').length});}
   }else{
    must(!Object.keys(row.localizations||{}).length&&!Object.keys(prior.r6_proofs||{}).length,'Nonsemantic lexical resource unexpected');
-   counts.documentary++;for(const lang of LANGS)coverage.push({slug,locale:lang,mode:'DOCUMENT_INVENTORY_NO_SEMANTIC_PROJECTION'});
+   counts.documentary++;for(const lang of LANGS)coverage.push({slug,locale:lang,mode:'DOCUMENT_INVENTORY_NO_SEMANTIC_PROJECTION',
+     ...(rebuilt?{scope_source:'CURRENT_NATIVE_REBUILT'}:{})});
   }
   if((counts.semantic+counts.documentary)%10===0)console.log('Verified scopes: '+(counts.semantic+counts.documentary)+'/'+exp.kristals);
  }
  for(const k of ['semantic','exact','exceptions','proofs'])must(counts[k]===exp[k],'Fleet count differs: '+k+' '+counts[k]);
  must(counts.semantic+counts.documentary===exp.kristals&&coverage.length===6*exp.kristals,'Fleet coverage mismatch');
  if(gitSource)must(gitSource.repos.size===exp.repos,'Expected 45 federated repositories');
- const idx=cat.c1_shared_references;must(idx,'R9 reference index missing');indexCheck(addRes(cs,ci,idx,'c1-references'),B,bundles);
+ const idx=cat.c1_shared_references;must(idx,'R9 reference index missing');
+ const references=addRes(cs,ci,idx,'c1-references');indexCheck(references,B,bundles);
+ if(current){
+  must(report.exact_scope_count===exactBundles.size&&report.documentary_scopes_refreshed===documentaryRefreshed&&
+    report.reference_status===(documentaryRefreshed?'EXACT_GRAPH_REBOUND':'EXACT_REBOUND'),'R9 scope report differs');
+  const priorReferences=res(os,oi,oldcat.c1_shared_references,'c1-references');
+  must(eq(references,adaptRefs(priorReferences,A,B,exactBundles)),'R9 references differ from exact graph scopes');
+ }
  for(const [f,d] of Object.entries(i6.files))if(!f.startsWith('data/')&&!['app.js','sw.js'].includes(f))add(f,sealed(path.join(os,f),d.sha256));
  add('app.js',Buffer.from(patchReader(raw(path.join(HERE,'reference/app.js')).toString('utf8'))));
  delete cat.r7_document_candidate;delete cat.r7_document_projection;delete cat.c1_document_candidate;
@@ -153,10 +199,17 @@ export function build({r9,r7,clones,out,fixture=null}){
  fs.mkdirSync(out,{recursive:true});const site=path.join(out,'private-site'),files={};
  for(const [f,b] of staged){put(path.join(site,f),b);files[f]={sha256:H(b),bytes:b.length}}
  const inv={format:'konstellation.light-private-site-inventory/1.0',publication_authorized:false,files};verify(site,inv);
- const output={format:'light.finish-r9/1',status:'PRIVATE_CURRENT_CANDIDATE',publication_authorized:false,semantic_authority:false,gateway_candidate:false,registry_digest:exp.registry,kristals:exp.kristals,scopes:coverage.length,...counts,repositories:gitSource?.repos.size??0,document_translation:'DISABLED',native_activation:'NOT_EVALUATED',qualification:'NOT_EVALUATED',C4:'NOT_RUN_PRIVATE_ONLY',prior_C4:'REFUSED',browser_review_required:true,inventory_sha256:H(JSONB(inv)),r9_report_sha256:H(raw(reportFile)),r9_registry_sha256:H(raw(registryFile)),r9_catalog_sha256:H(raw(ccat)),r6_receipt_sha256:r7receipt.r6_receipt_sha256};
- write(path.join(out,'SITE-INVENTORY.json'),inv);write(path.join(out,'FINISH-RECEIPT.json'),output);write(path.join(out,'COVERAGE-762.json'),{publication_authorized:false,rows:coverage});
+ const coverageReport={publication_authorized:false,rows:coverage};
+ const output={format:'light.finish-r9/1',status:'PRIVATE_CURRENT_CANDIDATE',publication_authorized:false,semantic_authority:false,gateway_candidate:false,registry_digest:registryDigest,kristals:exp.kristals,scopes:coverage.length,...counts,repositories:gitSource?.repos.size??0,document_translation:'DISABLED',native_activation:'NOT_EVALUATED',qualification:'NOT_EVALUATED',C4:'NOT_RUN_PRIVATE_ONLY',prior_C4:'REFUSED',browser_review_required:true,inventory_sha256:H(JSONB(inv)),r9_report_sha256:H(raw(reportFile)),r9_registry_sha256:H(registryBytes),r9_catalog_sha256:H(raw(ccat)),r6_receipt_sha256:r7receipt.r6_receipt_sha256};
+ if(current)Object.assign(output,{coverage_sha256:H(JSONB(coverageReport)),documentary_scopes_refreshed:documentaryRefreshed});
+ write(path.join(out,'SITE-INVENTORY.json'),inv);write(path.join(out,'COVERAGE-762.json'),coverageReport);write(path.join(out,'FINISH-RECEIPT.json'),output);
  console.log(JSON.stringify(output,null,2));return output;
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
- try{const [r9,r7,clones,out]=process.argv.slice(2);must([r9,r7,clones,out].every(Boolean),'Usage: finish.mjs R9_RUN R7_RUN CLONES OUT');build({r9,r7,clones,out})}catch(e){console.error('STOP FINITION: '+e.stack);process.exitCode=1}
+ try{
+  const [r9,r7,clones,out,mode,file,pin,...extra]=process.argv.slice(2);
+  must(out&&!extra.length&&(mode===undefined||(mode==='--current'&&file&&DIG.test(pin))),
+    'Usage: finish.mjs R9_RUN R7_RUN CLONES OUT [--current REGISTRY SHA256]');
+  build({r9,r7,clones,out,current:mode?{file,pin}:null});
+ }catch(e){console.error('STOP FINITION: '+e.stack);process.exitCode=1}
 }
