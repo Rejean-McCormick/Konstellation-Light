@@ -35,7 +35,7 @@ test('visiteur : navigation simple, divulgation C4 accessible et outils avancés
   assert.match(html,/Carte des connaissances/);
   assert.match(html,/Explorer les notions/);
   assert.match(html,/<details id="advanced-tools"/);
-  assert.match(html,/<details><summary>Comment ces données sont-elles vérifiées/);
+  assert.match(html,/<details>\s*<summary data-ui="noticeQuestion">Comment ces données sont-elles vérifiées/);
   assert.match(html,/id="compare-tab" hidden/);
   assert.match(html,/id="revision-row" class="revision-row" hidden/);
   assert.doesNotMatch(js,/Détails techniques et références/);
