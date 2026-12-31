@@ -27,7 +27,8 @@ export function validatePublicIndex(index, expectedCount = 126) {
   if (index.count !== expectedCount || index.kristals.length !== expectedCount)
     throw Error(`Le nombre de Kristals a changé : ${index.count} au lieu de ${expectedCount}.`);
   if (index.kristals.some(row => row.slug === 'pitheory-prime-bridge'))
-    throw Error('Le Kristal Prime Bridge ne doit pas entrer dans le site 126.');
+    throw Error('Le Kristal Prime Bridge ne doit pas entrer dans le site public.');
+  if (expectedCount === 127 && !index.kristals.some(row => row.slug === 'hospital-ops')) throw Error('Hospital-Ops absent.');
   if (!DIGEST.test(index.index_digest)) throw Error('Empreinte d’index invalide.');
   return { count: index.count, index_digest: index.index_digest };
 }
@@ -48,7 +49,6 @@ async function resolve(expectedCount) {
   if (body.length > 8 * 1024 * 1024) throw Error('Index trop volumineux.');
   const index = JSON.parse(body.toString('utf8'));
   const {count,index_digest} = validatePublicIndex(index,expectedCount);
-  if(expectedCount===127&&!index.kristals.some(x=>x.slug==='hospital-ops'))throw Error('Hospital-Ops absent.');
   return {
     format: 'konstellation.light-technical-source-pin/1.0',
     repository: REPOSITORY, branch: 'main', commit, count, index_digest,

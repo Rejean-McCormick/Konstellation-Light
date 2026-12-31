@@ -1,4 +1,4 @@
-name: Konstellation Light - 126 Kristals automated read-only audit
+name: Konstellation Light - 127 Kristals automated read-only audit
 
 # Technical preview only. No Pages, Releases, publishing or C1/C2/C3 receipts.
 on:
@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: konstellation-light-126-technical-audit
+  group: konstellation-light-127-technical-audit
   cancel-in-progress: false
 
 jobs:
@@ -41,10 +41,11 @@ jobs:
         id: pin
         run: |
           node scripts/resoudre-pin-kristals-126.mjs \
+            --expected-count 127 \
             --report "$RUNNER_TEMP/source-pin.json" \
             --github-output "$GITHUB_OUTPUT" \
             --github-summary "$GITHUB_STEP_SUMMARY"
-      - name: Import and verify all 126 public surfaces (read only)
+      - name: Import and verify all 127 public surfaces (read only)
         env:
           SOURCE_COMMIT: ${{ steps.pin.outputs.commit }}
           INDEX_DIGEST: ${{ steps.pin.outputs.index_digest }}
@@ -59,7 +60,7 @@ jobs:
           node scripts/preparer-site-web-126.mjs \
             --collection "$RUNNER_TEMP/kristal-public-pinned" \
             --out "$RUNNER_TEMP/light-web-preview" \
-            --expected-count 126
+            --expected-count 127
       - name: Install Chromium for browser smoke test
         run: |
           npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
@@ -67,16 +68,17 @@ jobs:
       - name: Exercise navigation in Chromium (no publication)
         run: |
           node scripts/tester-navigation-navigateur-126.mjs \
+            --expected-count 127 \
             --site "$RUNNER_TEMP/light-web-preview" \
-            --report "$RUNNER_TEMP/NAVIGATION_BROWSER_126.json" \
+            --report "$RUNNER_TEMP/NAVIGATION_BROWSER_127.json" \
             --screenshots "$RUNNER_TEMP/screenshots"
       - name: Summarize read-only outcome
         if: always()
         run: |
           echo '### Konstellation Light - technical preview only' >> "$GITHUB_STEP_SUMMARY"
           echo 'This run **does not** verify C1/C2/C3 authorization and **does not** deploy GitHub Pages.' >> "$GITHUB_STEP_SUMMARY"
-          if [ -f "$RUNNER_TEMP/NAVIGATION_BROWSER_126.json" ]; then
-            node -e 'let a=require(process.argv[1]); console.log("Browser navigation: **"+a.status+"**; sampled Kristals: "+a.tested_slugs.join(", "))' "$RUNNER_TEMP/NAVIGATION_BROWSER_126.json" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f "$RUNNER_TEMP/NAVIGATION_BROWSER_127.json" ]; then
+            node -e 'let a=require(process.argv[1]); console.log("Browser navigation: **"+a.status+"**; sampled Kristals: "+a.tested_slugs.join(", "))' "$RUNNER_TEMP/NAVIGATION_BROWSER_127.json" >> "$GITHUB_STEP_SUMMARY"
           else
             echo 'Browser navigation: **not completed**; check previous steps.' >> "$GITHUB_STEP_SUMMARY"
           fi
@@ -85,14 +87,13 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: konstellation-126-technical-audit-${{ github.run_id }}
+          name: konstellation-127-technical-audit-${{ github.run_id }}
           if-no-files-found: warn
           retention-days: 7
           path: |
             ${{ runner.temp }}/source-pin.json
-            ${{ runner.temp }}/RAPPORT_PREPARATION_SITE_WEB_126.json
-            ${{ runner.temp }}/NAVIGATION_BROWSER_126.json
+            ${{ runner.temp }}/RAPPORT_PREPARATION_SITE_WEB_127.json
+            ${{ runner.temp }}/NAVIGATION_BROWSER_127.json
             ${{ runner.temp }}/screenshots/
-          # The complete site can also be built by the existing 126-preview workflow.
 
 # Deliberately absent: pages:write, id-token:write, deployments, push, releases.

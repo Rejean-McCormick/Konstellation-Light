@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Assemble a *technical candidate* dossier for the 126 already-public Kristals.
+ * Assemble a *technical candidate* dossier for the already-public Kristals.
  * This script never grants authorization and never deploys. It only checks
  * the independently generated transport/build/browser reports and static bytes.
  */
@@ -14,7 +14,6 @@ const SHA = /^sha256:[a-f0-9]{64}$/;
 const COMMIT = /^[a-f0-9]{40}$/;
 const MAX_FILES = 10000;
 const MAX_BYTES = 512 * 1024 * 1024;
-const exactCount = 126;
 const allowedC4 = 'BLOCK_REAL_COLLECTION';
 
 function requireCondition(value, message) {
@@ -48,7 +47,9 @@ function safeFiles(dir) {
   rows.sort((a,b)=>Buffer.compare(Buffer.from(a.path),Buffer.from(b.path)));
   return {rows,total};
 }
-export function buildDossier({site,sourceReport,buildReport,browserReport,output,checksumOutput,summaryOutput}={}) {
+export function buildDossier({site,sourceReport,buildReport,browserReport,output,checksumOutput,summaryOutput,expectedCount=126}={}) {
+  const exactCount = Number(expectedCount);
+  requireCondition([126,127].includes(exactCount), 'Périmètre non autorisé');
   requireCondition(site && sourceReport && buildReport && browserReport && output && checksumOutput,'Arguments de dossier incomplets');
   const source = readJson(sourceReport,'Rapport de révision GitHub');
   const built = readJson(buildReport,'Rapport de construction');
@@ -92,6 +93,8 @@ export function buildDossier({site,sourceReport,buildReport,browserReport,output
       byName.has(e.path) && byName.get(e.path).size === e.bytes && byName.get(e.path).sha256 === e.sha256,
       `Pack absent ou modifié : ${e.slug}`);
   }
+  requireCondition(exactCount !== 127 || slugs.has('hospital-ops'), 'Hospital-Ops absent');
+  requireCondition(browser.tested_slugs.every(slug => slugs.has(slug)), 'Parcours hors catalogue');
   requireCondition(built.catalog_sha256 === byName.get('data/catalog.json').sha256,
     'Catalogue différent du rapport de construction');
   const canonicalRows = rows.map(x=>`${x.sha256}  ${x.path}\n`).join('');
@@ -116,10 +119,10 @@ export function buildDossier({site,sourceReport,buildReport,browserReport,output
   fs.writeFileSync(checksumOutput,canonicalRows,'utf8');
   if (summaryOutput) {
     fs.appendFileSync(summaryOutput,[
-      '### Konstellation Light — candidat HTTPS de 126 cristaux (NON publié)',
+      `### Konstellation Light — candidat HTTPS de ${exactCount} cristaux (NON publié)`,
       `- Intégrité : **PASS**, ${exactCount} cristaux, ${rows.length} fichiers de site`,
       `- Révision source : \`${source.commit}\``,
-      '- Navigation Chromium : **PASS** (échantillon, pas 126 parcours individuels)',
+      `- Navigation Chromium : **PASS** (échantillon, pas ${exactCount} parcours individuels)`,
       '- C1/C2/C3 : **NOT_VERIFIED**; C4 Pages : **BLOCK_REAL_COLLECTION**',
       '- GitHub Pages : **NON DÉPLOYÉ**. Artefact téléchargeable uniquement.',
       '',''].join('\n'),'utf8');
@@ -134,9 +137,9 @@ function parseArgs(argv) {
     if (!name?.startsWith('--') || !value || result[name]) throw Error(`Argument invalide : ${name}`);
     result[name]=value;
   }
-  const allowed=new Set(['--site','--source-report','--build-report','--browser-report','--output','--checksums','--summary']);
+  const allowed=new Set(['--site','--source-report','--build-report','--browser-report','--output','--checksums','--summary','--expected-count']);
   for(const key of Object.keys(result)) if(!allowed.has(key)) throw Error(`Option inconnue : ${key}`);
-  return {site:result['--site'],sourceReport:result['--source-report'],buildReport:result['--build-report'],
+  return {expectedCount:result['--expected-count'],site:result['--site'],sourceReport:result['--source-report'],buildReport:result['--build-report'],
     browserReport:result['--browser-report'],output:result['--output'],checksumOutput:result['--checksums'],summaryOutput:result['--summary']};
 }
 if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {

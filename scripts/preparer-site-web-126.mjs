@@ -112,7 +112,7 @@ const report = {
   required_before_pages: 'Reçus C1, C2 et C3 authentiques, vérifiés selon les autorités de confiance, puis raccordement du contrôle C4.'
 };
 fs.mkdirSync(path.dirname(output), {recursive: true});
-const reportPath = path.join(path.dirname(output), 'RAPPORT_PREPARATION_SITE_WEB_126.json');
+const reportPath = path.join(path.dirname(output), `RAPPORT_PREPARATION_SITE_WEB_${count}.json`);
 fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n', 'utf8');
 console.log(`\nPrévisualisation locale validée : ${count} Kristals.`);
 console.log(`Site : ${output}`);
